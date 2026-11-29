@@ -12,7 +12,7 @@
    - `3x` Royal Enfield Trailblazer Award Winner (2024–2026)
 3. **Featured AI & Simulation Projects Grid (Filterable by Domain):**
    - **Project 1 (Live):** Physics-Guided Structural Surrogate & Pareto Weight Optimizer (`PyTorch`, `Scikit-Learn`, `SciPy`, `Streamlit`) — Link to GitHub repo (`https://github.com/AlfredChettiar/structural-surrogate-optimizer`) + Live Demo placeholder badge.
-   - **Project 2 (In Development):** RLD-to-PSD Random Vibration Fatigue & Resonance Predictor (`SciPy FFT`, `PyTorch 1D-CNN`, `Plotly`).
+   - **Project 2 (Live):** Motorcycle frame weight optimisation with PSD-based durability: DOE, surrogate models (MLS, RSM, RBF, Gaussian process) and an FE-verified optimum, rebuilt from SAE 2026-28-0207. Five figures on the main page; full write-up in `projects/psd-frame/README.md`. (Replaces the earlier RLD-to-PSD card.)
    - **Project 3 (Upcoming):** 3D FEA Mesh-to-Stress Graph Neural Network Surrogate (`PyTorch Geometric GATv2`, `pyNastran`).
    - **Enterprise Highlight:** Automated Multi-Tool CAE DVP Pipeline & Centralized Chassis Durability Hub (`Python`, `Tcl/Tk`, `OptiStruct`, `HyperMesh`, `CAEFatigue`).
 4. **Publications & Credentials:**

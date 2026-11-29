@@ -351,6 +351,21 @@ cite { font-style: italic; }
 .entry--minor .pmr { margin-top: 20px; }
 .entry--minor .pmr > div { grid-template-columns: 64px minmax(0, 1fr); }
 
+/* ---------- Raster figures (project 2) ---------- */
+.fig-img { max-width: none; }
+.fig-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  padding-block: 12px;
+  background: var(--sheet);
+}
+.fig-img figcaption { max-width: 96ch; }
+.fig-link { display: block; cursor: zoom-in; }
+.fig-link:focus-visible { outline: 2px solid var(--data); outline-offset: 4px; }
+
 /* ---------- Figure 1: dot plot ---------- */
 .fig { max-width: 860px; }
 .dotplot {

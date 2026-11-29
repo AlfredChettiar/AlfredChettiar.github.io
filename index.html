@@ -220,8 +220,88 @@
       </article>
 
       <!-- 2 -->
-      <article class="entry" id="dvp" aria-labelledby="dvp-title">
+      <article class="entry" id="psd-frame" aria-labelledby="psd-frame-title">
         <p class="entry-no" aria-hidden="true">2</p>
+        <div class="entry-body">
+          <header class="entry-head">
+            <h3 id="psd-frame-title">Motorcycle frame weight optimisation with PSD-based durability: DOE, surrogate models and an FE-verified optimum</h3>
+            <p class="entry-meta"><span class="status status-live">Published method, rebuilt end to end</span> Shell FE modal model, Dirlik spectral fatigue, Python (NumPy, SciPy, scikit-learn)</p>
+          </header>
+
+          <div class="entry-grid">
+            <dl class="pmr">
+              <div>
+                <dt>Problem</dt>
+                <dd>Cut the tube mass of a double-cradle motorcycle frame without losing durability: at least 100 laps of a rough-pave road load. Every design check is a full FE frequency-response solve plus spectral fatigue, so searching seven wall thicknesses directly is too slow.</dd>
+              </div>
+              <div>
+                <dt>Method</dt>
+                <dd>
+                  <ol class="pipeline">
+                    <li><b>Model</b> Shell FE frame, about 55,700 elements; seven tube groups as wall-thickness variables, 1.2&ndash;3.2&nbsp;mm in 0.1&nbsp;mm gauges</li>
+                    <li><b>Road load</b> Four axle channels (vertical and fore-aft, front and rear), four laps of rough pave with smooth turns, converted to a 4&nbsp;&times;&nbsp;4 PSD matrix</li>
+                    <li><b>Spectral fatigue</b> Modal frequency response to unit-g axle inputs, Dirlik cycle counting on the critical plane, Miner damage, life in laps</li>
+                    <li><b>DOE</b> 100 maximin Latin-hypercube designs plus the baseline, solved in an automated loop</li>
+                    <li><b>Surrogates</b> Moving least squares, response surface, radial basis functions and a Gaussian process, scored by leave-one-out</li>
+                    <li><b>Optimisation</b> Minimum mass with surrogate life minus 2&sigma; &ge; 100 laps on integer gauges; the optimum and three heavier designs re-solved in FE</li>
+                    <li><b>Time-domain check</b> Hot-spot strain history: rainflow, Neuber correction, strain-life with Morrow mean stress</li>
+                  </ol>
+                </dd>
+              </div>
+              <div>
+                <dt>Result</dt>
+                <dd>
+                  <ul class="result-list">
+                    <li><b>&minus;27% design-tube mass</b> (7.14 &rarr; 5.21&nbsp;kg); FE-verified life <b>221 laps</b> against the 100-lap target.</li>
+                    <li><b>R&sup2; 0.997</b> leave-one-out for frame fatigue life (Gaussian process; typical error 16%).</li>
+                    <li><b>&minus;9% to +13%</b> surrogate error on four optimised designs re-solved in FE, all above the 2&sigma; bound.</li>
+                    <li><b>97%</b> of the life variance comes from the cradle-tube thickness; thicker support tubes shorten cradle life.</li>
+                  </ul>
+                  <p class="fine">Fatigue is the only constraint; six of seven gauges end at the 1.2&nbsp;mm floor, and stiffness, strength and buckling are not checked. Generic frame geometry, not a production design.</p>
+                </dd>
+              </div>
+            </dl>
+
+            <figure class="fig fig-img">
+              <a class="fig-link" href="assets/psd-frame/frame-model-life.webp" target="_blank" rel="noopener" aria-label="Open the full-size figure in a new tab"><img src="assets/psd-frame/frame-model-life.webp" width="1800" height="969" loading="lazy" decoding="async"
+                   alt="Left: shell model of a double-cradle motorcycle frame with seven colour-coded tube groups P1 to P7 and their wall thickness before and after optimisation. Right: fatigue-life contours before (minimum 380 laps) and after optimisation (minimum 221 laps, 5.21 kg) with the hot spot circled on the right cradle tube at the support-stay joint."></a>
+              <figcaption><span class="fig-no">Figure 2.</span> The frame model and its seven design variables (left), and the fatigue-life contour before (top) and after optimisation (bottom). The hot spot stays at the right cradle tube where the support stay joins it; life drops from 380 to 221 laps, still above the 100-lap target.</figcaption>
+            </figure>
+
+            <figure class="fig fig-img">
+              <a class="fig-link" href="assets/psd-frame/surrogate-accuracy.webp" target="_blank" rel="noopener" aria-label="Open the full-size figure in a new tab"><img src="assets/psd-frame/surrogate-accuracy.webp" width="1800" height="920" loading="lazy" decoding="async"
+                   alt="Left: table of leave-one-out R-squared and error factors for four surrogate models and four life outputs; the Gaussian process is best with R-squared 0.997 to 1.000. Middle: parity plot of Gaussian-process predicted versus FE fatigue life for 101 runs. Right: four optimised designs, surrogate prediction versus FE re-analysis, errors minus 9 to plus 13 percent."></a>
+              <figcaption><span class="fig-no">Figure 3.</span> Surrogate accuracy: leave-one-out scores for four model types (a), Gaussian-process predictions against FE life for all 101 runs (b), and the optimised designs re-solved in FE (c).</figcaption>
+            </figure>
+
+            <figure class="fig fig-img">
+              <a class="fig-link" href="assets/psd-frame/road-signal-psd.webp" target="_blank" rel="noopener" aria-label="Open the full-size figure in a new tab"><img src="assets/psd-frame/road-signal-psd.webp" width="1800" height="1003" loading="lazy" decoding="async"
+                   alt="Top: front-axle vertical acceleration over four laps of rough pave with quiet turn sections, 3.00 g RMS, and a one-second zoom showing front and rear channels. Bottom: power spectral density of the four axle channels with peaks marked at 16 Hz (wheel hop) and 51 Hz (cobble joints)."></a>
+              <figcaption><span class="fig-no">Figure 4.</span> Road load: the raw axle acceleration over four laps (a, with a 1&nbsp;s zoom) and its power spectral density (b). The dominant peaks are wheel hop near 16&nbsp;Hz and the cobble-joint frequency near 51&nbsp;Hz (c).</figcaption>
+            </figure>
+
+            <figure class="fig fig-img">
+              <a class="fig-link" href="assets/psd-frame/strain-rainflow.webp" target="_blank" rel="noopener" aria-label="Open the full-size figure in a new tab"><img src="assets/psd-frame/strain-rainflow.webp" width="1800" height="1078" loading="lazy" decoding="async"
+                   alt="Strain history at the hot spot of the optimised frame over four laps, a rainflow matrix of 2,778 cycles, a damage histogram showing that 82 cycles above the endurance range cause all damage, and cumulative damage over the repeat giving a strain-life of 10,648 laps."></a>
+              <figcaption><span class="fig-no">Figure 5.</span> Time-domain durability at the hot spot of the optimised frame: the strain history (a), its rainflow matrix (b), damage by strain range (c) and damage accumulation (d). The strain is the simulated response at that location (a virtual strain gauge). The strain-life basis uses the cyclic elastic-plastic curve, so it is less conservative than the elastic S-N line used for the lives in Figure 2.</figcaption>
+            </figure>
+
+            <figure class="fig fig-img">
+              <a class="fig-link" href="assets/psd-frame/design-insight.webp" target="_blank" rel="noopener" aria-label="Open the full-size figure in a new tab"><img src="assets/psd-frame/design-insight.webp" width="1800" height="708" loading="lazy" decoding="async"
+                   alt="Left: Sobol indices showing the cradle tubes account for 97 percent of fatigue-life variance. Middle: one-at-a-time effects; thickening the cradle multiplies life by 171, thickening the support tubes divides it by about three. Right: mass versus life for 101 DOE designs, the surrogate optimum front and the FE-verified optimised designs, with the optimum at 5.21 kg and 221 laps."></a>
+              <figcaption><span class="fig-no">Figure 6.</span> What drives life and what it costs in mass: Sobol sensitivity (a), one tube changed at a time (b), and mass against life for the 101 FE designs with the surrogate optimum front (c).</figcaption>
+            </figure>
+          </div>
+
+          <p class="entry-links">
+            <a href="https://doi.org/10.4271/2026-28-0207" target="_blank" rel="noopener noreferrer">Read the SAE paper (2026-28-0207)</a>
+          </p>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="entry" id="dvp" aria-labelledby="dvp-title">
+        <p class="entry-no" aria-hidden="true">3</p>
         <div class="entry-body">
           <header class="entry-head">
             <h3 id="dvp-title">Automated multi-tool CAE DVP pipeline and centralized chassis durability hub</h3>
@@ -259,38 +339,21 @@
         </div>
       </article>
 
-      <!-- 3 and 4: in progress -->
-      <div class="entry-pair">
-        <article class="entry entry--minor" id="psd" aria-labelledby="psd-title">
-          <p class="entry-no" aria-hidden="true">3</p>
-          <div class="entry-body">
-            <header class="entry-head">
-              <h3 id="psd-title">RLD-to-PSD random vibration fatigue and resonance predictor</h3>
-              <p class="entry-meta"><span class="status status-progress">In development</span> SciPy FFT, PyTorch 1D-CNN, Plotly</p>
-            </header>
-            <dl class="pmr">
-              <div><dt>Problem</dt><dd>Shorten the loop between field data and virtual validation.</dd></div>
-              <div><dt>Method</dt><dd>Convert road-load data into power spectral densities and use a 1D-CNN to predict resonance risk and random-vibration fatigue damage.</dd></div>
-              <div><dt>Status</dt><dd>Validation is planned against PSD-based fatigue solver output and test-bench data; metrics will be published when available.</dd></div>
-            </dl>
-          </div>
-        </article>
-
-        <article class="entry entry--minor" id="gnn" aria-labelledby="gnn-title">
-          <p class="entry-no" aria-hidden="true">4</p>
-          <div class="entry-body">
-            <header class="entry-head">
-              <h3 id="gnn-title">3D FEA mesh-to-stress graph neural network surrogate</h3>
-              <p class="entry-meta"><span class="status status-progress">Upcoming</span> PyTorch Geometric GATv2, pyNastran</p>
-            </header>
-            <dl class="pmr">
-              <div><dt>Problem</dt><dd>Predict nodal stress fields directly from geometry, generalizing across mesh topologies without re-solving.</dd></div>
-              <div><dt>Method</dt><dd>Read Nastran meshes with pyNastran, treat grid points as nodes and element connectivity as edges, and train an attention-based GNN (GATv2).</dd></div>
-              <div><dt>Status</dt><dd>Research is upcoming; no results claimed yet.</dd></div>
-            </dl>
-          </div>
-        </article>
-      </div>
+      <!-- 4: upcoming -->
+      <article class="entry entry--minor" id="gnn" aria-labelledby="gnn-title">
+        <p class="entry-no" aria-hidden="true">4</p>
+        <div class="entry-body">
+          <header class="entry-head">
+            <h3 id="gnn-title">3D FEA mesh-to-stress graph neural network surrogate</h3>
+            <p class="entry-meta"><span class="status status-progress">Upcoming</span> PyTorch Geometric GATv2, pyNastran</p>
+          </header>
+          <dl class="pmr">
+            <div><dt>Problem</dt><dd>Predict nodal stress fields directly from geometry, generalizing across mesh topologies without re-solving.</dd></div>
+            <div><dt>Method</dt><dd>Read Nastran meshes with pyNastran, treat grid points as nodes and element connectivity as edges, and train an attention-based GNN (GATv2).</dd></div>
+            <div><dt>Status</dt><dd>Research is upcoming; no results claimed yet.</dd></div>
+          </dl>
+        </div>
+      </article>
     </section>
 
     <!-- Publications and education -->
