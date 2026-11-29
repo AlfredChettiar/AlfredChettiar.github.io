@@ -33,6 +33,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -97,14 +98,52 @@
       </div>
     </section>
 
-    <!-- Work -->
+    <!-- Work: cards first; each opens a full write-up panel below its row -->
     <section class="work container" id="work" aria-labelledby="work-title">
-      <h2 id="work-title">Selected work</h2>
-
-      <!-- 1 -->
-      <article class="entry" id="framed" aria-labelledby="framed-title">
-        <p class="entry-no" aria-hidden="true">1</p>
-        <div class="entry-body">
+      <div class="work-head">
+        <h2 id="work-title">Selected work</h2>
+        <p class="work-lede">Four projects at a glance. Open any one for the problem, method, results and figures.</p>
+      </div>
+      <div class="projects">
+        <article class="card" style="--o-wide:1;--o-narrow:1">
+          <div class="card-media">
+            <svg class="card-svg" viewBox="0 0 640 360" role="img" aria-labelledby="thumb-framed-t"><title id="thumb-framed-t">Mean R-squared by model: published values, the reproduction on the released data (all higher), and the best physics-informed model at 0.747</title>
+<g class="svg-grid"><line x1="237.5" y1="44" x2="237.5" y2="300"/><line x1="312.4" y1="44" x2="312.4" y2="300"/><line x1="387.3" y1="44" x2="387.3" y2="300"/><line x1="462.2" y1="44" x2="462.2" y2="300"/><line x1="537.1" y1="44" x2="537.1" y2="300"/><line x1="612.0" y1="44" x2="612.0" y2="300"/></g>
+<g class="svg-tick"><text x="237.5" y="324" text-anchor="middle">0.3</text><text x="312.4" y="324" text-anchor="middle">0.4</text><text x="387.3" y="324" text-anchor="middle">0.5</text><text x="462.2" y="324" text-anchor="middle">0.6</text><text x="537.1" y="324" text-anchor="middle">0.7</text><text x="612.0" y="324" text-anchor="middle">0.8</text></g>
+<text class="svg-label" x="186" y="70" text-anchor="end">AutoML (AutoGluon)</text>
+<line class="svg-seg" x1="465.9" y1="64" x2="564.8" y2="64"/>
+<circle class="svg-pub" cx="465.9" cy="64" r="7"/><circle class="svg-rep" cx="564.8" cy="64" r="7"/>
+<text class="svg-label" x="186" y="112" text-anchor="end">XGBoost</text>
+<line class="svg-seg" x1="458.4" y1="106" x2="530.3" y2="106"/>
+<circle class="svg-pub" cx="458.4" cy="106" r="7"/><circle class="svg-rep" cx="530.3" cy="106" r="7"/>
+<text class="svg-label" x="186" y="154" text-anchor="end">Neural network</text>
+<line class="svg-seg" x1="421.0" y1="148" x2="456.2" y2="148"/>
+<circle class="svg-pub" cx="421.0" cy="148" r="7"/><circle class="svg-rep" cx="456.2" cy="148" r="7"/>
+<text class="svg-label" x="186" y="196" text-anchor="end">Decision tree</text>
+<line class="svg-seg" x1="342.3" y1="190" x2="397.8" y2="190"/>
+<circle class="svg-pub" cx="342.3" cy="190" r="7"/><circle class="svg-rep" cx="397.8" cy="190" r="7"/>
+<text class="svg-label" x="186" y="238" text-anchor="end">K-nearest neighbors</text>
+<line class="svg-seg" x1="241.9" y1="232" x2="295.9" y2="232"/>
+<circle class="svg-pub" cx="241.9" cy="232" r="7"/><circle class="svg-rep" cx="295.9" cy="232" r="7"/>
+<text class="svg-label svg-label--data" x="186" y="280" text-anchor="end">Best + physics</text>
+<circle class="svg-best-ring" cx="572.3" cy="274" r="11"/><circle class="svg-data" cx="572.3" cy="274" r="7"/>
+<text class="svg-value" x="590.3" y="280">0.747</text>
+<text class="svg-head" x="186" y="26" text-anchor="end">Mean R²</text>
+<g class="svg-legend"><circle class="svg-pub" cx="206" cy="22" r="6"/><text x="218" y="27">published</text><circle class="svg-rep" cx="312" cy="22" r="6"/><text x="324" y="27">reproduced</text><circle class="svg-data" cx="432" cy="22" r="6"/><text x="444" y="27">physics features</text></g>
+</svg>
+          </div>
+          <p class="card-kicker"><span class="card-no">Project 1</span> <span class="status status-live">Published report</span></p>
+          <h3 class="card-title"><a class="card-btn" href="#framed" aria-controls="framed" aria-expanded="false">FRAMED benchmark: reproducing a published frame-surrogate study, then adding physics</a></h3>
+          <p class="card-summary">Rebuilt a peer-reviewed surrogate benchmark (MIT DeCoDE Lab, 4,047 FE-simulated frames) and tested whether beam-theory features improve it.</p>
+          <ul class="card-stats"><li><b>11 of 11</b> dataset claims reproduce</li><li><b>R&sup2; 0.747</b> best physics-informed model</li></ul>
+          <p class="card-tech">PyTorch &middot; scikit-learn &middot; XGBoost &middot; AutoGluon</p>
+          <p class="card-cta" aria-hidden="true"><span class="cta-text">View project</span><span class="cta-hover">Click to know more</span><span class="cta-open">Hide details</span><span class="cta-arrow"></span></p>
+        </article>
+        <section class="panel" id="framed" aria-labelledby="framed-title" tabindex="-1" style="--o-wide:3;--o-narrow:2">
+          <div class="panel-bar">
+            <p class="panel-no">Project 1 &middot; full write-up</p>
+            <button type="button" class="panel-close" data-collapse="framed">Collapse <span aria-hidden="true">&uarr;</span></button>
+          </div>
           <header class="entry-head">
             <h3 id="framed-title">FRAMED benchmark: reproducing a published bicycle-frame surrogate study, then extending it with physics</h3>
             <p class="entry-meta"><span class="status status-live">Published report</span> PyTorch, scikit-learn, XGBoost, AutoGluon</p>
@@ -216,13 +255,26 @@
             <a href="projects/framed/">Read the benchmark report</a>
             <a href="https://github.com/AlfredChettiar/structural-surrogate-optimizer" target="_blank" rel="noopener noreferrer">View the code on GitHub</a>
           </p>
-        </div>
-      </article>
-
-      <!-- 2 -->
-      <article class="entry" id="psd-frame" aria-labelledby="psd-frame-title">
-        <p class="entry-no" aria-hidden="true">2</p>
-        <div class="entry-body">
+          <div class="panel-foot">
+            <button type="button" class="panel-close" data-collapse="framed">Collapse project <span aria-hidden="true">&uarr;</span></button>
+          </div>
+        </section>
+        <article class="card" style="--o-wide:2;--o-narrow:3">
+          <div class="card-media">
+            <img src="assets/cards/psd-frame.webp" width="960" height="540" decoding="async" alt="Shell model of a double-cradle motorcycle frame with seven color-coded tube groups and their wall thickness before and after optimization.">
+          </div>
+          <p class="card-kicker"><span class="card-no">Project 2</span> <span class="status status-live">Published method, rebuilt</span></p>
+          <h3 class="card-title"><a class="card-btn" href="#psd-frame" aria-controls="psd-frame" aria-expanded="false">Motorcycle frame weight optimization with PSD-based durability</a></h3>
+          <p class="card-summary">Replaced the FE fatigue check with a validated Gaussian-process surrogate, optimized seven tube gauges, then verified the optimum in FE.</p>
+          <ul class="card-stats"><li><b>&minus;27%</b> design-tube mass, FE-verified</li><li><b>R&sup2; 0.997</b> surrogate, leave-one-out</li></ul>
+          <p class="card-tech">Shell FE &middot; Dirlik spectral fatigue &middot; NumPy &middot; SciPy &middot; scikit-learn</p>
+          <p class="card-cta" aria-hidden="true"><span class="cta-text">View project</span><span class="cta-hover">Click to know more</span><span class="cta-open">Hide details</span><span class="cta-arrow"></span></p>
+        </article>
+        <section class="panel" id="psd-frame" aria-labelledby="psd-frame-title" tabindex="-1" style="--o-wide:3;--o-narrow:4">
+          <div class="panel-bar">
+            <p class="panel-no">Project 2 &middot; full write-up</p>
+            <button type="button" class="panel-close" data-collapse="psd-frame">Collapse <span aria-hidden="true">&uarr;</span></button>
+          </div>
           <header class="entry-head">
             <h3 id="psd-frame-title">Motorcycle frame weight optimization with PSD-based durability: DOE, surrogate models and an FE-verified optimum</h3>
             <p class="entry-meta"><span class="status status-live">Published method, rebuilt end to end</span> Shell FE modal model, Dirlik spectral fatigue, Python (NumPy, SciPy, scikit-learn)</p>
@@ -315,13 +367,43 @@
           <p class="entry-links">
             <a href="https://doi.org/10.4271/2026-28-0207" target="_blank" rel="noopener noreferrer">Read the SAE paper (2026-28-0207)</a>
           </p>
-        </div>
-      </article>
-
-      <!-- 3 -->
-      <article class="entry" id="dvp" aria-labelledby="dvp-title">
-        <p class="entry-no" aria-hidden="true">3</p>
-        <div class="entry-body">
+          <div class="panel-foot">
+            <button type="button" class="panel-close" data-collapse="psd-frame">Collapse project <span aria-hidden="true">&uarr;</span></button>
+          </div>
+        </section>
+        <article class="card" style="--o-wide:4;--o-narrow:5">
+          <div class="card-media">
+            <svg class="card-svg" viewBox="0 0 640 360" role="img" aria-labelledby="thumb-dvp-t"><title id="thumb-dvp-t">Pipeline diagram: model setup, HyperMesh with Tcl/Tk automation, OptiStruct batch solves, CAEFatigue post-processing, and a Python results hub</title>
+<defs><marker id="arr-dvp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="svg-arrowhead"/></marker></defs>
+<rect class="svg-box" x="20" y="48" width="184" height="80" rx="3"/>
+<text class="svg-step" x="36" y="81">1</text><text class="svg-box-t" x="60" y="81">Model setup</text><text class="svg-box-s" x="60" y="105">load cases per DVP</text>
+<rect class="svg-box" x="228" y="48" width="184" height="80" rx="3"/>
+<text class="svg-step" x="244" y="81">2</text><text class="svg-box-t" x="268" y="81">HyperMesh</text><text class="svg-box-s" x="268" y="105">Tcl/Tk automation</text>
+<rect class="svg-box" x="436" y="48" width="184" height="80" rx="3"/>
+<text class="svg-step" x="452" y="81">3</text><text class="svg-box-t" x="476" y="81">OptiStruct</text><text class="svg-box-s" x="476" y="105">batch solves</text>
+<rect class="svg-box" x="436" y="196" width="184" height="80" rx="3"/>
+<text class="svg-step" x="452" y="229">4</text><text class="svg-box-t" x="476" y="229">CAEFatigue</text><text class="svg-box-s" x="476" y="253">fatigue post-proc.</text>
+<rect class="svg-box svg-box--hub" x="228" y="196" width="184" height="80" rx="3"/>
+<text class="svg-step" x="244" y="229">5</text><text class="svg-box-t" x="268" y="229">Python hub</text><text class="svg-box-s" x="268" y="253">consolidated results</text>
+<line class="svg-flow" x1="207" y1="88.0" x2="225" y2="88.0" marker-end="url(#arr-dvp)"/>
+<line class="svg-flow" x1="415" y1="88.0" x2="433" y2="88.0" marker-end="url(#arr-dvp)"/>
+<line class="svg-flow" x1="531.0" y1="128" x2="525.0" y2="196" marker-end="url(#arr-dvp)"/>
+<line class="svg-flow" x1="439" y1="236.0" x2="409" y2="236.0" marker-end="url(#arr-dvp)"/>
+<text class="svg-note" x="20" y="322">One automated chain per Design Verification Plan</text>
+</svg>
+          </div>
+          <p class="card-kicker"><span class="card-no">Project 3</span> <span class="status">Royal Enfield R&amp;D, proprietary</span></p>
+          <h3 class="card-title"><a class="card-btn" href="#dvp" aria-controls="dvp" aria-expanded="false">Automated CAE DVP pipeline and centralized chassis durability hub</a></h3>
+          <p class="card-summary">Automated the chassis durability chain, from model setup and meshing to solving and fatigue post-processing, into one standardized pipeline.</p>
+          <ul class="card-stats"><li><b>12+</b> standardized durability DVPs</li><li><b>~60%</b> turnaround time reduction</li></ul>
+          <p class="card-tech">Python &middot; Tcl/Tk &middot; OptiStruct &middot; HyperMesh &middot; CAEFatigue</p>
+          <p class="card-cta" aria-hidden="true"><span class="cta-text">View project</span><span class="cta-hover">Click to know more</span><span class="cta-open">Hide details</span><span class="cta-arrow"></span></p>
+        </article>
+        <section class="panel" id="dvp" aria-labelledby="dvp-title" tabindex="-1" style="--o-wide:6;--o-narrow:6">
+          <div class="panel-bar">
+            <p class="panel-no">Project 3 &middot; full write-up</p>
+            <button type="button" class="panel-close" data-collapse="dvp">Collapse <span aria-hidden="true">&uarr;</span></button>
+          </div>
           <header class="entry-head">
             <h3 id="dvp-title">Automated multi-tool CAE DVP pipeline and centralized chassis durability hub</h3>
             <p class="entry-meta"><span class="status">Royal Enfield R&amp;D, proprietary</span> Python, Tcl/Tk, OptiStruct, HyperMesh, CAEFatigue</p>
@@ -355,13 +437,35 @@
               </dd>
             </div>
           </dl>
-        </div>
-      </article>
+          <div class="panel-foot">
+            <button type="button" class="panel-close" data-collapse="dvp">Collapse project <span aria-hidden="true">&uarr;</span></button>
+          </div>
+        </section>
+        <article class="card" style="--o-wide:5;--o-narrow:7">
+          <div class="card-media">
+            <svg class="card-svg" viewBox="0 0 640 360" role="img" aria-labelledby="thumb-gnn-t"><title id="thumb-gnn-t">Concept sketch: a finite-element mesh of a plate with a hole is read as a graph, with grid points as nodes and element edges as graph edges, for a graph neural network</title>
+<text class="svg-head" x="40" y="58">FE mesh</text>
+<g class="svg-mesh"><polygon points="251.0,225.8 290.0,229.3 260.1,251.6"/><polygon points="290.0,118.2 262.2,96.0 290.0,96.0"/><polygon points="251.0,225.8 268.1,209.5 290.0,229.3"/><polygon points="157.2,272.8 119.0,264.7 146.3,254.0"/><polygon points="165.0,234.0 157.2,272.8 146.3,254.0"/><polygon points="80.1,119.0 95.6,96.0 99.5,133.5"/><polygon points="91.3,167.7 80.1,119.0 99.5,133.5"/><polygon points="119.0,264.7 124.1,242.2 146.3,254.0"/><polygon points="123.3,296.0 157.2,272.8 151.1,296.0"/><polygon points="157.2,272.8 123.3,296.0 119.0,264.7"/><polygon points="123.3,296.0 95.6,296.0 94.3,274.7"/><polygon points="119.0,264.7 123.3,296.0 94.3,274.7"/><polygon points="181.0,130.8 142.6,121.8 151.1,96.0"/><polygon points="142.6,121.8 123.3,96.0 151.1,96.0"/><polygon points="95.6,96.0 123.3,96.0 99.5,133.5"/><polygon points="290.0,229.3 290.0,251.6 260.1,251.6"/><polygon points="269.0,185.8 290.0,162.7 290.0,184.9"/><polygon points="268.1,209.5 290.0,207.1 290.0,229.3"/><polygon points="290.0,207.1 269.0,185.8 290.0,184.9"/><polygon points="269.0,185.8 290.0,207.1 268.1,209.5"/><polygon points="267.3,270.3 290.0,273.8 290.0,296.0"/><polygon points="262.2,296.0 267.3,270.3 290.0,296.0"/><polygon points="267.3,270.3 290.0,251.6 290.0,273.8"/><polygon points="290.0,251.6 267.3,270.3 260.1,251.6"/><polygon points="157.2,272.8 178.9,296.0 151.1,296.0"/><polygon points="58.2,198.7 40.0,207.1 40.0,184.9"/><polygon points="68.8,242.5 58.8,265.2 40.0,251.6"/><polygon points="58.8,265.2 40.0,273.8 40.0,251.6"/><polygon points="40.0,273.8 67.8,296.0 40.0,296.0"/><polygon points="67.8,296.0 40.0,273.8 58.8,265.2"/><polygon points="95.6,296.0 67.8,296.0 94.3,274.7"/><polygon points="80.1,119.0 67.8,96.0 95.6,96.0"/><polygon points="40.0,118.2 80.1,119.0 40.0,140.4"/><polygon points="67.8,96.0 40.0,118.2 40.0,96.0"/><polygon points="40.0,118.2 67.8,96.0 80.1,119.0"/><polygon points="63.6,175.3 40.0,162.7 40.0,140.4"/><polygon points="80.1,119.0 63.6,175.3 40.0,140.4"/><polygon points="63.6,175.3 80.1,119.0 91.3,167.7"/><polygon points="63.6,175.3 91.3,167.7 93.1,208.3"/><polygon points="58.2,198.7 63.6,175.3 93.1,208.3"/><polygon points="40.0,162.7 63.6,175.3 40.0,184.9"/><polygon points="63.6,175.3 58.2,198.7 40.0,184.9"/><polygon points="91.3,167.7 108.6,185.9 93.1,208.3"/><polygon points="119.7,155.2 91.3,167.7 99.5,133.5"/><polygon points="119.7,155.2 108.6,185.9 91.3,167.7"/><polygon points="108.6,185.9 119.7,155.2 132.1,177.0"/><polygon points="184.0,163.1 181.0,130.8 205.6,131.7"/><polygon points="123.3,96.0 124.3,131.6 99.5,133.5"/><polygon points="124.3,131.6 123.3,96.0 142.6,121.8"/><polygon points="124.3,131.6 119.7,155.2 99.5,133.5"/><polygon points="178.9,96.0 181.0,130.8 151.1,96.0"/><polygon points="290.0,162.7 260.3,144.0 290.0,140.4"/><polygon points="260.3,144.0 290.0,118.2 290.0,140.4"/><polygon points="233.3,190.1 269.0,185.8 268.1,209.5"/><polygon points="220.8,210.8 233.3,190.1 251.0,225.8"/><polygon points="233.3,190.1 268.1,209.5 251.0,225.8"/><polygon points="226.0,271.3 234.4,296.0 206.7,296.0"/><polygon points="234.4,296.0 267.3,270.3 262.2,296.0"/><polygon points="267.3,270.3 234.4,296.0 226.0,271.3"/><polygon points="239.5,251.8 220.8,210.8 251.0,225.8"/><polygon points="239.5,251.8 251.0,225.8 260.1,251.6"/><polygon points="267.3,270.3 239.5,251.8 260.1,251.6"/><polygon points="239.5,251.8 267.3,270.3 226.0,271.3"/><polygon points="178.9,296.0 193.8,269.1 206.7,296.0"/><polygon points="193.8,269.1 226.0,271.3 206.7,296.0"/><polygon points="193.8,269.1 178.9,296.0 157.2,272.8"/><polygon points="184.0,228.9 193.8,269.1 165.0,234.0"/><polygon points="193.8,269.1 157.2,272.8 165.0,234.0"/><polygon points="88.2,228.7 58.2,198.7 93.1,208.3"/><polygon points="88.2,228.7 68.8,242.5 58.2,198.7"/><polygon points="40.0,229.3 68.8,242.5 40.0,251.6"/><polygon points="40.0,229.3 40.0,207.1 58.2,198.7"/><polygon points="68.8,242.5 40.0,229.3 58.2,198.7"/><polygon points="68.8,242.5 80.3,259.5 58.8,265.2"/><polygon points="67.8,296.0 80.3,259.5 94.3,274.7"/><polygon points="80.3,259.5 67.8,296.0 58.8,265.2"/><polygon points="88.2,228.7 80.3,259.5 68.8,242.5"/><polygon points="80.3,259.5 119.0,264.7 94.3,274.7"/><polygon points="80.3,259.5 124.1,242.2 119.0,264.7"/><polygon points="80.3,259.5 88.2,228.7 124.1,242.2"/><polygon points="132.1,215.0 88.2,228.7 93.1,208.3"/><polygon points="88.2,228.7 132.1,215.0 124.1,242.2"/><polygon points="119.7,155.2 146.0,163.1 132.1,177.0"/><polygon points="146.0,163.1 124.3,131.6 142.6,121.8"/><polygon points="124.3,131.6 146.0,163.1 119.7,155.2"/><polygon points="181.0,130.8 190.9,112.1 205.6,131.7"/><polygon points="178.9,96.0 190.9,112.1 181.0,130.8"/><polygon points="269.0,185.8 250.7,167.3 290.0,162.7"/><polygon points="250.7,167.3 260.3,144.0 290.0,162.7"/><polygon points="233.3,190.1 250.7,167.3 269.0,185.8"/><polygon points="250.7,167.3 228.4,145.4 260.3,144.0"/><polygon points="228.4,145.4 250.7,167.3 233.3,190.1"/><polygon points="243.2,124.7 262.2,96.0 290.0,118.2"/><polygon points="260.3,144.0 243.2,124.7 290.0,118.2"/><polygon points="243.2,124.7 234.4,96.0 262.2,96.0"/><polygon points="228.4,145.4 243.2,124.7 260.3,144.0"/><polygon points="234.4,96.0 243.2,124.7 205.6,131.7"/><polygon points="243.2,124.7 228.4,145.4 205.6,131.7"/><polygon points="203.0,196.0 220.8,210.8 197.9,215.0"/><polygon points="203.0,196.0 233.3,190.1 220.8,210.8"/><polygon points="205.6,235.9 239.5,251.8 226.0,271.3"/><polygon points="193.8,269.1 205.6,235.9 226.0,271.3"/><polygon points="205.6,235.9 193.8,269.1 184.0,228.9"/><polygon points="205.6,235.9 184.0,228.9 197.9,215.0"/><polygon points="220.8,210.8 205.6,235.9 197.9,215.0"/><polygon points="239.5,251.8 205.6,235.9 220.8,210.8"/><polygon points="127.0,196.0 108.6,185.9 132.1,177.0"/><polygon points="108.6,185.9 127.0,196.0 93.1,208.3"/><polygon points="127.0,196.0 132.1,215.0 93.1,208.3"/><polygon points="146.0,228.9 165.0,234.0 146.3,254.0"/><polygon points="124.1,242.2 146.0,228.9 146.3,254.0"/><polygon points="132.1,215.0 146.0,228.9 124.1,242.2"/><polygon points="181.0,130.8 165.0,158.0 142.6,121.8"/><polygon points="165.0,158.0 146.0,163.1 142.6,121.8"/><polygon points="184.0,163.1 165.0,158.0 181.0,130.8"/><polygon points="206.7,96.0 234.4,96.0 205.6,131.7"/><polygon points="190.9,112.1 206.7,96.0 205.6,131.7"/><polygon points="206.7,96.0 190.9,112.1 178.9,96.0"/><polygon points="197.9,177.0 184.0,163.1 205.6,131.7"/><polygon points="228.4,145.4 197.9,177.0 205.6,131.7"/><polygon points="197.9,177.0 228.4,145.4 233.3,190.1"/><polygon points="203.0,196.0 197.9,177.0 233.3,190.1"/></g>
+<text class="svg-head" x="350" y="58">Graph: nodes + edges</text>
+<g class="svg-edges"><line x1="461.1" y1="96.0" x2="488.9" y2="96.0"/><line x1="433.3" y1="296.0" x2="405.6" y2="296.0"/><line x1="475.0" y1="158.0" x2="491.0" y2="130.8"/><line x1="561.0" y1="225.8" x2="549.5" y2="251.8"/><line x1="577.3" y1="270.3" x2="570.1" y2="251.6"/><line x1="456.0" y1="163.1" x2="475.0" y2="158.0"/><line x1="461.1" y1="296.0" x2="433.3" y2="296.0"/><line x1="543.3" y1="190.1" x2="561.0" y2="225.8"/><line x1="456.0" y1="228.9" x2="442.1" y2="215.0"/><line x1="600.0" y1="184.9" x2="600.0" y2="207.1"/><line x1="544.4" y1="296.0" x2="536.0" y2="271.3"/><line x1="530.8" y1="210.8" x2="549.5" y2="251.8"/><line x1="442.1" y1="215.0" x2="403.1" y2="208.3"/><line x1="600.0" y1="162.7" x2="600.0" y2="184.9"/><line x1="456.0" y1="228.9" x2="434.1" y2="242.2"/><line x1="433.3" y1="96.0" x2="452.6" y2="121.8"/><line x1="442.1" y1="215.0" x2="437.0" y2="196.0"/><line x1="600.0" y1="207.1" x2="578.1" y2="209.5"/><line x1="578.1" y1="209.5" x2="579.0" y2="185.8"/><line x1="377.8" y1="296.0" x2="368.8" y2="265.2"/><line x1="429.0" y1="264.7" x2="390.3" y2="259.5"/><line x1="544.4" y1="96.0" x2="515.6" y2="131.7"/><line x1="405.6" y1="296.0" x2="404.3" y2="274.7"/><line x1="350.0" y1="184.9" x2="350.0" y2="162.7"/><line x1="543.3" y1="190.1" x2="578.1" y2="209.5"/><line x1="350.0" y1="140.4" x2="373.6" y2="175.3"/><line x1="600.0" y1="162.7" x2="579.0" y2="185.8"/><line x1="433.3" y1="96.0" x2="409.5" y2="133.5"/><line x1="350.0" y1="273.8" x2="368.8" y2="265.2"/><line x1="350.0" y1="118.2" x2="390.1" y2="119.0"/><line x1="516.7" y1="96.0" x2="544.4" y2="96.0"/><line x1="437.0" y1="196.0" x2="442.1" y2="177.0"/><line x1="409.5" y1="133.5" x2="401.3" y2="167.7"/><line x1="513.0" y1="196.0" x2="530.8" y2="210.8"/><line x1="488.9" y1="96.0" x2="516.7" y2="96.0"/><line x1="494.0" y1="228.9" x2="475.0" y2="234.0"/><line x1="494.0" y1="228.9" x2="503.8" y2="269.1"/><line x1="543.3" y1="190.1" x2="530.8" y2="210.8"/><line x1="530.8" y1="210.8" x2="515.6" y2="235.9"/><line x1="600.0" y1="118.2" x2="572.2" y2="96.0"/><line x1="350.0" y1="184.9" x2="368.2" y2="198.7"/><line x1="405.6" y1="296.0" x2="377.8" y2="296.0"/><line x1="350.0" y1="229.3" x2="378.8" y2="242.5"/><line x1="600.0" y1="229.3" x2="600.0" y2="251.6"/><line x1="401.3" y1="167.7" x2="403.1" y2="208.3"/><line x1="561.0" y1="225.8" x2="570.1" y2="251.6"/><line x1="434.3" y1="131.6" x2="452.6" y2="121.8"/><line x1="390.3" y1="259.5" x2="434.1" y2="242.2"/><line x1="409.5" y1="133.5" x2="390.1" y2="119.0"/><line x1="368.2" y1="198.7" x2="398.2" y2="228.7"/><line x1="600.0" y1="207.1" x2="600.0" y2="229.3"/><line x1="507.9" y1="215.0" x2="515.6" y2="235.9"/><line x1="560.7" y1="167.3" x2="579.0" y2="185.8"/><line x1="350.0" y1="140.4" x2="350.0" y2="118.2"/><line x1="373.6" y1="175.3" x2="390.1" y2="119.0"/><line x1="516.7" y1="96.0" x2="515.6" y2="131.7"/><line x1="433.3" y1="296.0" x2="467.2" y2="272.8"/><line x1="600.0" y1="162.7" x2="560.7" y2="167.3"/><line x1="433.3" y1="296.0" x2="404.3" y2="274.7"/><line x1="350.0" y1="162.7" x2="350.0" y2="140.4"/><line x1="461.1" y1="96.0" x2="491.0" y2="130.8"/><line x1="475.0" y1="158.0" x2="494.0" y2="163.1"/><line x1="500.9" y1="112.1" x2="491.0" y2="130.8"/><line x1="488.9" y1="96.0" x2="491.0" y2="130.8"/><line x1="350.0" y1="162.7" x2="373.6" y2="175.3"/><line x1="405.6" y1="96.0" x2="409.5" y2="133.5"/><line x1="350.0" y1="140.4" x2="390.1" y2="119.0"/><line x1="368.2" y1="198.7" x2="378.8" y2="242.5"/><line x1="600.0" y1="118.2" x2="600.0" y2="140.4"/><line x1="494.0" y1="163.1" x2="507.9" y2="177.0"/><line x1="433.3" y1="296.0" x2="429.0" y2="264.7"/><line x1="494.0" y1="163.1" x2="491.0" y2="130.8"/><line x1="600.0" y1="96.0" x2="600.0" y2="118.2"/><line x1="544.4" y1="96.0" x2="572.2" y2="96.0"/><line x1="515.6" y1="235.9" x2="549.5" y2="251.8"/><line x1="403.1" y1="208.3" x2="398.2" y2="228.7"/><line x1="561.0" y1="225.8" x2="578.1" y2="209.5"/><line x1="600.0" y1="96.0" x2="572.2" y2="96.0"/><line x1="475.0" y1="234.0" x2="456.3" y2="254.0"/><line x1="577.3" y1="270.3" x2="536.0" y2="271.3"/><line x1="377.8" y1="296.0" x2="404.3" y2="274.7"/><line x1="418.6" y1="185.9" x2="403.1" y2="208.3"/><line x1="350.0" y1="207.1" x2="368.2" y2="198.7"/><line x1="429.7" y1="155.2" x2="418.6" y2="185.9"/><line x1="600.0" y1="251.6" x2="600.0" y2="273.8"/><line x1="452.6" y1="121.8" x2="491.0" y2="130.8"/><line x1="570.1" y1="251.6" x2="549.5" y2="251.8"/><line x1="516.7" y1="96.0" x2="500.9" y2="112.1"/><line x1="600.0" y1="118.2" x2="570.3" y2="144.0"/><line x1="488.9" y1="296.0" x2="503.8" y2="269.1"/><line x1="442.1" y1="215.0" x2="398.2" y2="228.7"/><line x1="572.2" y1="96.0" x2="553.2" y2="124.7"/><line x1="437.0" y1="196.0" x2="403.1" y2="208.3"/><line x1="600.0" y1="296.0" x2="572.2" y2="296.0"/><line x1="488.9" y1="296.0" x2="467.2" y2="272.8"/><line x1="350.0" y1="273.8" x2="350.0" y2="251.6"/><line x1="350.0" y1="251.6" x2="378.8" y2="242.5"/><line x1="500.9" y1="112.1" x2="515.6" y2="131.7"/><line x1="513.0" y1="196.0" x2="507.9" y2="177.0"/><line x1="461.1" y1="296.0" x2="467.2" y2="272.8"/><line x1="561.0" y1="225.8" x2="530.8" y2="210.8"/><line x1="418.6" y1="185.9" x2="401.3" y2="167.7"/><line x1="503.8" y1="269.1" x2="515.6" y2="235.9"/><line x1="600.0" y1="296.0" x2="600.0" y2="273.8"/><line x1="538.4" y1="145.4" x2="570.3" y2="144.0"/><line x1="350.0" y1="296.0" x2="350.0" y2="273.8"/><line x1="442.1" y1="177.0" x2="429.7" y2="155.2"/><line x1="553.2" y1="124.7" x2="570.3" y2="144.0"/><line x1="600.0" y1="118.2" x2="553.2" y2="124.7"/><line x1="515.6" y1="131.7" x2="553.2" y2="124.7"/><line x1="543.3" y1="190.1" x2="579.0" y2="185.8"/><line x1="475.0" y1="234.0" x2="503.8" y2="269.1"/><line x1="475.0" y1="234.0" x2="467.2" y2="272.8"/><line x1="507.9" y1="177.0" x2="538.4" y2="145.4"/><line x1="390.3" y1="259.5" x2="368.8" y2="265.2"/><line x1="475.0" y1="158.0" x2="452.6" y2="121.8"/><line x1="350.0" y1="184.9" x2="373.6" y2="175.3"/><line x1="538.4" y1="145.4" x2="553.2" y2="124.7"/><line x1="377.8" y1="96.0" x2="405.6" y2="96.0"/><line x1="507.9" y1="215.0" x2="530.8" y2="210.8"/><line x1="516.7" y1="296.0" x2="488.9" y2="296.0"/><line x1="350.0" y1="273.8" x2="377.8" y2="296.0"/><line x1="398.2" y1="228.7" x2="378.8" y2="242.5"/><line x1="536.0" y1="271.3" x2="549.5" y2="251.8"/><line x1="350.0" y1="229.3" x2="368.2" y2="198.7"/><line x1="350.0" y1="96.0" x2="377.8" y2="96.0"/><line x1="377.8" y1="96.0" x2="350.0" y2="118.2"/><line x1="544.4" y1="296.0" x2="516.7" y2="296.0"/><line x1="488.9" y1="96.0" x2="500.9" y2="112.1"/><line x1="513.0" y1="196.0" x2="543.3" y2="190.1"/><line x1="507.9" y1="177.0" x2="543.3" y2="190.1"/><line x1="516.7" y1="296.0" x2="503.8" y2="269.1"/><line x1="572.2" y1="296.0" x2="544.4" y2="296.0"/><line x1="377.8" y1="296.0" x2="390.3" y2="259.5"/><line x1="401.3" y1="167.7" x2="390.1" y2="119.0"/><line x1="429.7" y1="155.2" x2="434.3" y2="131.6"/><line x1="429.0" y1="264.7" x2="456.3" y2="254.0"/><line x1="442.1" y1="215.0" x2="434.1" y2="242.2"/><line x1="377.8" y1="96.0" x2="390.1" y2="119.0"/><line x1="560.7" y1="167.3" x2="570.3" y2="144.0"/><line x1="600.0" y1="273.8" x2="577.3" y2="270.3"/><line x1="544.4" y1="96.0" x2="553.2" y2="124.7"/><line x1="405.6" y1="96.0" x2="390.1" y2="119.0"/><line x1="350.0" y1="251.6" x2="350.0" y2="229.3"/><line x1="600.0" y1="229.3" x2="570.1" y2="251.6"/><line x1="409.5" y1="133.5" x2="434.3" y2="131.6"/><line x1="600.0" y1="251.6" x2="570.1" y2="251.6"/><line x1="390.3" y1="259.5" x2="398.2" y2="228.7"/><line x1="600.0" y1="207.1" x2="579.0" y2="185.8"/><line x1="433.3" y1="96.0" x2="461.1" y2="96.0"/><line x1="515.6" y1="131.7" x2="491.0" y2="130.8"/><line x1="577.3" y1="270.3" x2="549.5" y2="251.8"/><line x1="536.0" y1="271.3" x2="515.6" y2="235.9"/><line x1="544.4" y1="296.0" x2="577.3" y2="270.3"/><line x1="405.6" y1="96.0" x2="433.3" y2="96.0"/><line x1="600.0" y1="229.3" x2="561.0" y2="225.8"/><line x1="494.0" y1="163.1" x2="515.6" y2="131.7"/><line x1="503.8" y1="269.1" x2="467.2" y2="272.8"/><line x1="513.0" y1="196.0" x2="507.9" y2="215.0"/><line x1="350.0" y1="296.0" x2="377.8" y2="296.0"/><line x1="600.0" y1="140.4" x2="570.3" y2="144.0"/><line x1="368.2" y1="198.7" x2="373.6" y2="175.3"/><line x1="350.0" y1="96.0" x2="350.0" y2="118.2"/><line x1="456.0" y1="228.9" x2="456.3" y2="254.0"/><line x1="600.0" y1="162.7" x2="570.3" y2="144.0"/><line x1="390.3" y1="259.5" x2="378.8" y2="242.5"/><line x1="488.9" y1="296.0" x2="461.1" y2="296.0"/><line x1="429.0" y1="264.7" x2="467.2" y2="272.8"/><line x1="429.7" y1="155.2" x2="409.5" y2="133.5"/><line x1="516.7" y1="296.0" x2="536.0" y2="271.3"/><line x1="437.0" y1="196.0" x2="418.6" y2="185.9"/><line x1="429.0" y1="264.7" x2="404.3" y2="274.7"/><line x1="368.8" y1="265.2" x2="378.8" y2="242.5"/><line x1="373.6" y1="175.3" x2="403.1" y2="208.3"/><line x1="368.2" y1="198.7" x2="403.1" y2="208.3"/><line x1="456.0" y1="163.1" x2="434.3" y2="131.6"/><line x1="429.7" y1="155.2" x2="401.3" y2="167.7"/><line x1="600.0" y1="140.4" x2="600.0" y2="162.7"/><line x1="461.1" y1="96.0" x2="452.6" y2="121.8"/><line x1="350.0" y1="207.1" x2="350.0" y2="184.9"/><line x1="600.0" y1="229.3" x2="578.1" y2="209.5"/><line x1="507.9" y1="215.0" x2="494.0" y2="228.9"/><line x1="467.2" y1="272.8" x2="456.3" y2="254.0"/><line x1="434.1" y1="242.2" x2="456.3" y2="254.0"/><line x1="600.0" y1="251.6" x2="577.3" y2="270.3"/><line x1="390.3" y1="259.5" x2="404.3" y2="274.7"/><line x1="434.1" y1="242.2" x2="398.2" y2="228.7"/><line x1="494.0" y1="228.9" x2="515.6" y2="235.9"/><line x1="350.0" y1="229.3" x2="350.0" y2="207.1"/><line x1="442.1" y1="177.0" x2="456.0" y2="163.1"/><line x1="507.9" y1="177.0" x2="515.6" y2="131.7"/><line x1="373.6" y1="175.3" x2="401.3" y2="167.7"/><line x1="442.1" y1="177.0" x2="418.6" y2="185.9"/><line x1="456.0" y1="163.1" x2="429.7" y2="155.2"/><line x1="429.0" y1="264.7" x2="434.1" y2="242.2"/><line x1="456.0" y1="163.1" x2="452.6" y2="121.8"/><line x1="475.0" y1="234.0" x2="456.0" y2="228.9"/><line x1="600.0" y1="184.9" x2="579.0" y2="185.8"/><line x1="543.3" y1="190.1" x2="560.7" y2="167.3"/><line x1="350.0" y1="251.6" x2="368.8" y2="265.2"/><line x1="600.0" y1="296.0" x2="577.3" y2="270.3"/><line x1="538.4" y1="145.4" x2="543.3" y2="190.1"/><line x1="538.4" y1="145.4" x2="515.6" y2="131.7"/><line x1="503.8" y1="269.1" x2="536.0" y2="271.3"/><line x1="538.4" y1="145.4" x2="560.7" y2="167.3"/><line x1="572.2" y1="296.0" x2="577.3" y2="270.3"/><line x1="433.3" y1="96.0" x2="434.3" y2="131.6"/></g>
+<g><circle class="svg-node" cx="350.0" cy="96.0" r="3.6"/><circle class="svg-node" cx="600.0" cy="96.0" r="3.6"/><circle class="svg-node" cx="600.0" cy="296.0" r="3.6"/><circle class="svg-node" cx="350.0" cy="296.0" r="3.6"/><circle class="svg-node" cx="377.8" cy="96.0" r="3.6"/><circle class="svg-node" cx="600.0" cy="118.2" r="3.6"/><circle class="svg-node" cx="572.2" cy="296.0" r="3.6"/><circle class="svg-node" cx="350.0" cy="273.8" r="3.6"/><circle class="svg-node" cx="405.6" cy="96.0" r="3.6"/><circle class="svg-node" cx="600.0" cy="140.4" r="3.6"/><circle class="svg-node" cx="544.4" cy="296.0" r="3.6"/><circle class="svg-node" cx="350.0" cy="251.6" r="3.6"/><circle class="svg-node" cx="433.3" cy="96.0" r="3.6"/><circle class="svg-node" cx="600.0" cy="162.7" r="3.6"/><circle class="svg-node" cx="516.7" cy="296.0" r="3.6"/><circle class="svg-node" cx="350.0" cy="229.3" r="3.6"/><circle class="svg-node" cx="461.1" cy="96.0" r="3.6"/><circle class="svg-node" cx="600.0" cy="184.9" r="3.6"/><circle class="svg-node" cx="488.9" cy="296.0" r="3.6"/><circle class="svg-node" cx="350.0" cy="207.1" r="3.6"/><circle class="svg-node" cx="488.9" cy="96.0" r="3.6"/><circle class="svg-node" cx="600.0" cy="207.1" r="3.6"/><circle class="svg-node" cx="461.1" cy="296.0" r="3.6"/><circle class="svg-node" cx="350.0" cy="184.9" r="3.6"/><circle class="svg-node" cx="516.7" cy="96.0" r="3.6"/><circle class="svg-node" cx="600.0" cy="229.3" r="3.6"/><circle class="svg-node" cx="433.3" cy="296.0" r="3.6"/><circle class="svg-node" cx="350.0" cy="162.7" r="3.6"/><circle class="svg-node" cx="544.4" cy="96.0" r="3.6"/><circle class="svg-node" cx="600.0" cy="251.6" r="3.6"/><circle class="svg-node" cx="405.6" cy="296.0" r="3.6"/><circle class="svg-node" cx="350.0" cy="140.4" r="3.6"/><circle class="svg-node" cx="572.2" cy="96.0" r="3.6"/><circle class="svg-node" cx="600.0" cy="273.8" r="3.6"/><circle class="svg-node" cx="377.8" cy="296.0" r="3.6"/><circle class="svg-node" cx="350.0" cy="118.2" r="3.6"/><circle class="svg-node" cx="513.0" cy="196.0" r="3.6"/><circle class="svg-node" cx="507.9" cy="215.0" r="3.6"/><circle class="svg-node" cx="494.0" cy="228.9" r="3.6"/><circle class="svg-node" cx="475.0" cy="234.0" r="3.6"/><circle class="svg-node" cx="456.0" cy="228.9" r="3.6"/><circle class="svg-node" cx="442.1" cy="215.0" r="3.6"/><circle class="svg-node" cx="437.0" cy="196.0" r="3.6"/><circle class="svg-node" cx="442.1" cy="177.0" r="3.6"/><circle class="svg-node" cx="456.0" cy="163.1" r="3.6"/><circle class="svg-node" cx="475.0" cy="158.0" r="3.6"/><circle class="svg-node" cx="494.0" cy="163.1" r="3.6"/><circle class="svg-node" cx="507.9" cy="177.0" r="3.6"/><circle class="svg-node" cx="503.8" cy="269.1" r="3.6"/><circle class="svg-node" cx="538.4" cy="145.4" r="3.6"/><circle class="svg-node" cx="429.0" cy="264.7" r="3.6"/><circle class="svg-node" cx="543.3" cy="190.1" r="3.6"/><circle class="svg-node" cx="429.7" cy="155.2" r="3.6"/><circle class="svg-node" cx="418.6" cy="185.9" r="3.6"/><circle class="svg-node" cx="409.5" cy="133.5" r="3.6"/><circle class="svg-node" cx="500.9" cy="112.1" r="3.6"/><circle class="svg-node" cx="368.2" cy="198.7" r="3.6"/><circle class="svg-node" cx="467.2" cy="272.8" r="3.6"/><circle class="svg-node" cx="373.6" cy="175.3" r="3.6"/><circle class="svg-node" cx="434.3" cy="131.6" r="3.6"/><circle class="svg-node" cx="515.6" cy="131.7" r="3.6"/><circle class="svg-node" cx="452.6" cy="121.8" r="3.6"/><circle class="svg-node" cx="561.0" cy="225.8" r="3.6"/><circle class="svg-node" cx="390.3" cy="259.5" r="3.6"/><circle class="svg-node" cx="577.3" cy="270.3" r="3.6"/><circle class="svg-node" cx="491.0" cy="130.8" r="3.6"/><circle class="svg-node" cx="404.3" cy="274.7" r="3.6"/><circle class="svg-node" cx="368.8" cy="265.2" r="3.6"/><circle class="svg-node" cx="434.1" cy="242.2" r="3.6"/><circle class="svg-node" cx="560.7" cy="167.3" r="3.6"/><circle class="svg-node" cx="536.0" cy="271.3" r="3.6"/><circle class="svg-node" cx="456.3" cy="254.0" r="3.6"/><circle class="svg-node" cx="401.3" cy="167.7" r="3.6"/><circle class="svg-node" cx="578.1" cy="209.5" r="3.6"/><circle class="svg-node" cx="579.0" cy="185.8" r="3.6"/><circle class="svg-node" cx="530.8" cy="210.8" r="3.6"/><circle class="svg-node" cx="515.6" cy="235.9" r="3.6"/><circle class="svg-node" cx="553.2" cy="124.7" r="3.6"/><circle class="svg-node" cx="570.1" cy="251.6" r="3.6"/><circle class="svg-node" cx="403.1" cy="208.3" r="3.6"/><circle class="svg-node" cx="398.2" cy="228.7" r="3.6"/><circle class="svg-node" cx="549.5" cy="251.8" r="3.6"/><circle class="svg-node" cx="378.8" cy="242.5" r="3.6"/><circle class="svg-node" cx="390.1" cy="119.0" r="3.6"/><circle class="svg-node" cx="570.3" cy="144.0" r="3.6"/></g>
+<defs><marker id="arr-gnn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="svg-arrowhead"/></marker></defs>
+<line class="svg-flow" x1="296" y1="196" x2="330" y2="196" marker-end="url(#arr-gnn)"/>
 
-      <!-- 4: upcoming -->
-      <article class="entry entry--minor" id="gnn" aria-labelledby="gnn-title">
-        <p class="entry-no" aria-hidden="true">4</p>
-        <div class="entry-body">
+<g class="svg-focus"><line x1="475.0" y1="158.0" x2="491.0" y2="130.8"/><line x1="456.0" y1="163.1" x2="475.0" y2="158.0"/><line x1="475.0" y1="158.0" x2="494.0" y2="163.1"/><line x1="475.0" y1="158.0" x2="452.6" y2="121.8"/><circle cx="456.0" cy="163.1" r="4.6"/><circle cx="491.0" cy="130.8" r="4.6"/><circle cx="494.0" cy="163.1" r="4.6"/><circle cx="452.6" cy="121.8" r="4.6"/><circle cx="475.0" cy="158.0" r="6.5"/></g><text class="svg-note" x="350" y="330">message passing between neighbors</text></svg>
+          </div>
+          <p class="card-kicker"><span class="card-no">Project 4</span> <span class="status status-progress">Upcoming</span></p>
+          <h3 class="card-title"><a class="card-btn" href="#gnn" aria-controls="gnn" aria-expanded="false">3D FEA mesh-to-stress graph neural network surrogate</a></h3>
+          <p class="card-summary">Predict nodal stress fields directly from Nastran meshes by treating grid points as graph nodes and elements as edges.</p>
+          <p class="card-note">Research upcoming; no results claimed yet.</p>
+          <p class="card-tech">PyTorch Geometric GATv2 &middot; pyNastran</p>
+          <p class="card-cta" aria-hidden="true"><span class="cta-text">View project</span><span class="cta-hover">Click to know more</span><span class="cta-open">Hide details</span><span class="cta-arrow"></span></p>
+        </article>
+        <section class="panel panel--minor" id="gnn" aria-labelledby="gnn-title" tabindex="-1" style="--o-wide:6;--o-narrow:8">
+          <div class="panel-bar">
+            <p class="panel-no">Project 4 &middot; full write-up</p>
+            <button type="button" class="panel-close" data-collapse="gnn">Collapse <span aria-hidden="true">&uarr;</span></button>
+          </div>
           <header class="entry-head">
             <h3 id="gnn-title">3D FEA mesh-to-stress graph neural network surrogate</h3>
             <p class="entry-meta"><span class="status status-progress">Upcoming</span> PyTorch Geometric GATv2, pyNastran</p>
@@ -371,38 +475,46 @@
             <div><dt>Method</dt><dd>Read Nastran meshes with pyNastran, treat grid points as nodes and element connectivity as edges, and train an attention-based GNN (GATv2).</dd></div>
             <div><dt>Status</dt><dd>Research is upcoming; no results claimed yet.</dd></div>
           </dl>
-        </div>
-      </article>
+          <div class="panel-foot">
+            <button type="button" class="panel-close" data-collapse="gnn">Collapse project <span aria-hidden="true">&uarr;</span></button>
+          </div>
+        </section>
+      </div>
     </section>
 
     <!-- Publications and education -->
     <section class="papers container" id="publications" aria-labelledby="pubs-title">
-      <h2 id="pubs-title">Publications</h2>
-      <ol class="citations">
-        <li>
-          <p class="cite-venue">SAE APAC 2026, New Delhi &middot; Chettiar, A. et al.</p>
-          <p class="cite-title">A surrogate modeling approach for the weight optimization of a two wheeler chassis with PSD based durability validation</p>
-          <p class="cite-note">Conference paper presenting ML surrogate-driven chassis weight optimization validated against PSD-based durability testing. <a class="cite-link" href="https://doi.org/10.4271/2026-28-0207" target="_blank" rel="noopener noreferrer">doi:10.4271/2026-28-0207</a></p>
-        </li>
-        <li>
-          <p class="cite-venue"><cite>International Journal of Non-Linear Mechanics</cite>, vol.&nbsp;148, 2023 &middot; Manickam, G., Chettiar, A.</p>
-          <p class="cite-title">Nonlinear thermo-elastic stability of variable stiffness curvilinear fibres based layered composite beams by shear deformable trigonometric beam model coupled with modified constitutive equations</p>
-        </li>
-        <li>
-          <p class="cite-venue"><cite>Journal of Reinforced Plastics and Composites</cite>, 2023 &middot; Manickam, G., Chettiar, A.</p>
-          <p class="cite-title">Post-buckling of variable stiffness curvilinear fibre-reinforced general lay-up composite beams by sinusoidal shear flexible theory</p>
-        </li>
-      </ol>
-
-      <h2 id="edu-title">Education</h2>
-      <table class="edu">
-        <caption class="visually-hidden">Degrees</caption>
-        <thead><tr><th scope="col">Degree</th><th scope="col">Institute</th><th scope="col" class="num">CGPA</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">M.Tech, CAD/CAM</th><td>VIT Vellore</td><td class="num">9.67</td></tr>
-          <tr><th scope="row">B.E., Mechanical Engineering</th><td>DBIT Mumbai</td><td class="num">8.77</td></tr>
-        </tbody>
-      </table>
+      <div class="papers-grid">
+        <div class="papers-pubs">
+        <h2 id="pubs-title">Publications</h2>
+        <ol class="citations">
+          <li>
+            <p class="cite-venue">SAE APAC 2026, New Delhi &middot; Chettiar, A. et al.</p>
+            <p class="cite-title">A surrogate modeling approach for the weight optimization of a two wheeler chassis with PSD based durability validation</p>
+            <p class="cite-note">Conference paper presenting ML surrogate-driven chassis weight optimization validated against PSD-based durability testing. <a class="cite-link" href="https://doi.org/10.4271/2026-28-0207" target="_blank" rel="noopener noreferrer">doi:10.4271/2026-28-0207</a></p>
+          </li>
+          <li>
+            <p class="cite-venue"><cite>International Journal of Non-Linear Mechanics</cite>, vol.&nbsp;148, 2023 &middot; Manickam, G., Chettiar, A.</p>
+            <p class="cite-title">Nonlinear thermo-elastic stability of variable stiffness curvilinear fibres based layered composite beams by shear deformable trigonometric beam model coupled with modified constitutive equations</p>
+          </li>
+          <li>
+            <p class="cite-venue"><cite>Journal of Reinforced Plastics and Composites</cite>, 2023 &middot; Manickam, G., Chettiar, A.</p>
+            <p class="cite-title">Post-buckling of variable stiffness curvilinear fibre-reinforced general lay-up composite beams by sinusoidal shear flexible theory</p>
+          </li>
+        </ol>
+        </div>
+        <div class="papers-edu">
+        <h2 id="edu-title">Education</h2>
+        <table class="edu">
+          <caption class="visually-hidden">Degrees</caption>
+          <thead><tr><th scope="col">Degree</th><th scope="col">Institute</th><th scope="col" class="num">CGPA</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">M.Tech, CAD/CAM</th><td>VIT Vellore</td><td class="num">9.67</td></tr>
+            <tr><th scope="row">B.E., Mechanical Engineering</th><td>DBIT Mumbai</td><td class="num">8.77</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
     </section>
 
     <!-- Contact -->

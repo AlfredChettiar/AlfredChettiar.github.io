@@ -16,7 +16,7 @@ Personal recruiter portfolio for Alfred Chettiar, Lead CAE Durability & Simulati
 A physics-literate ML engineer: his edge is understanding the structural mechanics (durability, fatigue, FE) behind the models he builds, backed by industry results and a public, benchmarked surrogate-optimization project.
 
 ## Operating Context
-Visitors arrive from LinkedIn, email or a resume link (OpenGraph preview card exists). They scan the hero, impact metrics, project cards (filterable by domain), the P-01 "Architecture & Pipeline" detail with verified metrics and four key plots, publications and education, then contact.
+Visitors arrive from LinkedIn, email or a resume link (OpenGraph preview card exists). First pass is a skim: hero, key results, then four project cards (image, title, one-line summary, two headline numbers) in a 2×2 grid, publications and contact, all within about four desktop screens. A card opens its full write-up (Problem / Method / Result, figures) as a panel under its row; one panel at a time, collapsible, deep-linkable (e.g. `#psd-frame`).
 
 ## Capabilities and Constraints
 - Static HTML5, CSS3 and vanilla JS; no build step; deploys from `main` via GitHub Pages.
