@@ -13,7 +13,7 @@
   <meta property="og:site_name" content="Alfred Chettiar">
   <meta property="og:title" content="Alfred Chettiar | Lead CAE Durability &amp; Simulation Automation Engineer">
   <meta property="og:description" content="Physics-guided ML surrogates, PSD fatigue correlation (&gt;90%) and automated CAE DVP pipelines. 3.5+ years R&amp;D at Royal Enfield.">
-  <meta property="og:url" content="https://alfredchettiar.github.io">
+  <meta property="og:url" content="https://alfredchettiar.github.io/">
   <meta property="og:image" content="https://alfredchettiar.github.io/assets/og-image.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -170,7 +170,7 @@
                     <td class="dp-track" aria-hidden="true"><span class="dp-seg" style="--a:0.44;--b:0.514"></span><span class="dp-dot dp-dot--pub" style="--v:0.44"></span><span class="dp-dot dp-dot--rep" style="--v:0.514;--from:0.44"></span></td>
                   </tr>
                   <tr>
-                    <th scope="row">K-nearest neighbours</th>
+                    <th scope="row">K-nearest neighbors</th>
                     <td class="dp-num dp-pub">0.306</td>
                     <td class="dp-num">0.378</td>
                     <td class="dp-track" aria-hidden="true"><span class="dp-seg" style="--a:0.306;--b:0.378"></span><span class="dp-dot dp-dot--pub" style="--v:0.306"></span><span class="dp-dot dp-dot--rep" style="--v:0.378;--from:0.306"></span></td>
@@ -208,7 +208,7 @@
                   </tr>
                 </tbody>
               </table>
-              <figcaption><span class="fig-no">Figure 1.</span> Mean R&sup2; over ten standardised outputs (higher is better). <span class="key key-pub">Open</span> published (paper Table 4); <span class="key key-rep">filled</span> reproduced on the released data; <span class="key key-phys">blue</span> physics-informed models on the same folds.</figcaption>
+              <figcaption><span class="fig-no">Figure 1.</span> Mean R&sup2; over ten standardized outputs (higher is better). <span class="key key-pub">Open</span> published (paper Table 4); <span class="key key-rep">filled</span> reproduced on the released data; <span class="key key-phys">blue</span> physics-informed models on the same folds.</figcaption>
             </figure>
           </div>
 
@@ -224,7 +224,7 @@
         <p class="entry-no" aria-hidden="true">2</p>
         <div class="entry-body">
           <header class="entry-head">
-            <h3 id="psd-frame-title">Motorcycle frame weight optimisation with PSD-based durability: DOE, surrogate models and an FE-verified optimum</h3>
+            <h3 id="psd-frame-title">Motorcycle frame weight optimization with PSD-based durability: DOE, surrogate models and an FE-verified optimum</h3>
             <p class="entry-meta"><span class="status status-live">Published method, rebuilt end to end</span> Shell FE modal model, Dirlik spectral fatigue, Python (NumPy, SciPy, scikit-learn)</p>
           </header>
 
@@ -243,7 +243,7 @@
                     <li><b>Spectral fatigue</b> Modal frequency response to unit-g axle inputs, Dirlik cycle counting on the critical plane, Miner damage, life in laps</li>
                     <li><b>DOE</b> 100 maximin Latin-hypercube designs plus the baseline, solved in an automated loop</li>
                     <li><b>Surrogates</b> Moving least squares, response surface, radial basis functions and a Gaussian process, scored by leave-one-out</li>
-                    <li><b>Optimisation</b> Minimum mass with surrogate life minus 2&sigma; &ge; 100 laps on integer gauges; the optimum and three heavier designs re-solved in FE</li>
+                    <li><b>Optimization</b> Minimum mass with surrogate life minus 2&sigma; &ge; 100 laps on integer gauges; the optimum and three heavier designs re-solved in FE</li>
                     <li><b>Time-domain check</b> Hot-spot strain history: rainflow, Neuber correction, strain-life with Morrow mean stress</li>
                   </ol>
                 </dd>
@@ -254,7 +254,7 @@
                   <ul class="result-list">
                     <li><b>&minus;27% design-tube mass</b> (7.14 &rarr; 5.21&nbsp;kg); FE-verified life <b>221 laps</b> against the 100-lap target.</li>
                     <li><b>R&sup2; 0.997</b> leave-one-out for frame fatigue life (Gaussian process; typical error 16%).</li>
-                    <li><b>&minus;9% to +13%</b> surrogate error on four optimised designs re-solved in FE, all above the 2&sigma; bound.</li>
+                    <li><b>&minus;9% to +13%</b> surrogate error on four optimized designs re-solved in FE, all above the 2&sigma; bound.</li>
                     <li><b>97%</b> of the life variance comes from the cradle-tube thickness; thicker support tubes shorten cradle life.</li>
                   </ul>
                   <p class="fine">Fatigue is the only constraint; six of seven gauges end at the 1.2&nbsp;mm floor, and stiffness, strength and buckling are not checked. Generic frame geometry, not a production design.</p>
@@ -262,35 +262,54 @@
               </div>
             </dl>
 
-            <figure class="fig fig-img">
-              <a class="fig-link" href="assets/psd-frame/frame-model-life.webp" target="_blank" rel="noopener" aria-label="Open the full-size figure in a new tab"><img src="assets/psd-frame/frame-model-life.webp" width="1800" height="969" loading="lazy" decoding="async"
-                   alt="Left: shell model of a double-cradle motorcycle frame with seven colour-coded tube groups P1 to P7 and their wall thickness before and after optimisation. Right: fatigue-life contours before (minimum 380 laps) and after optimisation (minimum 221 laps, 5.21 kg) with the hot spot circled on the right cradle tube at the support-stay joint."></a>
-              <figcaption><span class="fig-no">Figure 2.</span> The frame model and its seven design variables (left), and the fatigue-life contour before (top) and after optimisation (bottom). The hot spot stays at the right cradle tube where the support stay joins it; life drops from 380 to 221 laps, still above the 100-lap target.</figcaption>
+            <figure class="fig fig-img fig-lead" id="fig-frame-model-life" data-gallery="psd">
+              <a class="fig-link" href="assets/psd-frame/frame-model-life.webp" target="_blank" rel="noopener">
+                <img src="assets/psd-frame/frame-model-life.webp" width="1800" height="969" loading="lazy" decoding="async"
+                     alt="Left: shell model of a double-cradle motorcycle frame with seven color-coded tube groups P1 to P7 and their wall thickness before and after optimization. Right: fatigue-life contours before (minimum 380 laps) and after optimization (minimum 221 laps, 5.21 kg) with the hot spot circled on the right cradle tube at the support-stay joint.">
+                <span class="fig-zoom" aria-hidden="true">Enlarge</span>
+                <span class="visually-hidden">Open Figure 2 full size</span>
+              </a>
+              <figcaption><span class="fig-no">Figure 2.</span> The frame model and its seven design variables (left), and the fatigue-life contour before (top) and after optimization (bottom). The hot spot stays at the right cradle tube where the support stay joins it; life drops from 380 to 221 laps, still above the 100-lap target.</figcaption>
             </figure>
 
-            <figure class="fig fig-img">
-              <a class="fig-link" href="assets/psd-frame/surrogate-accuracy.webp" target="_blank" rel="noopener" aria-label="Open the full-size figure in a new tab"><img src="assets/psd-frame/surrogate-accuracy.webp" width="1800" height="920" loading="lazy" decoding="async"
-                   alt="Left: table of leave-one-out R-squared and error factors for four surrogate models and four life outputs; the Gaussian process is best with R-squared 0.997 to 1.000. Middle: parity plot of Gaussian-process predicted versus FE fatigue life for 101 runs. Right: four optimised designs, surrogate prediction versus FE re-analysis, errors minus 9 to plus 13 percent."></a>
-              <figcaption><span class="fig-no">Figure 3.</span> Surrogate accuracy: leave-one-out scores for four model types (a), Gaussian-process predictions against FE life for all 101 runs (b), and the optimised designs re-solved in FE (c).</figcaption>
-            </figure>
-
-            <figure class="fig fig-img">
-              <a class="fig-link" href="assets/psd-frame/road-signal-psd.webp" target="_blank" rel="noopener" aria-label="Open the full-size figure in a new tab"><img src="assets/psd-frame/road-signal-psd.webp" width="1800" height="1003" loading="lazy" decoding="async"
-                   alt="Top: front-axle vertical acceleration over four laps of rough pave with quiet turn sections, 3.00 g RMS, and a one-second zoom showing front and rear channels. Bottom: power spectral density of the four axle channels with peaks marked at 16 Hz (wheel hop) and 51 Hz (cobble joints)."></a>
-              <figcaption><span class="fig-no">Figure 4.</span> Road load: the raw axle acceleration over four laps (a, with a 1&nbsp;s zoom) and its power spectral density (b). The dominant peaks are wheel hop near 16&nbsp;Hz and the cobble-joint frequency near 51&nbsp;Hz (c).</figcaption>
-            </figure>
-
-            <figure class="fig fig-img">
-              <a class="fig-link" href="assets/psd-frame/strain-rainflow.webp" target="_blank" rel="noopener" aria-label="Open the full-size figure in a new tab"><img src="assets/psd-frame/strain-rainflow.webp" width="1800" height="1078" loading="lazy" decoding="async"
-                   alt="Strain history at the hot spot of the optimised frame over four laps, a rainflow matrix of 2,778 cycles, a damage histogram showing that 82 cycles above the endurance range cause all damage, and cumulative damage over the repeat giving a strain-life of 10,648 laps."></a>
-              <figcaption><span class="fig-no">Figure 5.</span> Time-domain durability at the hot spot of the optimised frame: the strain history (a), its rainflow matrix (b), damage by strain range (c) and damage accumulation (d). The strain is the simulated response at that location (a virtual strain gauge). The strain-life basis uses the cyclic elastic-plastic curve, so it is less conservative than the elastic S-N line used for the lives in Figure 2.</figcaption>
-            </figure>
-
-            <figure class="fig fig-img">
-              <a class="fig-link" href="assets/psd-frame/design-insight.webp" target="_blank" rel="noopener" aria-label="Open the full-size figure in a new tab"><img src="assets/psd-frame/design-insight.webp" width="1800" height="708" loading="lazy" decoding="async"
-                   alt="Left: Sobol indices showing the cradle tubes account for 97 percent of fatigue-life variance. Middle: one-at-a-time effects; thickening the cradle multiplies life by 171, thickening the support tubes divides it by about three. Right: mass versus life for 101 DOE designs, the surrogate optimum front and the FE-verified optimised designs, with the optimum at 5.21 kg and 221 laps."></a>
-              <figcaption><span class="fig-no">Figure 6.</span> What drives life and what it costs in mass: Sobol sensitivity (a), one tube changed at a time (b), and mass against life for the 101 FE designs with the surrogate optimum front (c).</figcaption>
-            </figure>
+            <div class="fig-gallery">
+              <figure class="fig fig-img" id="fig-surrogate-accuracy" data-gallery="psd">
+                <a class="fig-link" href="assets/psd-frame/surrogate-accuracy.webp" target="_blank" rel="noopener">
+                  <img src="assets/psd-frame/surrogate-accuracy.webp" width="1800" height="920" loading="lazy" decoding="async"
+                       alt="Left: table of leave-one-out R-squared and error factors for four surrogate models and four life outputs; the Gaussian process is best with R-squared 0.997 to 1.000. Middle: parity plot of Gaussian-process predicted versus FE fatigue life for 101 runs. Right: four optimized designs, surrogate prediction versus FE re-analysis, errors minus 9 to plus 13 percent.">
+                  <span class="fig-zoom" aria-hidden="true">Enlarge</span>
+                  <span class="visually-hidden">Open Figure 3 full size</span>
+                </a>
+                <figcaption><span class="fig-no">Figure 3.</span> Surrogate accuracy: leave-one-out scores for four model types (a), Gaussian-process predictions against FE life for all 101 runs (b), and the optimized designs re-solved in FE (c).</figcaption>
+              </figure>
+              <figure class="fig fig-img" id="fig-design-insight" data-gallery="psd">
+                <a class="fig-link" href="assets/psd-frame/design-insight.webp" target="_blank" rel="noopener">
+                  <img src="assets/psd-frame/design-insight.webp" width="1800" height="708" loading="lazy" decoding="async"
+                       alt="Left: Sobol indices showing the cradle tubes account for 97 percent of fatigue-life variance. Middle: one-at-a-time effects; thickening the cradle multiplies life by 171, thickening the support tubes divides it by about three. Right: mass versus life for 101 DOE designs, the surrogate optimum front and the FE-verified optimized designs, with the optimum at 5.21 kg and 221 laps.">
+                  <span class="fig-zoom" aria-hidden="true">Enlarge</span>
+                  <span class="visually-hidden">Open Figure 4 full size</span>
+                </a>
+                <figcaption><span class="fig-no">Figure 4.</span> What drives life and what it costs in mass: Sobol sensitivity (a), one tube changed at a time (b), and mass against life for the 101 FE designs with the surrogate optimum front (c).</figcaption>
+              </figure>
+              <figure class="fig fig-img" id="fig-road-signal-psd" data-gallery="psd">
+                <a class="fig-link" href="assets/psd-frame/road-signal-psd.webp" target="_blank" rel="noopener">
+                  <img src="assets/psd-frame/road-signal-psd.webp" width="1800" height="1003" loading="lazy" decoding="async"
+                       alt="Top: front-axle vertical acceleration over four laps of rough pave with quiet turn sections, 3.00 g RMS, and a one-second zoom showing front and rear channels. Bottom: power spectral density of the four axle channels with peaks marked at 16 Hz (wheel hop) and 51 Hz (cobble joints).">
+                  <span class="fig-zoom" aria-hidden="true">Enlarge</span>
+                  <span class="visually-hidden">Open Figure 5 full size</span>
+                </a>
+                <figcaption><span class="fig-no">Figure 5.</span> Road load: the raw axle acceleration over four laps (a, with a 1&nbsp;s zoom) and its power spectral density (b). The dominant peaks are wheel hop near 16&nbsp;Hz and the cobble-joint frequency near 51&nbsp;Hz (c).</figcaption>
+              </figure>
+              <figure class="fig fig-img" id="fig-strain-rainflow" data-gallery="psd">
+                <a class="fig-link" href="assets/psd-frame/strain-rainflow.webp" target="_blank" rel="noopener">
+                  <img src="assets/psd-frame/strain-rainflow.webp" width="1800" height="1078" loading="lazy" decoding="async"
+                       alt="Strain history at the hot spot of the optimized frame over four laps, a rainflow matrix of 2,778 cycles, a damage histogram showing that 82 cycles above the endurance range cause all damage, and cumulative damage over the repeat giving a strain-life of 10,648 laps.">
+                  <span class="fig-zoom" aria-hidden="true">Enlarge</span>
+                  <span class="visually-hidden">Open Figure 6 full size</span>
+                </a>
+                <figcaption><span class="fig-no">Figure 6.</span> Time-domain durability at the hot spot of the optimized frame: the strain history (a), its rainflow matrix (b), damage by strain range (c) and damage accumulation (d). The strain is the simulated response at that location (a virtual strain gauge). The strain-life basis uses the cyclic elastic-plastic curve, so it is less conservative than the elastic S-N line used for the lives in Figure 2.</figcaption>
+              </figure>
+            </div>
           </div>
 
           <p class="entry-links">
@@ -361,17 +380,17 @@
       <h2 id="pubs-title">Publications</h2>
       <ol class="citations">
         <li>
-          <p class="cite-venue">SAE APAC 2026, New Delhi</p>
+          <p class="cite-venue">SAE APAC 2026, New Delhi &middot; Chettiar, A. et al.</p>
           <p class="cite-title">A surrogate modeling approach for the weight optimization of a two wheeler chassis with PSD based durability validation</p>
-          <p class="cite-note">Conference paper presenting ML surrogate-driven chassis weight optimization validated against PSD-based durability testing.</p>
+          <p class="cite-note">Conference paper presenting ML surrogate-driven chassis weight optimization validated against PSD-based durability testing. <a class="cite-link" href="https://doi.org/10.4271/2026-28-0207" target="_blank" rel="noopener noreferrer">doi:10.4271/2026-28-0207</a></p>
         </li>
         <li>
-          <p class="cite-venue"><cite>International Journal of Non-Linear Mechanics</cite>, 2023</p>
-          <p class="cite-title">Nonlinear thermo-elastic stability &amp; post-buckling of variable-stiffness composite beams</p>
+          <p class="cite-venue"><cite>International Journal of Non-Linear Mechanics</cite>, vol.&nbsp;148, 2023 &middot; Manickam, G., Chettiar, A.</p>
+          <p class="cite-title">Nonlinear thermo-elastic stability of variable stiffness curvilinear fibres based layered composite beams by shear deformable trigonometric beam model coupled with modified constitutive equations</p>
         </li>
         <li>
-          <p class="cite-venue"><cite>Journal of Reinforced Plastics and Composites</cite>, 2023</p>
-          <p class="cite-title">Nonlinear thermo-elastic stability &amp; post-buckling of variable-stiffness composite beams</p>
+          <p class="cite-venue"><cite>Journal of Reinforced Plastics and Composites</cite>, 2023 &middot; Manickam, G., Chettiar, A.</p>
+          <p class="cite-title">Post-buckling of variable stiffness curvilinear fibre-reinforced general lay-up composite beams by sinusoidal shear flexible theory</p>
         </li>
       </ol>
 
@@ -407,6 +426,24 @@
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Figure viewer (enhances the plain links above; the page works without it) -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-bar">
+      <p class="lightbox-count" id="lightbox-count"></p>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-btn" data-step="-1" aria-label="Previous figure">&larr; Prev</button>
+        <button type="button" class="lightbox-btn" data-step="1" aria-label="Next figure">Next &rarr;</button>
+        <a class="lightbox-btn" id="lightbox-open" href="#" target="_blank" rel="noopener">Original</a>
+        <button type="button" class="lightbox-btn lightbox-close" data-close aria-label="Close figure viewer">Close</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lightbox-stage">
+      <img id="lightbox-img" src="data:," alt="">
+    </div>
+    <p class="lightbox-hint">Scroll sideways or pinch to zoom.</p>
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </dialog>
 
   <script src="script.js" defer></script>
 </body>

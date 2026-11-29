@@ -27,10 +27,11 @@ Visitors arrive from LinkedIn, email or a resume link (OpenGraph preview card ex
 ## Evidence on Hand
 - Impact metrics and publications from SPEC.md.
 - P-01 (FRAMED benchmark) numbers come from `projects/framed/index.html`, generated from the structural-surrogate-optimizer repo's `models/framed/*.json`.
-- P-02 (PSD frame optimisation) numbers and figures come from `projects/psd-frame/README.md` and `assets/psd-frame/`. The full report lives in the repo only and is not linked from the main page (owner's choice).
+- P-02 (PSD frame optimization) numbers and figures come from `projects/psd-frame/README.md` and `assets/psd-frame/`. The full report lives in the repo only and is not linked from the main page (owner's choice).
 - Resume PDF: `assets/Alfred_Resume.pdf`. OG image: `assets/og-image.png`.
 - No testimonials, logos or employer artwork; do not fabricate any. Enterprise work is proprietary and described at a high level only.
-- Open content issue: both 2023 journal entries show the same title (SPEC.md gives one topic for two journals).
+- Journal titles and co-authors come from the résumé PDF (fixed Nov 2026; previously both 2023 entries showed the same title).
+- Spelling: American English (optimization, modeling, standardized), matching the résumé and the SAE paper title. Published paper titles are quoted verbatim, including their own spelling ("fibres").
 
 ## Product Principles
 1. Every number shown must be traceable to a source; no inflated or unverified claims.

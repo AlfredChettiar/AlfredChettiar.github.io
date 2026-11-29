@@ -1,4 +1,4 @@
-# Motorcycle frame weight optimisation with PSD-based durability
+# Motorcycle frame weight optimization with PSD-based durability
 
 **DOE, surrogate models and an FE-verified optimum: a full rebuild of the workflow in SAE 2026-28-0207**
 
@@ -19,15 +19,15 @@ Reference: *A Surrogate Modeling Approach for the Weight Optimization of a Two W
 - The optimum and three heavier designs from the mass–life front were re-solved in FE. The surrogate predictions are within −9 % to +13 %, and every FE life sits above the surrogate's 2σ lower bound.
 - The cradle-tube thickness explains 97 % of the variance in frame life. Thicker support tubes shorten cradle life, because they pull load into the cradle at the stay joint.
 
-![Frame model, design variables and fatigue life before and after optimisation](../../assets/psd-frame/frame-model-life.webp)
+![Frame model, design variables and fatigue life before and after optimization](../../assets/psd-frame/frame-model-life.webp)
 
-*Figure 1. Frame model and design variables (left); fatigue-life contour before (top right) and after optimisation (bottom right).*
+*Figure 1. Frame model and design variables (left); fatigue-life contour before (top right) and after optimization (bottom right).*
 
 ---
 
 ## 2. Problem
 
-The goal is the lightest set of tube wall thicknesses that still survives **100 laps** of a rough-pave durability route. A durability check is not cheap: each design needs an FE frequency-response solution and a spectral fatigue calculation over the whole frame. With seven thickness variables in 0.1 mm gauges there are 21⁷ ≈ 1.8 × 10⁹ candidate designs, so searching them directly in FE is out of reach. The workflow replaces the FE durability check with a validated surrogate, optimises on the surrogate, and then confirms the answer in FE.
+The goal is the lightest set of tube wall thicknesses that still survives **100 laps** of a rough-pave durability route. A durability check is not cheap: each design needs an FE frequency-response solution and a spectral fatigue calculation over the whole frame. With seven thickness variables in 0.1 mm gauges there are 21⁷ ≈ 1.8 × 10⁹ candidate designs, so searching them directly in FE is out of reach. The workflow replaces the FE durability check with a validated surrogate, optimizes on the surrogate, and then confirms the answer in FE.
 
 ---
 
@@ -61,16 +61,16 @@ The head stock (5 mm), support tube 5 and the weld seams are fixed. Design-tube 
 *Figure 2. Front-axle vertical acceleration over four laps (a), 1 s of front and rear vertical (top right), the four-channel PSD with its peaks (b), and the peak summary (c).*
 
 - **Road:** ISO 8608 class E rough pave on the straights and class A smooth asphalt in the turns. Each lap is 20 s of rough pave and 2.5 s of turn, and four laps make 90 s. A narrow-band cobble-joint component (0.15 m block pitch) is added to the rough sections.
-- **Vehicle:** each axle is a two-degree-of-freedom quarter car (sprung mass, unsprung mass, suspension, tyre) with a tyre contact-patch filter. The rear wheel sees the front wheel's road 0.168 s later (1.4 m wheelbase at 30 km/h). The fore-aft channels are partly correlated with the vertical ones.
+- **Vehicle:** each axle is a two-degree-of-freedom quarter car (sprung mass, unsprung mass, suspension, tire) with a tire contact-patch filter. The rear wheel sees the front wheel's road 0.168 s later (1.4 m wheelbase at 30 km/h). The fore-aft channels are partly correlated with the vertical ones.
 - **Levels:** 3.00 g RMS vertical and 1.50 g RMS fore-aft overall. Sampled at 512 Hz, band 0.5–100 Hz.
-- **Spectrum:** the front vertical PSD peaks at **16 Hz**, wheel hop of the unsprung mass on the tyre, which holds 39 % of the variance within ±25 %. A second peak at **51 Hz** comes from the cobble joints (30 km/h over 0.15 m blocks).
+- **Spectrum:** the front vertical PSD peaks at **16 Hz**, wheel hop of the unsprung mass on the tire, which holds 39 % of the variance within ±25 %. A second peak at **51 Hz** comes from the cobble joints (30 km/h over 0.15 m blocks).
 - **Fatigue input:** the 4 × 4 PSD matrix (auto-spectra plus complex cross-spectra) is estimated from the rough sections. It stands for 80 s of rough pave, which is one repeat of four laps. The turns add almost no damage.
 
 ---
 
 ## 5. Spectral fatigue method
 
-1. **Frequency response:** modal frequency response at 0.5–100 Hz to a unit-g base input on each of the four channels. The output is the generalised (modal) displacement of every mode, per channel and frequency.
+1. **Frequency response:** modal frequency response at 0.5–100 Hz to a unit-g base input on each of the four channels. The output is the generalized (modal) displacement of every mode, per channel and frequency.
 2. **Stress PSD:** at each element surface, the stress-tensor PSD is built from the modal stresses, the modal responses and the 4 × 4 input matrix, including the cross-spectra. It is resolved onto candidate planes, and the critical plane is the one with the worst normal-stress PSD.
 3. **Cycle distribution:** Dirlik's empirical range distribution from the spectral moments m₀, m₁, m₂ and m₄.
 4. **Damage:** S-N curve from the elastic line of the material's strain-life curve, with endurance at 2 × 10⁷ reversals, and Miner's rule. Life is reported in repeats and converted to laps (1 repeat = 4 laps). The target of 100 laps is 25 repeats.
@@ -91,14 +91,14 @@ The head stock (5 mm), support tube 5 and the weld seams are fixed. Design-tube 
 
 ![Surrogate accuracy and FE verification](../../assets/psd-frame/surrogate-accuracy.webp)
 
-*Figure 3. Leave-one-out accuracy of four surrogate types (a), Gaussian-process predictions against FE life (b), and the FE re-analysis of the optimised designs (c).*
+*Figure 3. Leave-one-out accuracy of four surrogate types (a), Gaussian-process predictions against FE life (b), and the FE re-analysis of the optimized designs (c).*
 
 - **Targets:** log₁₀ of fatigue life for the RH cradle, LH cradle, cross tube 4 and the frame minimum. Lives beyond the endurance cut-off are capped at 10⁷ repeats. Inputs are scaled to [0, 1].
 - **Models:**
   - *Moving least squares* (MLS), the method of the original paper: local quadratic fits with Gaussian weights, bandwidth tuned by leave-one-out.
   - *Quadratic response surface* with ridge regularisation.
   - *Thin-plate radial basis functions* with smoothing.
-  - *Gaussian process*: Matern 5/2 kernel, one length scale per variable, plus white noise.
+  - *Gaussian process*: Matérn 5/2 kernel, one length scale per variable, plus white noise.
 - **Validation:** leave-one-out on all 101 runs. Each run is predicted by a model fitted to the other 100.
 
 | Model | RH cradle R² | LH cradle R² | Cross 4 R² | Frame minimum R² | Typical life error (frame minimum) |
@@ -108,7 +108,7 @@ The head stock (5 mm), support tube 5 and the weld seams are fixed. Design-tube 
 | Radial basis functions | 0.996 | 0.997 | 0.984 | 0.988 | ×1.36 |
 | **Gaussian process** | **1.000** | **0.999** | **0.997** | **0.997** | **×1.16** |
 
-The Gaussian process is used for the optimisation, because it is the most accurate and its predictive standard deviation σ gives a built-in safety margin.
+The Gaussian process is used for the optimization, because it is the most accurate and its predictive standard deviation σ gives a built-in safety margin.
 
 ---
 
@@ -124,9 +124,9 @@ The Gaussian process is used for the optimisation, because it is the most accura
 
 ---
 
-## 9. Optimisation and FE verification
+## 9. Optimization and FE verification
 
-- **Problem:** minimise design-tube mass subject to, for every damaged tube group (RH cradle, LH cradle, cross tube 4) and for the frame minimum, Gaussian-process mean minus 2σ ≥ log₁₀(25 repeats). The variables are integer gauges.
+- **Problem:** minimize design-tube mass subject to, for every damaged tube group (RH cradle, LH cradle, cross tube 4) and for the frame minimum, Gaussian-process mean minus 2σ ≥ log₁₀(25 repeats). The variables are integer gauges.
 - **Solver:** differential evolution with integer variables, 5 seeds, best feasible result kept.
 - **Optimum:** cradle 1.6 mm, all other groups 1.2 mm, mass 5.21 kg (−27 %). The prediction is 203 laps, with a 2σ lower bound of 172 laps.
 - **Gauge step:** the next gauge down on the cradle, 1.5 mm, has a mean prediction of 118 laps, but its 2σ bound of 99 laps falls just below the target. So the optimum carries more margin than strictly required.
@@ -149,9 +149,9 @@ Every FE life is above the 2σ lower bound, and the critical location remains th
 
 ![Strain history, rainflow, damage and life at the hot spot](../../assets/psd-frame/strain-rainflow.webp)
 
-*Figure 5. Hot-spot strain history of the optimised frame over one repeat (a), its rainflow matrix (b), damage by strain range (c) and damage accumulation (d).*
+*Figure 5. Hot-spot strain history of the optimized frame over one repeat (a), its rainflow matrix (b), damage by strain range (c) and damage accumulation (d).*
 
-This analysis treats the strain at the hot spot of the optimised frame like the record of a strain gauge at that location. The strain history is the simulated surface strain along the critical direction under the four-lap road input. It is a virtual gauge, not a measured one.
+This analysis treats the strain at the hot spot of the optimized frame like the record of a strain gauge at that location. The strain history is the simulated surface strain along the critical direction under the four-lap road input. It is a virtual gauge, not a measured one.
 
 1. **Signal:** 90 s at 512 Hz. RMS 874 µε, peaks +3183 / −3429 µε.
 2. **Cycle counting:** three-point rainflow (ASTM E1049) gives 2,778 cycles per repeat.
