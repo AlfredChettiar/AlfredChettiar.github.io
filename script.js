@@ -70,6 +70,85 @@
     });
   });
 
+  /* ---------- Project cards: open one full write-up panel at a time ---------- */
+  // Without JS every panel is shown under its card (the .js class hides them).
+  var cardLinks = Array.prototype.slice.call(document.querySelectorAll(".card-btn"));
+  var panels = {};
+  cardLinks.forEach(function (link) {
+    var id = link.getAttribute("aria-controls");
+    var panel = document.getElementById(id);
+    if (panel) panels[id] = { panel: panel, link: link, card: link.closest(".card") };
+  });
+  var scrollBehavior = function () { return reduceMotion.matches ? "auto" : "smooth"; };
+  var clearHash = function () {
+    if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
+  };
+
+  function closePanel(id, restore) {
+    var p = panels[id];
+    if (!p || !p.panel.classList.contains("is-open")) return;
+    p.panel.classList.remove("is-open", "is-entering");
+    p.card.classList.remove("is-open");
+    p.link.setAttribute("aria-expanded", "false");
+    if (restore) {
+      clearHash();
+      var r = p.card.getBoundingClientRect();
+      if (r.top < 70 || r.bottom > window.innerHeight) p.card.scrollIntoView({ behavior: scrollBehavior(), block: "center" });
+      p.link.focus({ preventScroll: true });
+    }
+  }
+
+  function openPanel(id, target) {
+    var p = panels[id];
+    if (!p) return;
+    Object.keys(panels).forEach(function (other) { if (other !== id) closePanel(other, false); });
+    p.panel.classList.add("is-open", "is-entering");
+    p.card.classList.add("is-open");
+    p.link.setAttribute("aria-expanded", "true");
+    if (history.replaceState) history.replaceState(null, "", "#" + id);
+    var dest = target || p.panel;
+    // wait a frame so the closed panel above (if any) has collapsed before measuring
+    requestAnimationFrame(function () {
+      dest.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
+      p.panel.focus({ preventScroll: true });
+    });
+  }
+
+  cardLinks.forEach(function (link) {
+    link.addEventListener("click", function (e) {
+      e.preventDefault();
+      var id = link.getAttribute("aria-controls");
+      if (panels[id].panel.classList.contains("is-open")) closePanel(id, true);
+      else openPanel(id);
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-collapse]"), function (btn) {
+    btn.addEventListener("click", function () { closePanel(btn.getAttribute("data-collapse"), true); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".panel"), function (panel) {
+    panel.addEventListener("animationend", function () { panel.classList.remove("is-entering"); });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    var lb = document.getElementById("lightbox");
+    if (lb && lb.open) return; // the figure viewer handles its own Escape
+    Object.keys(panels).forEach(function (id) {
+      if (panels[id].panel.contains(document.activeElement)) closePanel(id, true);
+    });
+  });
+
+  // Deep links: #psd-frame opens that project; #fig-… opens the project holding it
+  function openFromHash() {
+    var id = decodeURIComponent(location.hash.slice(1));
+    if (!id) return;
+    if (panels[id]) return openPanel(id);
+    var el = document.getElementById(id);
+    var host = el && el.closest(".panel");
+    if (host && panels[host.id]) openPanel(host.id, el);
+  }
+  window.addEventListener("hashchange", openFromHash);
+  openFromHash();
+
   /* ---------- Figure viewer for the project 2 plates ---------- */
   // Each figure is a plain link to the full-size image; with a <dialog>-capable
   // browser the link opens the viewer instead, with prev/next and arrow keys.
