@@ -149,12 +149,14 @@
   window.addEventListener("hashchange", openFromHash);
   openFromHash();
 
-  /* ---------- Figure viewer for the project 2 plates ---------- */
+  /* ---------- Figure viewer for the project figure plates ---------- */
   // Each figure is a plain link to the full-size image; with a <dialog>-capable
   // browser the link opens the viewer instead, with prev/next and arrow keys.
   var box = document.getElementById("lightbox");
-  var figs = Array.prototype.slice.call(document.querySelectorAll('figure[data-gallery="psd"]'));
-  if (box && typeof box.showModal === "function" && figs.length) {
+  var allFigs = Array.prototype.slice.call(document.querySelectorAll("figure[data-gallery]"));
+  var figs = allFigs; // the gallery currently shown (one per project)
+  var galleryLabel = "Figures";
+  if (box && typeof box.showModal === "function" && allFigs.length) {
     var boxImg = document.getElementById("lightbox-img");
     var boxCap = document.getElementById("lightbox-caption");
     var boxCount = document.getElementById("lightbox-count");
@@ -171,20 +173,24 @@
       boxImg.src = img.currentSrc || img.src;
       boxImg.alt = img.alt;
       boxCap.innerHTML = cap ? cap.innerHTML : "";
-      boxCount.textContent = "Project 2 figures · " + (current + 1) + " of " + figs.length;
+      boxCount.textContent = galleryLabel + " · " + (current + 1) + " of " + figs.length;
       boxOpen.href = img.getAttribute("src");
       boxStage.scrollLeft = 0;
       boxStage.scrollTop = 0;
     };
 
-    figs.forEach(function (fig, i) {
+    allFigs.forEach(function (fig) {
       var link = fig.querySelector(".fig-link");
       if (!link) return;
       link.addEventListener("click", function (e) {
         if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return; // let "open in new tab" work
         e.preventDefault();
         opener = link;
-        show(i);
+        var name = fig.getAttribute("data-gallery");
+        figs = allFigs.filter(function (f) { return f.getAttribute("data-gallery") === name; });
+        var no = fig.closest(".panel") && fig.closest(".panel").querySelector(".panel-no");
+        galleryLabel = no ? no.textContent.split("·")[0].trim() + " figures" : "Figures";
+        show(figs.indexOf(fig));
         box.showModal();
       });
     });

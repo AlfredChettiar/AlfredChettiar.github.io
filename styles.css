@@ -927,3 +927,26 @@ cite { font-style: italic; }
   .panel { box-shadow: none; clip-path: none; background: none; }
   a { text-decoration: none; }
 }
+
+/* ---------- Project 4: blind-test strip and table ---------- */
+.fig-svg-frame { padding: clamp(8px, 1.2vw, 14px); background: var(--sheet); border: 1px solid var(--rule); border-radius: 3px; }
+.strip-svg { display: block; width: 100%; height: auto; }
+.strip-svg text { font-family: var(--font); fill: var(--ink-2); }
+.strip-band { fill: var(--data-tint); }
+.strip-zero { stroke: var(--ink); stroke-width: 1; }
+.strip-low { fill: var(--sheet); stroke: var(--ink); stroke-width: 2; }
+.strip-flag { fill: none; stroke: var(--ink-2); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.strip-pack { font-size: 15px; font-weight: 600; }
+.table-scroll { overflow-x: auto; }
+.table-scroll:focus-visible { outline: 2px solid var(--data); outline-offset: 3px; }
+.edu.blind { max-width: none; font-variant-numeric: tabular-nums; }
+.edu.blind caption { text-align: left; padding-bottom: 8px; font-size: var(--t-xs); color: var(--ink-3); }
+.edu.blind th, .edu.blind td { padding: 10px 16px 10px 0; white-space: nowrap; }
+.edu.blind .num { font-weight: 400; padding-left: 12px; }
+.edu.blind .best { color: var(--data); font-weight: 650; }
+.edu.blind .total th, .edu.blind .total td { border-top: 1px solid var(--ink); font-weight: 650; }
+@media (max-width: 640px) {
+  .entry-grid > * { min-width: 0; }
+  .fig-svg-frame { overflow-x: auto; }
+  .strip-svg { min-width: 600px; }
+}
