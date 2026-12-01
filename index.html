@@ -476,7 +476,7 @@
                     <li><b>Leak-free split</b> Train, validation and blind test are grouped by geometry. D1, D2 and D4 share meshes; a first split that ignored this let test meshes into training and was discarded</li>
                     <li><b>Two model families</b> Transolver (a transformer with physics attention) and MeshGraphNet (message passing over mesh edges), trained jointly on all six datasets and chosen on the validation set only</li>
                     <li><b>Training</b> AdamW with warm-up and cosine decay, a loss weighted toward peak-stress nodes, early stopping, mixed precision on free Colab and Kaggle T4 GPUs</li>
-                    <li><b>Trust</b> A four-seed ensemble; the spread of the predicted peak, plus checks against the training range, sets a trust grade of HIGH, MEDIUM or LOW</li>
+                    <li><b>Trust</b> A four-seed ensemble gives a spread on the predicted peak. A floor fitted on validation errors (never on the blind cases) turns it into a calibrated 95% band; the band width, plus checks against the training range, sets a trust grade of HIGH, MEDIUM or LOW</li>
                     <li><b>Delivery</b> A standalone predictor writes an OptiStruct <code>.fem</code> mesh and Altair ASCII results for HyperView, with a per-case report</li>
                   </ol>
                 </dd>
@@ -489,9 +489,10 @@
                     <li><b>2.7% mean peak-stress error</b> (worst 8.4%); 25 of 30 peaks within 5% of FEA and all 30 within 10%.</li>
                     <li><b>Transolver chosen over MeshGraphNet:</b> on new plate proportions (D3) MeshGraphNet fell to R&sup2; 0.65 with peak errors up to 52%.</li>
                     <li><b>Tuning plus ensembling</b> raised field R&sup2; from 0.979 to 0.9965 and cut mean peak error from 3.9% to 2.7%.</li>
+                    <li><b>Calibrated trust:</b> validation errors set a 6.35% floor on the peak band, and 26 of 30 blind peaks fall inside their band. The grade is honest but coarse: 28 MEDIUM, 2 LOW, none HIGH.</li>
                     <li><b>About 2.3&nbsp;s per case</b> on a CPU for all four ensemble members (median).</li>
                   </ul>
-                  <p class="fine">The 30 blind cases contain 21 unique meshes. One 217&nbsp;mm-hole geometry is over-predicted by 8% at the peak yet graded HIGH, because all four ensemble members share the bias; calibrating the uncertainty against validation errors is the next step. Plates only so far: no OptiStruct or 3D components yet.</p>
+                  <p class="fine">The 30 blind cases contain 21 unique meshes. The four peaks outside their band all come from one 217&nbsp;mm-hole geometry, 8% high with all four ensemble members agreeing. A single floor cannot single out such a case, so a per-case extrapolation check is the next step. Plates only so far: no OptiStruct or 3D components yet.</p>
                 </dd>
               </div>
             </dl>
@@ -499,37 +500,61 @@
             <figure class="fig" id="fig-strip">
               <div class="fig-svg-frame">
 <svg class="strip-svg" viewBox="0 0 720 380" role="img" aria-labelledby="strip-t">
-<title id="strip-t">Signed peak-stress error of the four-model Transolver ensemble on 30 blind test cases, grouped by dataset D1 to D6. All cases fall within plus or minus 10 percent; 25 of 30 within plus or minus 5 percent.</title>
+<title id="strip-t">Signed peak-stress error of the four-model Transolver ensemble on 30 blind test cases, grouped by dataset D1 to D6, each with its calibrated 95 percent band. 26 of 30 cases fall inside their band; the four outside are one 217 mm hole geometry, about 8 percent high. 28 cases are graded MEDIUM and 2 LOW.</title>
 <g class="svg-grid"><line x1="64" x2="704" y1="293.0" y2="293.0"/><line x1="64" x2="704" y1="235.5" y2="235.5"/><line x1="64" x2="704" y1="178.0" y2="178.0"/><line x1="64" x2="704" y1="120.5" y2="120.5"/><line x1="64" x2="704" y1="63.0" y2="63.0"/></g>
-<rect class="strip-band" x="64" width="640" y="120.5" height="115.0"/>
-<line class="strip-zero" x1="64" x2="704" y1="178.0" y2="178.0"/>
 <g class="svg-tick"><text x="56" y="298.0" text-anchor="end">-10%</text><text x="56" y="240.5" text-anchor="end">-5%</text><text x="56" y="183.0" text-anchor="end">0%</text><text x="56" y="125.5" text-anchor="end">+5%</text><text x="56" y="68.0" text-anchor="end">+10%</text></g>
 <text class="svg-label" x="64" y="22">Peak-stress error vs FEA, blind cases</text>
+<rect class="strip-band" x="68.1" width="10" y="104.9" height="146.2"/>
+<rect class="strip-band" x="86.4" width="10" y="102.3" height="151.5"/>
+<rect class="strip-band" x="104.7" width="10" y="104.5" height="146.9"/>
+<rect class="strip-band" x="141.3" width="10" y="104.9" height="146.3"/>
+<rect class="strip-band" x="159.6" width="10" y="102.3" height="151.3"/>
+<rect class="strip-band" x="177.9" width="10" y="104.6" height="146.9"/>
+<rect class="strip-band" x="214.4" width="10" y="40.0" height="276.0"/>
+<rect class="strip-band" x="232.7" width="10" y="101.0" height="154.0"/>
+<rect class="strip-band" x="251.0" width="10" y="96.7" height="162.5"/>
+<rect class="strip-band" x="269.3" width="10" y="99.1" height="157.7"/>
+<rect class="strip-band" x="287.6" width="10" y="40.0" height="276.0"/>
+<rect class="strip-band" x="324.1" width="10" y="104.9" height="146.2"/>
+<rect class="strip-band" x="342.4" width="10" y="104.9" height="146.2"/>
+<rect class="strip-band" x="360.7" width="10" y="102.3" height="151.5"/>
+<rect class="strip-band" x="379.0" width="10" y="102.3" height="151.5"/>
+<rect class="strip-band" x="397.3" width="10" y="104.5" height="146.9"/>
+<rect class="strip-band" x="415.6" width="10" y="104.5" height="146.9"/>
+<rect class="strip-band" x="452.1" width="10" y="101.6" height="152.8"/>
+<rect class="strip-band" x="470.4" width="10" y="103.4" height="149.3"/>
+<rect class="strip-band" x="488.7" width="10" y="104.4" height="147.2"/>
+<rect class="strip-band" x="525.3" width="10" y="93.9" height="168.3"/>
+<rect class="strip-band" x="543.6" width="10" y="94.8" height="166.5"/>
+<rect class="strip-band" x="561.9" width="10" y="102.7" height="150.6"/>
+<rect class="strip-band" x="580.1" width="10" y="99.5" height="157.1"/>
+<rect class="strip-band" x="598.4" width="10" y="101.4" height="153.2"/>
+<rect class="strip-band" x="616.7" width="10" y="104.9" height="146.2"/>
+<rect class="strip-band" x="635.0" width="10" y="101.3" height="153.3"/>
+<rect class="strip-band" x="653.3" width="10" y="97.5" height="161.1"/>
+<rect class="strip-band" x="671.6" width="10" y="97.4" height="161.2"/>
+<rect class="strip-band" x="689.9" width="10" y="104.8" height="146.5"/>
+<line class="strip-zero" x1="64" x2="704" y1="178.0" y2="178.0"/>
 <circle class="svg-data" cx="73.1" cy="166.8" r="5.5"/>
 <circle class="svg-data" cx="91.4" cy="141.1" r="5.5"/>
 <circle class="svg-data" cx="109.7" cy="84.5" r="5.5"/>
-<text class="strip-pack" x="91.4" y="340" text-anchor="middle">D1</text>
 <circle class="svg-data" cx="146.3" cy="166.5" r="5.5"/>
 <circle class="svg-data" cx="164.6" cy="141.5" r="5.5"/>
 <circle class="svg-data" cx="182.9" cy="85.5" r="5.5"/>
-<text class="strip-pack" x="164.6" y="340" text-anchor="middle">D2</text>
 <circle class="strip-low" cx="219.4" cy="274.4" r="5.5"/>
 <circle class="svg-data" cx="237.7" cy="180.6" r="5.5"/>
 <circle class="svg-data" cx="256.0" cy="174.6" r="5.5"/>
 <circle class="svg-data" cx="274.3" cy="170.1" r="5.5"/>
 <circle class="strip-low" cx="292.6" cy="125.6" r="5.5"/>
-<text class="strip-pack" x="256.0" y="340" text-anchor="middle">D3</text>
 <circle class="svg-data" cx="329.1" cy="166.8" r="5.5"/>
 <circle class="svg-data" cx="347.4" cy="166.8" r="5.5"/>
 <circle class="svg-data" cx="365.7" cy="141.1" r="5.5"/>
 <circle class="svg-data" cx="384.0" cy="141.1" r="5.5"/>
 <circle class="svg-data" cx="402.3" cy="84.5" r="5.5"/>
 <circle class="svg-data" cx="420.6" cy="84.5" r="5.5"/>
-<text class="strip-pack" x="374.9" y="340" text-anchor="middle">D4</text>
 <circle class="svg-data" cx="457.1" cy="189.8" r="5.5"/>
 <circle class="svg-data" cx="475.4" cy="175.7" r="5.5"/>
 <circle class="svg-data" cx="493.7" cy="166.3" r="5.5"/>
-<text class="strip-pack" x="475.4" y="340" text-anchor="middle">D5</text>
 <circle class="svg-data" cx="530.3" cy="232.0" r="5.5"/>
 <circle class="svg-data" cx="548.6" cy="212.9" r="5.5"/>
 <circle class="svg-data" cx="566.9" cy="202.7" r="5.5"/>
@@ -540,15 +565,20 @@
 <circle class="svg-data" cx="658.3" cy="175.9" r="5.5"/>
 <circle class="svg-data" cx="676.6" cy="170.8" r="5.5"/>
 <circle class="svg-data" cx="694.9" cy="169.5" r="5.5"/>
-<text class="strip-pack" x="612.6" y="340" text-anchor="middle">D6</text>
 <circle class="strip-flag" cx="109.7" cy="84.5" r="9"/>
 <circle class="strip-flag" cx="182.9" cy="85.5" r="9"/>
 <circle class="strip-flag" cx="402.3" cy="84.5" r="9"/>
 <circle class="strip-flag" cx="420.6" cy="84.5" r="9"/>
-<g class="svg-legend"><circle class="svg-data" cx="70" cy="366" r="5.5"/><text x="82" y="371">trust grade HIGH</text><circle class="strip-low" cx="224" cy="366" r="5.5"/><text x="236" y="371">LOW</text><circle class="strip-flag" cx="294" cy="366" r="9"/><text x="310" y="371">one 217 mm hole geometry, graded HIGH</text></g>
+<text class="strip-pack" x="91.4" y="340" text-anchor="middle">D1</text>
+<text class="strip-pack" x="164.6" y="340" text-anchor="middle">D2</text>
+<text class="strip-pack" x="256.0" y="340" text-anchor="middle">D3</text>
+<text class="strip-pack" x="374.9" y="340" text-anchor="middle">D4</text>
+<text class="strip-pack" x="475.4" y="340" text-anchor="middle">D5</text>
+<text class="strip-pack" x="612.6" y="340" text-anchor="middle">D6</text>
+<g class="svg-legend"><rect class="strip-band" x="64" y="358" width="10" height="16"/><text x="80" y="371">calibrated 95% band</text><circle class="svg-data" cx="248" cy="366" r="5.5"/><text x="260" y="371">MEDIUM</text><circle class="strip-low" cx="340" cy="366" r="5.5"/><text x="352" y="371">LOW</text><circle class="strip-flag" cx="410" cy="366" r="9"/><text x="426" y="371">outside its band (217 mm hole)</text></g>
 </svg>
               </div>
-              <figcaption><span class="fig-no">Figure 7.</span> Signed peak-stress error of the tuned four-model Transolver ensemble on each blind case, grouped by dataset. The shaded band is &plusmn;5%. Open markers are cases the predictor grades LOW; dashed rings mark the 217&nbsp;mm-hole geometry whose shared bias the trust grade misses.</figcaption>
+              <figcaption><span class="fig-no">Figure 7.</span> Signed peak-stress error of the tuned four-model Transolver ensemble on each blind case, grouped by dataset. Tinted bars show each prediction&rsquo;s calibrated 95% band (the two LOW cases have bands wider than the plot). Open markers are graded LOW; dashed rings mark the four cases outside their band, all one 217&nbsp;mm-hole geometry.</figcaption>
             </figure>
 
             <div class="table-scroll" role="region" aria-labelledby="blind-cap" tabindex="0">
@@ -574,40 +604,49 @@
             <figure class="fig fig-img fig-lead" id="fig-contour-d6" data-gallery="gnn">
               <a class="fig-link" href="assets/stress-field/contour-d6.webp" target="_blank" rel="noopener">
                 <img src="assets/stress-field/contour-d6.webp" width="1100" height="682" loading="lazy" decoding="async"
-                     alt="Blind case case31_Train638 from dataset D6: maximum principal stress from FEA and from the Transolver prediction, with nearly identical contours around the hole, and the absolute error map. Field R-squared 0.952, peak 150 versus 146 MPa.">
+                     alt="Blind case case31_Train638 from dataset D6: maximum principal stress from FEA and from the Transolver ensemble prediction, with nearly identical contours around the hole, and the absolute error map. Field R-squared 0.996, peak 147 versus 146 MPa.">
                 <span class="fig-zoom" aria-hidden="true">Enlarge</span>
                 <span class="visually-hidden">Open Figure 8 full size</span>
               </a>
-              <figcaption><span class="fig-no">Figure 8.</span> A blind D6 case (all seven plate parameters varied): FEA (left), prediction (middle) and absolute error (right), from the first single Transolver run: field R&sup2; 0.952, peak +3.1%. The tuned ensemble brings this case to R&sup2; 0.996 and +0.6%.</figcaption>
+              <figcaption><span class="fig-no">Figure 8.</span> A blind D6 case (all seven plate parameters varied): FEA (left), the tuned ensemble&rsquo;s prediction (middle) and absolute error (right): field R&sup2; 0.996, peak +0.6%, graded MEDIUM with a &plusmn;7.0% band. The first single run had R&sup2; 0.952 and +3.1% here.</figcaption>
             </figure>
 
             <div class="fig-gallery">
               <figure class="fig fig-img" id="fig-contour-d1" data-gallery="gnn">
                 <a class="fig-link" href="assets/stress-field/contour-d1.webp" target="_blank" rel="noopener">
                   <img src="assets/stress-field/contour-d1.webp" width="1100" height="682" loading="lazy" decoding="async"
-                       alt="Blind case case17_Train18 from dataset D1: FEA and Transolver stress contours and the absolute error. Field R-squared 0.985, peak 367 versus 381 MPa.">
+                       alt="Blind case case17_Train18 from dataset D1: FEA and Transolver ensemble stress contours and the absolute error. Field R-squared 0.9985, peak 393 versus 381 MPa.">
                   <span class="fig-zoom" aria-hidden="true">Enlarge</span>
                   <span class="visually-hidden">Open Figure 9 full size</span>
                 </a>
-                <figcaption><span class="fig-no">Figure 9.</span> A blind D1 case, first single run: field R&sup2; 0.985, peak &minus;3.7%. Tuned ensemble: R&sup2; 0.9985, peak +3.2%.</figcaption>
+                <figcaption><span class="fig-no">Figure 9.</span> A blind D1 case, tuned ensemble: field R&sup2; 0.9985, peak +3.2% (first single run: R&sup2; 0.985, peak &minus;3.7%).</figcaption>
               </figure>
               <figure class="fig fig-img" id="fig-contour-d3" data-gallery="gnn">
                 <a class="fig-link" href="assets/stress-field/contour-d3.webp" target="_blank" rel="noopener">
                   <img src="assets/stress-field/contour-d3.webp" width="1100" height="682" loading="lazy" decoding="async"
-                       alt="Blind case case14_Train35 from dataset D3, a plate with unusual proportions: FEA and Transolver stress contours and the absolute error. Field R-squared 0.938, peak 57 versus 58 MPa.">
+                       alt="Blind case case14_Train35 from dataset D3, a plate with unusual proportions: FEA and Transolver ensemble stress contours and the absolute error. Field R-squared 0.970, peak 53 versus 58 MPa.">
                   <span class="fig-zoom" aria-hidden="true">Enlarge</span>
                   <span class="visually-hidden">Open Figure 10 full size</span>
                 </a>
-                <figcaption><span class="fig-no">Figure 10.</span> A blind D3 case with unusual plate proportions, first single run: field R&sup2; 0.938, peak &minus;2.6%. The tuned ensemble raises R&sup2; to 0.970 but misses the peak by &minus;8.4%, the worst case in the test set, and grades it LOW.</figcaption>
+                <figcaption><span class="fig-no">Figure 10.</span> A blind D3 case with unusual plate proportions, tuned ensemble: field R&sup2; 0.970, but the peak is 8.4% low, the worst case in the test set. The four members disagree (14% spread), so the predictor grades it LOW (first single run: R&sup2; 0.938, peak &minus;2.6%).</figcaption>
+              </figure>
+              <figure class="fig fig-img" id="fig-contour-217mm" data-gallery="gnn">
+                <a class="fig-link" href="assets/stress-field/contour-217mm.webp" target="_blank" rel="noopener">
+                  <img src="assets/stress-field/contour-217mm.webp" width="1100" height="682" loading="lazy" decoding="async"
+                       alt="Blind case case18_Train19 from dataset D1, the 217 mm hole geometry: FEA and Transolver ensemble stress contours and the absolute error, largest at the two hole edges. Field R-squared 0.993, peak 523 versus 484 MPa.">
+                  <span class="fig-zoom" aria-hidden="true">Enlarge</span>
+                  <span class="visually-hidden">Open Figure 11 full size</span>
+                </a>
+                <figcaption><span class="fig-no">Figure 11.</span> The known limitation: a blind D1 case with a 217&nbsp;mm hole. The field matches (R&sup2; 0.993), but the peak is 8.1% high and all four members agree, so it lies outside its &plusmn;6.4% band. The same mesh appears in D2 and D4 with the same bias.</figcaption>
               </figure>
               <figure class="fig fig-img" id="fig-transolver-vs-mgn" data-gallery="gnn">
                 <a class="fig-link" href="assets/stress-field/transolver-vs-mgn.webp" target="_blank" rel="noopener">
                   <img src="assets/stress-field/transolver-vs-mgn.webp" width="1100" height="1364" loading="lazy" decoding="async"
                        alt="The same blind D3 case predicted by two models. Top, Transolver: field R-squared 0.959, peak 662 versus 699 MPa. Bottom, MeshGraphNet: field R-squared 0.650, peak 334 versus 699 MPa, missing the stress concentration at the hole.">
                   <span class="fig-zoom" aria-hidden="true">Enlarge</span>
-                  <span class="visually-hidden">Open Figure 11 full size</span>
+                  <span class="visually-hidden">Open Figure 12 full size</span>
                 </a>
-                <figcaption><span class="fig-no">Figure 11.</span> Why Transolver: on a coarse D3 mesh, smaller than any training mesh, Transolver (top) finds the peak within &minus;5.4% while MeshGraphNet (bottom) misses it by &minus;52%. The tuned ensemble gets +4.6% and still grades it LOW for being outside the training range.</figcaption>
+                <figcaption><span class="fig-no">Figure 12.</span> Why Transolver: on a coarse D3 mesh, smaller than any training mesh, Transolver (top) finds the peak within &minus;5.4% while MeshGraphNet (bottom) misses it by &minus;52%. The tuned ensemble gets +4.6% and still grades it LOW for being outside the training range.</figcaption>
               </figure>
             </div>
           </div>
