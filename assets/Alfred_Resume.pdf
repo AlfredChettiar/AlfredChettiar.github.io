@@ -1,276 +1,198 @@
-%PDF-1.3
+%PDF-1.4
 %ту╧╙
 1 0 obj
-<<
-/Type /Catalog
-/Pages 2 0 R
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 2 0 obj
-<<
-/Type /Pages
-/Kids [ 3 0 R 9 0 R ]
-/Count 2
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 3 0 obj
-<<
-/Type /Page
-/Parent 2 0 R
-/MediaBox [ 0 0 612 792 ]
-/Resources <<
-/Font <<
-/F1 4 0 R
-/F2 5 0 R
-/F3 6 0 R
-/F4 7 0 R
->>
->>
-/Contents 8 0 R
-/Annots [ 12 0 R ]
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<<
-/Type /Font
-/Subtype /Type1
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<<
-/Type /Font
-/Subtype /Type1
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
->>
+<< /Type /Pages /Kids [7 0 R 9 0 R] /Count 2 >>
 endobj
 6 0 obj
-<<
-/Type /Font
-/Subtype /Type1
-/BaseFont /Helvetica-Oblique
-/Encoding /WinAnsiEncoding
->>
-endobj
-7 0 obj
-<<
-/Type /Font
-/Subtype /Type1
-/BaseFont /Helvetica-BoldOblique
-/Encoding /WinAnsiEncoding
->>
-endobj
-8 0 obj
-<<
-/Length 8330
->>
+<< /Length 8550 >>
 stream
-BT /F2 15.64 Tf 0.059 0.090 0.165 rg 30.24 750.62 Td (Alfred Chettiar) Tj ET
-BT /F2 10.12 Tf 0.118 0.251 0.686 rg 144.49 750.62 Td (| Lead CAE Durability & Simulation Automation Engineer) Tj ET
-BT /F1 8.28 Tf 0.278 0.333 0.412 rg 30.24 735.86 Td (Chennai \(Open to Pune / Mumbai\) | +91 9867245462 | alfred.chettiar@gmail.com | linkedin.com/in/alfred-chettiar-0b3b53189 | alfredchettiar.github.io) Tj ET
-BT /F2 10.12 Tf 0.059 0.090 0.165 rg 30.24 710.89 Td (PROFESSIONAL SUMMARY) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 30.24 692.51 Td (Lead CAE durability and structural simulation engineer covering Finite Element Analysis \(FEA\), with 3+ years of R&D experience,) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 30.24 679.94 Td (taking global vehicle platforms from concept to mass production through virtual validation and multi-disciplinary optimization. Core) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 30.24 667.36 Td (strengths: structural dynamics, modal and frequency-response mechanics, PSD random vibration fatigue, and virtual-to-physical Road) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 30.24 654.79 Td (Load Data \(RLD\) correlation. Combines classical structural mechanics with simulation automation pipelines and physics-informed) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 30.24 642.22 Td (machine learning \(PIML\) surrogate models to shorten design exploration and get physical prototypes through sign-off with fewer loops.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 30.24 629.64 Td (Works with design, test and global R&D stakeholders and communicates results clearly.) Tj ET
-BT /F2 10.12 Tf 0.059 0.090 0.165 rg 30.24 609.12 Td (TECHNICAL SKILLS) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 591.74 Td (Х) Tj ET
-BT /F2 9.20 Tf 0.118 0.161 0.231 rg 42.90 591.74 Td (CAE & Simulation Solvers:) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 162.52 591.74 Td (Nastran \(SOL 101/103/108/111/112\), Abaqus, OptiStruct, Radioss, fe-safe, CAEfatigue, HyperWorks) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 579.17 Td (\(HyperMesh, HyperView, HyperGraph\), HyperStudy, SimLab, SimSolid, Creo Simulate.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 565.59 Td (Х) Tj ET
-BT /F2 9.20 Tf 0.118 0.161 0.231 rg 42.90 565.59 Td (CAD & Design Tools:) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 137.97 565.59 Td (Creo, SolidWorks, GD&T, DFM / DFA.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 552.02 Td (Х) Tj ET
-BT /F2 9.20 Tf 0.118 0.161 0.231 rg 42.90 552.02 Td (Programming, Machine Learning & Automation:) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 254.52 552.02 Td (Python \(Pandas, NumPy, Scikit-Learn, Tkinter\), Tcl/Tk, Google Apps Script,) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 539.45 Td (Data Studio.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 525.87 Td (Х) Tj ET
-BT /F2 9.20 Tf 0.118 0.161 0.231 rg 42.90 525.87 Td (Core Methodologies:) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 136.95 525.87 Td (Linear & Non-Linear Analysis, Strain-Life \(e-N\) & Stress-Life \(S-N\) Fatigue Analysis, Implicit & Explicit) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 513.30 Td (Dynamics, Crash & Shock Analysis, Thermal & Thermo-Mechanical Fundamentals \(Heat Transfer\), Random Vibration \(PSD\),) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 500.73 Td (Modal Analysis & Frequency Response, Road Load Data \(RLD\) Correlation, Mesh Morphing, Multi-Disciplinary DOE &) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 488.15 Td (Optimization, Weight Reduction.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 474.58 Td (Х) Tj ET
-BT /F2 9.20 Tf 0.118 0.161 0.231 rg 42.90 474.58 Td (Working Knowledge:) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 136.95 474.58 Td (ANSA, LS-DYNA.) Tj ET
-BT /F2 10.12 Tf 0.059 0.090 0.165 rg 30.24 455.56 Td (PROFESSIONAL EXPERIENCE) Tj ET
-BT /F2 9.20 Tf 0.059 0.090 0.165 rg 30.24 435.68 Td (Royal Enfield Ч Assistant Manager - Lead CAE Durability & Automation Engineer Ч Nov 2023 Ц Present | Chennai) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 421.60 Td (Х Lead CAE durability engineer for the global R&D teams in India and the UK, managing structural validation from early vehicle) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 409.03 Td (concept through mass production.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 395.46 Td (Х Built a Python \(Pandas, NumPy\) and Tcl/Tk automation pipeline that standardized 12+ durability Design Verification Plans & Reports) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 382.88 Td (\(DVP&R\) across multi-tool simulation setups and cut turnaround time by ~60%.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 369.31 Td (Х Replaced repeated FEA loops in early design with physics-guided machine learning surrogate models, so design teams could) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 356.74 Td (screen 1,000+ geometry options without waiting for heavy solver runs.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 343.16 Td (Х Ran full-vehicle static, crash, random vibration \(PSD\) and strain-life \(e-N\) fatigue analyses on chassis and suspension components;) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 330.59 Td (the prototypes built from them passed rig and track durability tests.) Tj ET
-BT /F2 9.20 Tf 0.059 0.090 0.165 rg 30.24 314.52 Td (Siemens \(Formerly Altair Engineering India\) Ч Student Intern Ч Sep 2022 Ц Nov 2023 | Chennai) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 300.44 Td (Х Supported automotive OEM clients with technical training, solver benchmarking and simulation workflows for structural analysis,) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 287.87 Td (composite optimization and rapid design exploration.) Tj ET
-BT /F2 10.12 Tf 0.059 0.090 0.165 rg 30.24 268.85 Td (KEY ENGINEERING PROJECTS) Tj ET
-BT /F2 9.20 Tf 0.059 0.090 0.165 rg 30.24 248.97 Td (Mesh-to-Stress Field Surrogate on Unseen FE Meshes \(In Progress\)) Tj ET
-BT /F3 8.74 Tf 0.118 0.251 0.686 rg 30.24 236.37 Td (Tech Stack:) Tj ET
-BT /F3 8.74 Tf 0.200 0.255 0.333 rg 78.82 236.37 Td (PyTorch, Transolver, MeshGraphNet, NumPy, Colab/Kaggle GPUs, OptiStruct/HyperView export) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 222.45 Td (Х Trained mesh-agnostic neural networks to predict the full max-principal stress field of a new FE mesh in seconds, on the NAFEMS) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 209.88 Td (plate-with-hole benchmark \(178 FE cases, 140 meshes\) with a geometry-grouped, leak-free train/validation/blind split.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 196.30 Td (Х Selected Transolver over MeshGraphNet; a tuned 4-seed ensemble reached field R▓ 0.9965 and 2.7% mean peak-stress error on) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 183.73 Td (30 blind cases \(all peaks within 10% of FEA\), at about 2.3 s per case on a CPU.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 170.16 Td (Х Added a calibrated 95% band and a HIGH/MEDIUM/LOW trust grade per prediction; results export to HyperView. Code and) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 157.58 Td (write-up at alfredchettiar.github.io; OptiStruct meshes next.) Tj ET
-BT /F2 9.20 Tf 0.059 0.090 0.165 rg 30.24 141.51 Td (Dynamic Crashworthiness & Subsystem Safety Validation) Tj ET
-BT /F3 8.74 Tf 0.118 0.251 0.686 rg 30.24 128.91 Td (Tech Stack:) Tj ET
-BT /F3 8.74 Tf 0.200 0.255 0.333 rg 78.82 128.91 Td (Radioss, HyperMesh, HyperView, HyperGraph) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 114.99 Td (Х Evaluated full-vehicle and subsystem crash performance under severe impacts against global regulatory safety standards.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 101.42 Td (Х Ran high-strain-rate explicit simulations of frontal collisions, pendulum impacts and side falls to map structural deformation and) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 88.85 Td (deceleration.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 75.27 Td (Х Guided changes to the energy-absorbing zones; the components then passed physical crash tests without unexpected failures.) Tj ET
+BT /F2 15.30 Tf 0.059 0.090 0.165 rg 30.24 750.62 Td (Alfred Chettiar) Tj ET
+BT /F2 9.90 Tf 0.118 0.251 0.686 rg 142.00 750.62 Td (| Lead CAE Durability & Simulation Automation Engineer) Tj ET
+BT /F1 8.10 Tf 0.278 0.333 0.412 rg 30.24 735.86 Td (Chennai \(Open to Pune / Mumbai\) | +91 9867245462 | alfred.chettiar@gmail.com | linkedin.com/in/alfred-chettiar-0b3b53189 | alfredchettiar.github.io) Tj ET
+BT /F2 9.90 Tf 0.059 0.090 0.165 rg 30.24 710.89 Td (PROFESSIONAL SUMMARY) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 30.24 692.51 Td (Lead CAE durability and structural simulation engineer covering Finite Element Analysis \(FEA\), with 3+ years of R&D experience, taking) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 30.24 679.94 Td (global vehicle platforms from concept to mass production through virtual validation and multi-disciplinary optimization. Core strengths:) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 30.24 667.36 Td (structural dynamics, modal and frequency-response mechanics, PSD random vibration fatigue, and virtual-to-physical Road Load Data) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 30.24 654.79 Td (\(RLD\) correlation. Combines classical structural mechanics with simulation automation pipelines and physics-informed machine learning) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 30.24 642.22 Td (\(PIML\) surrogate models to shorten design exploration and get physical prototypes through sign-off with fewer loops. Works with design,) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 30.24 629.64 Td (test and global R&D stakeholders and communicates results clearly.) Tj ET
+BT /F2 9.90 Tf 0.059 0.090 0.165 rg 30.24 609.12 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 591.74 Td (Х) Tj ET
+BT /F2 9.00 Tf 0.118 0.161 0.231 rg 42.71 591.74 Td (CAE & Simulation Solvers:) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 159.74 591.74 Td (Nastran \(SOL 101/103/108/111/112\), Abaqus, OptiStruct, Radioss, fe-safe, CAEfatigue, HyperWorks) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 579.17 Td (\(HyperMesh, HyperView, HyperGraph\), HyperStudy, SimLab, SimSolid, Creo Simulate.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 565.59 Td (Х) Tj ET
+BT /F2 9.00 Tf 0.118 0.161 0.231 rg 42.71 565.59 Td (CAD & Design Tools:) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 135.72 565.59 Td (Creo, SolidWorks, GD&T, DFM / DFA.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 552.02 Td (Х) Tj ET
+BT /F2 9.00 Tf 0.118 0.161 0.231 rg 42.71 552.02 Td (Programming, Machine Learning & Automation:) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 249.74 552.02 Td (Python \(PyTorch, NumPy, SciPy, Pandas, Scikit-Learn, Tkinter\), deep learning on) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 539.45 Td (FE meshes \(graph neural networks / MeshGraphNet, Transolver\), Gaussian-process and surrogate models, uncertainty calibration,) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 526.87 Td (Tcl/Tk, Git, Google Apps Script, Data Studio.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 513.30 Td (Х) Tj ET
+BT /F2 9.00 Tf 0.118 0.161 0.231 rg 42.71 513.30 Td (Core Methodologies:) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 134.72 513.30 Td (Linear & Non-Linear Analysis, Strain-Life \(e-N\) & Stress-Life \(S-N\) Fatigue Analysis, Implicit & Explicit) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 500.73 Td (Dynamics, Crash & Shock Analysis, Thermal & Thermo-Mechanical Fundamentals \(Heat Transfer\), Random Vibration \(PSD\), Modal) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 488.15 Td (Analysis & Frequency Response, Road Load Data \(RLD\) Correlation, Mesh Morphing, Multi-Disciplinary DOE & Optimization, Weight) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 475.58 Td (Reduction.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 462.01 Td (Х) Tj ET
+BT /F2 9.00 Tf 0.118 0.161 0.231 rg 42.71 462.01 Td (Working Knowledge:) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 134.72 462.01 Td (ANSA, LS-DYNA.) Tj ET
+BT /F2 9.90 Tf 0.059 0.090 0.165 rg 30.24 442.98 Td (PROFESSIONAL EXPERIENCE) Tj ET
+BT /F2 9.00 Tf 0.059 0.090 0.165 rg 30.24 423.10 Td (Royal Enfield Ч Assistant Manager - Lead CAE Durability & Automation Engineer Ч Nov 2023 Ц Present | Chennai) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 409.03 Td (Х Lead CAE durability engineer for the global R&D teams in India and the UK, managing structural validation from early vehicle concept) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 396.46 Td (through mass production.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 382.88 Td (Х Built a Python \(Pandas, NumPy\) and Tcl/Tk automation pipeline that standardized 12+ durability Design Verification Plans & Reports) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 370.31 Td (\(DVP&R\) across multi-tool simulation setups and cut turnaround time by ~60%.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 356.74 Td (Х Replaced repeated FEA loops in early design with physics-guided machine learning surrogate models, so design teams could screen) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 344.16 Td (1,000+ geometry options without waiting for heavy solver runs.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 330.59 Td (Х Ran full-vehicle static, crash, random vibration \(PSD\) and strain-life \(e-N\) fatigue analyses on chassis and suspension components; the) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 318.02 Td (prototypes built from them passed rig and track durability tests.) Tj ET
+BT /F2 9.00 Tf 0.059 0.090 0.165 rg 30.24 301.94 Td (Siemens \(Formerly Altair Engineering India\) Ч Student Intern Ч Sep 2022 Ц Nov 2023 | Chennai) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 287.87 Td (Х Supported automotive OEM clients with technical training, solver benchmarking and simulation workflows for structural analysis,) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 275.30 Td (composite optimization and rapid design exploration.) Tj ET
+BT /F2 9.90 Tf 0.059 0.090 0.165 rg 30.24 256.27 Td (KEY ENGINEERING PROJECTS) Tj ET
+BT /F2 9.00 Tf 0.059 0.090 0.165 rg 30.24 236.39 Td (Mesh-to-Stress Field Surrogate on Unseen FE Meshes \(In Progress\)) Tj ET
+BT /F3 8.55 Tf 0.118 0.251 0.686 rg 30.24 223.80 Td (Tech Stack:) Tj ET
+BT /F3 8.55 Tf 0.200 0.255 0.333 rg 77.76 223.80 Td (PyTorch, Transolver, MeshGraphNet, NumPy, Colab/Kaggle GPUs, OptiStruct/HyperView export) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 209.88 Td (Х Trained mesh-agnostic neural networks to predict the full max-principal stress field of a new FE mesh in seconds, on the NAFEMS) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 197.30 Td (plate-with-hole benchmark \(178 FE cases, 140 meshes\) with a geometry-grouped, leak-free train/validation/blind split.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 183.73 Td (Х Selected Transolver over MeshGraphNet; a tuned 4-seed ensemble reached field R▓ 0.9965 and 2.7% mean peak-stress error on 30) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 171.16 Td (blind cases \(all peaks within 10% of FEA\), at about 2.3 s per case on a CPU.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 157.58 Td (Х Added a calibrated 95% band and a HIGH/MEDIUM/LOW trust grade per prediction; results export to HyperView. Code and write-up at) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 145.01 Td (alfredchettiar.github.io; OptiStruct meshes next.) Tj ET
+BT /F2 9.00 Tf 0.059 0.090 0.165 rg 30.24 128.94 Td (Dynamic Crashworthiness & Subsystem Safety Validation) Tj ET
+BT /F3 8.55 Tf 0.118 0.251 0.686 rg 30.24 116.34 Td (Tech Stack:) Tj ET
+BT /F3 8.55 Tf 0.200 0.255 0.333 rg 77.76 116.34 Td (Radioss, HyperMesh, HyperView, HyperGraph) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 102.42 Td (Х Evaluated full-vehicle and subsystem crash performance under severe impacts against global regulatory safety standards.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 88.85 Td (Х Ran high-strain-rate explicit simulations of frontal collisions, pendulum impacts and side falls to map structural deformation and) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 76.27 Td (deceleration.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 62.70 Td (Х Guided changes to the energy-absorbing zones; the components then passed physical crash tests without unexpected failures.) Tj ET
 0.059 0.090 0.165 RG 1.25 w 30.24 731.11 m 581.76 731.11 l S
 0.580 0.639 0.722 RG 0.50 w 30.24 705.53 m 581.76 705.53 l S
 0.580 0.639 0.722 RG 0.50 w 30.24 603.76 m 581.76 603.76 l S
-0.580 0.639 0.722 RG 0.50 w 30.24 450.20 m 581.76 450.20 l S
-0.580 0.639 0.722 RG 0.50 w 30.24 263.49 m 581.76 263.49 l S
+0.580 0.639 0.722 RG 0.50 w 30.24 437.62 m 581.76 437.62 l S
+0.580 0.639 0.722 RG 0.50 w 30.24 250.91 m 581.76 250.91 l S
 endstream
 endobj
-9 0 obj
-<<
-/Type /Page
-/Parent 2 0 R
-/MediaBox [ 0 0 612 792 ]
-/Resources <<
-/Font <<
-/F1 4 0 R
-/F2 5 0 R
-/F3 6 0 R
-/F4 7 0 R
->>
->>
-/Contents 10 0 R
->>
+7 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 6 0 R >>
 endobj
-10 0 obj
-<<
-/Length 9006
->>
+8 0 obj
+<< /Length 9137 >>
 stream
-BT /F2 9.20 Tf 0.059 0.090 0.165 rg 30.24 757.28 Td (Automated Durability Validation & Data Pipeline) Tj ET
-BT /F3 8.74 Tf 0.118 0.251 0.686 rg 30.24 744.68 Td (Tech Stack:) Tj ET
-BT /F3 8.74 Tf 0.200 0.255 0.333 rg 78.82 744.68 Td (Python \(Pandas, NumPy, Tkinter\), Google Apps Script, HyperMesh) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 730.76 Td (Х Brought the durability DVPs of several R&D teams into one automated pipeline that runs across their different CAE tools.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 717.19 Td (Х Automated extraction of raw simulation results and wrote multi-run outputs into standard formats ready for statistical analysis.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 703.62 Td (Х Took manual file setup out of pre-processing, so engineers spend their time on the structural results instead.) Tj ET
-BT /F2 9.20 Tf 0.059 0.090 0.165 rg 30.24 687.54 Td (Full-Vehicle Durability & Structural Fatigue Validation) Tj ET
-BT /F3 8.74 Tf 0.118 0.251 0.686 rg 30.24 674.95 Td (Tech Stack:) Tj ET
-BT /F3 8.74 Tf 0.200 0.255 0.333 rg 78.82 674.95 Td (OptiStruct, fe-safe, Nastran \(SOL 101/111\), CAEfatigue, HyperMesh, HyperView, HyperGraph) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 661.02 Td (Х Validated chassis and suspension assemblies \(frames, swingarms, linkages\) against multi-directional operating loads to prevent) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 648.45 Td (fatigue failures in service.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 634.88 Td (Х Ran static, overload and strain-life \(e-N\) fatigue analyses across mission-specific load profiles, tracking residual plastic deformation,) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 622.31 Td (strain energy and cumulative damage.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 608.73 Td (Х Recommended targeted reinforcement of high-stress zones so components met OEM lifecycle durability targets before physical) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 596.16 Td (testing.) Tj ET
-BT /F2 9.20 Tf 0.059 0.090 0.165 rg 30.24 580.09 Td (Physics-Informed Surrogate Modeling) Tj ET
-BT /F3 8.74 Tf 0.118 0.251 0.686 rg 30.24 567.49 Td (Tech Stack:) Tj ET
-BT /F3 8.74 Tf 0.200 0.255 0.333 rg 78.82 567.49 Td (Python, Scikit-Learn, HyperStudy, OptiStruct) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 553.57 Td (Х Built a reduced-order surrogate of two-wheeler frame mass and PSD fatigue life versus tube wall thickness \(MELS DOE, moving) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 540.99 Td (least squares\), with cross-validated R▓ > 0.90.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 527.42 Td (Х Kept every design inside manufacturing limits and durability targets, and chained the OptiStruct and fatigue solvers in a Python) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 514.85 Td (batch loop.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 501.27 Td (Х Optimized tube thicknesses for a 10% frame mass reduction; the full FE check gave 108 laps against the 100-lap target. Published) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 488.70 Td (as SAE 2026-28-0207.) Tj ET
-BT /F2 9.20 Tf 0.059 0.090 0.165 rg 30.24 472.63 Td (Mesh Morphing & Impact-Based Shape Optimization) Tj ET
-BT /F3 8.74 Tf 0.118 0.251 0.686 rg 30.24 460.03 Td (Tech Stack:) Tj ET
-BT /F3 8.74 Tf 0.200 0.255 0.333 rg 78.82 460.03 Td (Radioss, HyperMesh, HyperView, HyperGraph, HyperStudy) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 446.11 Td (Х Studied how alloy-wheel impact deformation responds to cross-section thickness under high-strain-rate loading.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 432.54 Td (Х Ran a DOE shape-optimization study with mesh morphing to refine the wheel geometry and meet radial and lateral run-out targets.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 418.96 Td (Х Redistributed material where it mattered; simulation predictions correlated well with physical impact tests.) Tj ET
-BT /F2 9.20 Tf 0.059 0.090 0.165 rg 30.24 402.89 Td (Simulation-Driven Composite Design & Optimization) Tj ET
-BT /F3 8.74 Tf 0.118 0.251 0.686 rg 30.24 390.29 Td (Tech Stack:) Tj ET
-BT /F3 8.74 Tf 0.200 0.255 0.333 rg 78.82 390.29 Td (OptiStruct, Inspire Mold, Anisotropic Material Modeling, HyperMesh, HyperView, HyperGraph) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 376.37 Td (Х Designed a lightweight composite engine cover to support fuel efficiency targets while keeping its stiffness under dynamic operating) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 363.80 Td (loads.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 350.23 Td (Х Mapped fiber-orientation data from injection-molding simulation into the anisotropic structural analysis to capture real manufacturing) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 337.65 Td (effects.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 324.08 Td (Х Used topography optimization to raise the strength-to-weight ratio, giving a significant weight reduction that stays manufacturable.) Tj ET
-BT /F2 10.12 Tf 0.059 0.090 0.165 rg 30.24 305.06 Td (PUBLICATIONS) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 287.68 Td (Х Chettiar, A.S., Vinothkumar, V., Deepak, S., Praveen, K. "A Surrogate Modeling Approach for the Weight Optimization of a Two) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 275.10 Td (Wheeler Chassis with PSD Based Durability Validation." SAE Technical Paper 2026-28-0207, 2026.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 261.53 Td (Х Manickam, G., Haboussi, M., D'Ottavio, M., Kulkarni, V., Chettiar, A., Gunasekaran, V. "Nonlinear thermo-elastic stability of variable) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 248.96 Td (stiffness curvilinear fibres based layered composite beams by shear deformable trigonometric beam model coupled with modified) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 236.38 Td (constitutive equations." International Journal of Non-Linear Mechanics. 2023; 148: 104303.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 222.81 Td (Х Manickam, G., Chettiar, A. "Post-buckling of variable stiffness curvilinear fibre-reinforced general lay-up composite beams by) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 210.24 Td (sinusoidal shear flexible theory." Journal of Reinforced Plastics and Composites. 2024; 43: 149Ц168.) Tj ET
-BT /F2 10.12 Tf 0.059 0.090 0.165 rg 30.24 191.21 Td (ACCOMPLISHMENTS & AWARDS) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 173.83 Td (Х) Tj ET
-BT /F2 9.20 Tf 0.118 0.161 0.231 rg 42.90 173.83 Td (Centralized Chassis Durability Engineering Hub:) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 257.10 173.83 Td (Designed and launched a platform-specific intranet hub that consolidated) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 161.26 Td (critical durability standards, load cases, and automated simulation data accessibility across all vehicle programs.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 147.69 Td (Х) Tj ET
-BT /F2 9.20 Tf 0.118 0.161 0.231 rg 42.90 147.69 Td (Design-Stage Simulation Standardization:) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 228.46 147.69 Td (Standardized first-level structural validation workflows by benchmarking Creo Simulate) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 135.11 Td (against global CAE solver standards, empowering design engineers to run early checks and reducing core CAE queue times.) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 121.54 Td (Х) Tj ET
-BT /F2 9.20 Tf 0.118 0.161 0.231 rg 42.90 121.54 Td (Honors & Recognition:) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 145.63 121.54 Td (3x Trailblazer Award Winner at Royal Enfield \(June 2026, Dec 2025, Oct 2024\) for engineering excellence) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 108.97 Td (and CAE workflow automation | Merit Scholarship Awardee at VIT Vellore \(2021Ц2022\).) Tj ET
-BT /F2 10.12 Tf 0.059 0.090 0.165 rg 30.24 89.94 Td (EDUCATION & LANGUAGES) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 72.56 Td (Х) Tj ET
-BT /F2 9.20 Tf 0.118 0.161 0.231 rg 42.90 72.56 Td (Master of Technology \(M.Tech.\) in CAD/CAM:) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 243.26 72.56 Td (Vellore Institute of Technology \(VIT\), Vellore | CGPA: 9.67 / 10.0 \(2023\)) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 58.99 Td (Х) Tj ET
-BT /F2 9.20 Tf 0.118 0.161 0.231 rg 42.90 58.99 Td (Bachelor of Engineering \(B.E.\) in Mechanical Engineering:) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 300.04 58.99 Td (Don Bosco Institute of Technology, Mumbai | CGPA: 8.77 / 10.0) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 44.64 46.42 Td (\(2020\)) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 34.56 32.84 Td (Х) Tj ET
-BT /F2 9.20 Tf 0.118 0.161 0.231 rg 42.90 32.84 Td (Languages:) Tj ET
-BT /F1 9.20 Tf 0.118 0.161 0.231 rg 97.08 32.84 Td (English \(Professional Fluency\), Hindi, Marathi, Tamil) Tj ET
+BT /F2 9.00 Tf 0.059 0.090 0.165 rg 30.24 757.28 Td (Automated Durability Validation & Data Pipeline) Tj ET
+BT /F3 8.55 Tf 0.118 0.251 0.686 rg 30.24 744.68 Td (Tech Stack:) Tj ET
+BT /F3 8.55 Tf 0.200 0.255 0.333 rg 77.76 744.68 Td (Python \(Pandas, NumPy, Tkinter\), Google Apps Script, HyperMesh) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 730.76 Td (Х Brought the durability DVPs of several R&D teams into one automated pipeline that runs across their different CAE tools.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 717.19 Td (Х Automated extraction of raw simulation results and wrote multi-run outputs into standard formats ready for statistical analysis.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 703.62 Td (Х Took manual file setup out of pre-processing, so engineers spend their time on the structural results instead.) Tj ET
+BT /F2 9.00 Tf 0.059 0.090 0.165 rg 30.24 687.54 Td (Full-Vehicle Durability & Structural Fatigue Validation) Tj ET
+BT /F3 8.55 Tf 0.118 0.251 0.686 rg 30.24 674.95 Td (Tech Stack:) Tj ET
+BT /F3 8.55 Tf 0.200 0.255 0.333 rg 77.76 674.95 Td (OptiStruct, fe-safe, Nastran \(SOL 101/111\), CAEfatigue, HyperMesh, HyperView, HyperGraph) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 661.02 Td (Х Validated chassis and suspension assemblies \(frames, swingarms, linkages\) against multi-directional operating loads to prevent fatigue) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 648.45 Td (failures in service.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 634.88 Td (Х Ran static, overload and strain-life \(e-N\) fatigue analyses across mission-specific load profiles, tracking residual plastic deformation,) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 622.31 Td (strain energy and cumulative damage.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 608.73 Td (Х Recommended targeted reinforcement of high-stress zones so components met OEM lifecycle durability targets before physical testing.) Tj ET
+BT /F2 9.00 Tf 0.059 0.090 0.165 rg 30.24 592.66 Td (Physics-Informed Surrogate Modeling) Tj ET
+BT /F3 8.55 Tf 0.118 0.251 0.686 rg 30.24 580.06 Td (Tech Stack:) Tj ET
+BT /F3 8.55 Tf 0.200 0.255 0.333 rg 77.76 580.06 Td (Python, Scikit-Learn, HyperStudy, OptiStruct) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 566.14 Td (Х Built a reduced-order surrogate of two-wheeler frame mass and PSD fatigue life versus tube wall thickness \(MELS DOE, moving least) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 553.57 Td (squares\), with cross-validated R▓ > 0.90.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 539.99 Td (Х Kept every design inside manufacturing limits and durability targets, and chained the OptiStruct and fatigue solvers in a Python batch) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 527.42 Td (loop.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 513.85 Td (Х Optimized tube thicknesses for a 10% frame mass reduction; the full FE check gave 108 laps against the 100-lap target. Published as) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 501.27 Td (SAE 2026-28-0207. A later open rebuild on a generic frame with a Gaussian-process surrogate reached -27% design-tube mass) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 488.70 Td (\(alfredchettiar.github.io\).) Tj ET
+BT /F2 9.00 Tf 0.059 0.090 0.165 rg 30.24 472.63 Td (Mesh Morphing & Impact-Based Shape Optimization) Tj ET
+BT /F3 8.55 Tf 0.118 0.251 0.686 rg 30.24 460.03 Td (Tech Stack:) Tj ET
+BT /F3 8.55 Tf 0.200 0.255 0.333 rg 77.76 460.03 Td (Radioss, HyperMesh, HyperView, HyperGraph, HyperStudy) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 446.11 Td (Х Studied how alloy-wheel impact deformation responds to cross-section thickness under high-strain-rate loading.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 432.54 Td (Х Ran a DOE shape-optimization study with mesh morphing to refine the wheel geometry and meet radial and lateral run-out targets.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 418.96 Td (Х Redistributed material where it mattered; simulation predictions correlated well with physical impact tests.) Tj ET
+BT /F2 9.00 Tf 0.059 0.090 0.165 rg 30.24 402.89 Td (Simulation-Driven Composite Design & Optimization) Tj ET
+BT /F3 8.55 Tf 0.118 0.251 0.686 rg 30.24 390.29 Td (Tech Stack:) Tj ET
+BT /F3 8.55 Tf 0.200 0.255 0.333 rg 77.76 390.29 Td (OptiStruct, Inspire Mold, Anisotropic Material Modeling, HyperMesh, HyperView, HyperGraph) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 376.37 Td (Х Designed a lightweight composite engine cover to support fuel efficiency targets while keeping its stiffness under dynamic operating) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 363.80 Td (loads.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 350.23 Td (Х Mapped fiber-orientation data from injection-molding simulation into the anisotropic structural analysis to capture real manufacturing) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 337.65 Td (effects.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 324.08 Td (Х Used topography optimization to raise the strength-to-weight ratio, giving a significant weight reduction that stays manufacturable.) Tj ET
+BT /F2 9.90 Tf 0.059 0.090 0.165 rg 30.24 305.06 Td (PUBLICATIONS) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 287.68 Td (Х Chettiar, A.S., Vinothkumar, V., Deepak, S., Praveen, K. "A Surrogate Modeling Approach for the Weight Optimization of a Two) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 275.10 Td (Wheeler Chassis with PSD Based Durability Validation." SAE Technical Paper 2026-28-0207, 2026.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 261.53 Td (Х Manickam, G., Haboussi, M., D'Ottavio, M., Kulkarni, V., Chettiar, A., Gunasekaran, V. "Nonlinear thermo-elastic stability of variable) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 248.96 Td (stiffness curvilinear fibres based layered composite beams by shear deformable trigonometric beam model coupled with modified) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 236.38 Td (constitutive equations." International Journal of Non-Linear Mechanics. 2023; 148: 104303.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 222.81 Td (Х Manickam, G., Chettiar, A. "Post-buckling of variable stiffness curvilinear fibre-reinforced general lay-up composite beams by sinusoidal) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 210.24 Td (shear flexible theory." Journal of Reinforced Plastics and Composites. 2024; 43: 149Ц168.) Tj ET
+BT /F2 9.90 Tf 0.059 0.090 0.165 rg 30.24 191.21 Td (ACCOMPLISHMENTS & AWARDS) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 173.83 Td (Х) Tj ET
+BT /F2 9.00 Tf 0.118 0.161 0.231 rg 42.71 173.83 Td (Centralized Chassis Durability Engineering Hub:) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 252.26 173.83 Td (Designed and launched a platform-specific intranet hub that consolidated critical) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 161.26 Td (durability standards, load cases, and automated simulation data accessibility across all vehicle programs.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 147.69 Td (Х) Tj ET
+BT /F2 9.00 Tf 0.118 0.161 0.231 rg 42.71 147.69 Td (Design-Stage Simulation Standardization:) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 224.24 147.69 Td (Standardized first-level structural validation workflows by benchmarking Creo Simulate) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 135.11 Td (against global CAE solver standards, empowering design engineers to run early checks and reducing core CAE queue times.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 121.54 Td (Х) Tj ET
+BT /F2 9.00 Tf 0.118 0.161 0.231 rg 42.71 121.54 Td (Honors & Recognition:) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 143.22 121.54 Td (3x Trailblazer Award Winner at Royal Enfield \(June 2026, Dec 2025, Oct 2024\) for engineering excellence) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 108.97 Td (and CAE workflow automation | Merit Scholarship Awardee at VIT Vellore \(2021Ц2022\).) Tj ET
+BT /F2 9.90 Tf 0.059 0.090 0.165 rg 30.24 89.94 Td (EDUCATION & LANGUAGES) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 72.56 Td (Х) Tj ET
+BT /F2 9.00 Tf 0.118 0.161 0.231 rg 42.71 72.56 Td (Master of Technology \(M.Tech.\) in CAD/CAM:) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 238.73 72.56 Td (Vellore Institute of Technology \(VIT\), Vellore | CGPA: 9.67 / 10.0 \(2023\)) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 58.99 Td (Х) Tj ET
+BT /F2 9.00 Tf 0.118 0.161 0.231 rg 42.71 58.99 Td (Bachelor of Engineering \(B.E.\) in Mechanical Engineering:) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 294.27 58.99 Td (Don Bosco Institute of Technology, Mumbai | CGPA: 8.77 / 10.0) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 46.42 Td (\(2020\)) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 32.84 Td (Х) Tj ET
+BT /F2 9.00 Tf 0.118 0.161 0.231 rg 42.71 32.84 Td (Languages:) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 95.72 32.84 Td (English \(Professional Fluency\), Hindi, Marathi, Tamil) Tj ET
 0.580 0.639 0.722 RG 0.50 w 30.24 299.70 m 581.76 299.70 l S
 0.580 0.639 0.722 RG 0.50 w 30.24 185.85 m 581.76 185.85 l S
 0.580 0.639 0.722 RG 0.50 w 30.24 84.58 m 581.76 84.58 l S
 endstream
 endobj
-11 0 obj
-<<
-/Creator (CAE Job Command Center Resume Builder)
-/Producer (CAE Job Command Center Resume Builder)
->>
+9 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 8 0 R >>
 endobj
-12 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 493.89516 733.5 575.3538 744 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/URI (https\072\057\057alfredchettiar\056github\056io\057)
->>
-/P 3 0 R
->>
+10 0 obj
+<< /Type /Catalog /Pages 5 0 R >>
+endobj
+11 0 obj
+<< /Creator (CAE Job Command Center Resume Builder) /Producer (CAE Job Command Center Resume Builder) >>
 endobj
 xref
-0 13
+0 12
 0000000000 65535 f 
 0000000015 00000 n 
-0000000064 00000 n 
-0000000129 00000 n 
-0000000306 00000 n 
-0000000403 00000 n 
-0000000505 00000 n 
-0000000610 00000 n 
-0000000719 00000 n 
-0000009101 00000 n 
-0000009260 00000 n 
-0000018319 00000 n 
-0000018440 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000000319 00000 n 
+0000000428 00000 n 
+0000000491 00000 n 
+0000009093 00000 n 
+0000009249 00000 n 
+0000018438 00000 n 
+0000018594 00000 n 
+0000018644 00000 n 
 trailer
-<<
-/Size 13
-/Root 1 0 R
-/Info 11 0 R
->>
+<< /Size 12 /Root 10 0 R /Info 11 0 R >>
 startxref
-18632
+18765
 %%EOF
