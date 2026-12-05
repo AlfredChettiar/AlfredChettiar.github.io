@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261201">
+  <link rel="stylesheet" href="styles.css?v=20261205">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -107,156 +107,115 @@
       <div class="projects">
         <article class="card" style="--o-wide:1;--o-narrow:1">
           <div class="card-media">
-            <svg class="card-svg" viewBox="0 0 640 360" role="img" aria-labelledby="thumb-framed-t"><title id="thumb-framed-t">Mean R-squared by model: published values, the reproduction on the released data (all higher), and the best physics-informed model at 0.747</title>
-<g class="svg-grid"><line x1="237.5" y1="44" x2="237.5" y2="300"/><line x1="312.4" y1="44" x2="312.4" y2="300"/><line x1="387.3" y1="44" x2="387.3" y2="300"/><line x1="462.2" y1="44" x2="462.2" y2="300"/><line x1="537.1" y1="44" x2="537.1" y2="300"/><line x1="612.0" y1="44" x2="612.0" y2="300"/></g>
-<g class="svg-tick"><text x="237.5" y="324" text-anchor="middle">0.3</text><text x="312.4" y="324" text-anchor="middle">0.4</text><text x="387.3" y="324" text-anchor="middle">0.5</text><text x="462.2" y="324" text-anchor="middle">0.6</text><text x="537.1" y="324" text-anchor="middle">0.7</text><text x="612.0" y="324" text-anchor="middle">0.8</text></g>
-<text class="svg-label" x="186" y="70" text-anchor="end">AutoML (AutoGluon)</text>
-<line class="svg-seg" x1="465.9" y1="64" x2="564.8" y2="64"/>
-<circle class="svg-pub" cx="465.9" cy="64" r="7"/><circle class="svg-rep" cx="564.8" cy="64" r="7"/>
-<text class="svg-label" x="186" y="112" text-anchor="end">XGBoost</text>
-<line class="svg-seg" x1="458.4" y1="106" x2="530.3" y2="106"/>
-<circle class="svg-pub" cx="458.4" cy="106" r="7"/><circle class="svg-rep" cx="530.3" cy="106" r="7"/>
-<text class="svg-label" x="186" y="154" text-anchor="end">Neural network</text>
-<line class="svg-seg" x1="421.0" y1="148" x2="456.2" y2="148"/>
-<circle class="svg-pub" cx="421.0" cy="148" r="7"/><circle class="svg-rep" cx="456.2" cy="148" r="7"/>
-<text class="svg-label" x="186" y="196" text-anchor="end">Decision tree</text>
-<line class="svg-seg" x1="342.3" y1="190" x2="397.8" y2="190"/>
-<circle class="svg-pub" cx="342.3" cy="190" r="7"/><circle class="svg-rep" cx="397.8" cy="190" r="7"/>
-<text class="svg-label" x="186" y="238" text-anchor="end">K-nearest neighbors</text>
-<line class="svg-seg" x1="241.9" y1="232" x2="295.9" y2="232"/>
-<circle class="svg-pub" cx="241.9" cy="232" r="7"/><circle class="svg-rep" cx="295.9" cy="232" r="7"/>
-<text class="svg-label svg-label--data" x="186" y="280" text-anchor="end">Best + physics</text>
-<circle class="svg-best-ring" cx="572.3" cy="274" r="11"/><circle class="svg-data" cx="572.3" cy="274" r="7"/>
-<text class="svg-value" x="590.3" y="280">0.747</text>
-<text class="svg-head" x="186" y="26" text-anchor="end">Mean R²</text>
-<g class="svg-legend"><circle class="svg-pub" cx="206" cy="22" r="6"/><text x="218" y="27">published</text><circle class="svg-rep" cx="312" cy="22" r="6"/><text x="324" y="27">reproduced</text><circle class="svg-data" cx="432" cy="22" r="6"/><text x="444" y="27">physics features</text></g>
+            <svg class="card-svg" viewBox="0 0 640 360" role="img" aria-labelledby="thumb-copilot-t"><title id="thumb-copilot-t">Agent loop: plain-English request, LLM agent, typed tools, deck checks, CalculiX solve and a report that cites the DVP clause</title>
+<defs><marker id="arr-copilot" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="svg-arrowhead"/></marker></defs>
+<rect class="svg-box" x="20" y="48" width="184" height="80" rx="3"/>
+<text class="svg-step" x="36" y="81">1</text><text class="svg-box-t" x="60" y="81">Request</text><text class="svg-box-s" x="60" y="105">plain English</text>
+<rect class="svg-box svg-box--hub" x="228" y="48" width="184" height="80" rx="3"/>
+<text class="svg-step" x="244" y="81">2</text><text class="svg-box-t" x="268" y="81">LLM agent</text><text class="svg-box-s" x="268" y="105">plans, retrieves</text>
+<rect class="svg-box" x="436" y="48" width="184" height="80" rx="3"/>
+<text class="svg-step" x="452" y="81">3</text><text class="svg-box-t" x="476" y="81">Typed tools</text><text class="svg-box-s" x="476" y="105">load cases, material</text>
+<rect class="svg-box" x="436" y="196" width="184" height="80" rx="3"/>
+<text class="svg-step" x="452" y="229">4</text><text class="svg-box-t" x="476" y="229">Deck checks</text><text class="svg-box-s" x="476" y="253">units, BCs, balance</text>
+<rect class="svg-box" x="228" y="196" width="184" height="80" rx="3"/>
+<text class="svg-step" x="244" y="229">5</text><text class="svg-box-t" x="268" y="229">CalculiX</text><text class="svg-box-s" x="268" y="253">FE solve</text>
+<rect class="svg-box" x="20" y="196" width="184" height="80" rx="3"/>
+<text class="svg-step" x="36" y="229">6</text><text class="svg-box-t" x="60" y="229">Report</text><text class="svg-box-s" x="60" y="253">cites the DVP clause</text>
+<line class="svg-flow" x1="207" y1="88" x2="225" y2="88" marker-end="url(#arr-copilot)"/>
+<line class="svg-flow" x1="415" y1="88" x2="433" y2="88" marker-end="url(#arr-copilot)"/>
+<line class="svg-flow" x1="528" y1="131" x2="528" y2="193" marker-end="url(#arr-copilot)"/>
+<line class="svg-flow" x1="433" y1="236" x2="415" y2="236" marker-end="url(#arr-copilot)"/>
+<line class="svg-flow" x1="225" y1="236" x2="207" y2="236" marker-end="url(#arr-copilot)"/>
+<text class="svg-note" x="20" y="322">The LLM plans; checked Python tools do the engineering</text>
 </svg>
           </div>
-          <p class="card-kicker"><span class="card-no">Project 1</span> <span class="status status-live">Published report</span></p>
-          <h3 class="card-title"><a class="card-btn" href="#framed" aria-controls="framed" aria-expanded="false">FRAMED benchmark: reproducing a published frame-surrogate study, then adding physics</a></h3>
-          <p class="card-summary">Rebuilt a peer-reviewed surrogate benchmark (MIT DeCoDE Lab, 4,047 FE-simulated frames) and tested whether beam-theory features improve it.</p>
-          <ul class="card-stats"><li><b>11 of 11</b> dataset claims reproduce</li><li><b>R&sup2; 0.747</b> best physics-informed model</li></ul>
-          <p class="card-tech">PyTorch &middot; scikit-learn &middot; XGBoost &middot; AutoGluon</p>
+          <p class="card-kicker"><span class="card-no">Project 1</span> <span class="status status-progress">Work in progress</span></p>
+          <h3 class="card-title"><a class="card-btn" href="#copilot" aria-controls="copilot" aria-expanded="false">DVP Copilot: an LLM agent that turns a durability request into a checked FE run</a></h3>
+          <p class="card-summary">An engineer asks for a durability check in plain English. The agent finds the DVP clause, sets up load cases through typed, tested tools, checks the model and solves it.</p>
+          <ul class="card-stats"><li><b>LLM + FE</b> agent with typed tool calls</li><li><b>Benchmark</b> of requests, planned</li></ul>
+          <p class="card-tech">Python &middot; LLM tool calling &middot; RAG &middot; CalculiX &middot; Streamlit</p>
           <p class="card-cta" aria-hidden="true"><span class="cta-text">View project</span><span class="cta-hover">Click to know more</span><span class="cta-open">Hide details</span><span class="cta-arrow"></span></p>
         </article>
-        <section class="panel" id="framed" aria-labelledby="framed-title" tabindex="-1" style="--o-wide:3;--o-narrow:2">
+        <section class="panel" id="copilot" aria-labelledby="copilot-title" tabindex="-1" style="--o-wide:3;--o-narrow:2">
           <div class="panel-bar">
-            <p class="panel-no">Project 1 &middot; full write-up</p>
-            <button type="button" class="panel-close" data-collapse="framed">Collapse <span aria-hidden="true">&uarr;</span></button>
+            <p class="panel-no">Project 1 &middot; overview</p>
+            <button type="button" class="panel-close" data-collapse="copilot">Collapse <span aria-hidden="true">&uarr;</span></button>
           </div>
           <header class="entry-head">
-            <h3 id="framed-title">FRAMED benchmark: reproducing a published bicycle-frame surrogate study, then extending it with physics</h3>
-            <p class="entry-meta"><span class="status status-live">Published report</span> PyTorch, scikit-learn, XGBoost, AutoGluon</p>
+            <h3 id="copilot-title">DVP Copilot: an LLM agent that turns a plain-English durability request into a checked, solved FE run</h3>
+            <p class="entry-meta"><span class="status status-progress">Work in progress</span> Python, LLM tool calling, RAG, CalculiX, Streamlit</p>
           </header>
 
           <div class="entry-grid">
             <dl class="pmr">
               <div>
                 <dt>Problem</dt>
-                <dd>A peer-reviewed study (MIT DeCoDE Lab, <cite>Computer-Aided Design</cite>, 2023) released 4,047 FE-simulated tubular frames and a surrogate benchmark. Do its claims hold on the released data, and does structural physics improve the models?</dd>
+                <dd>Setting up a durability DVP run is repetitive expert work: find the right load cases in the DVP, apply them, check the model, solve and report. A general LLM can describe these steps, but it cannot be trusted to write a solver deck. One wrong boundary condition gives a confident, wrong answer.</dd>
               </div>
               <div>
                 <dt>Method</dt>
-                <dd>Re-derived the paper&rsquo;s dataset claims from the released file. Rebuilt its five regressors with the authors&rsquo; hyperparameters on 10&nbsp;&times;&nbsp;5-fold cross-validation. Added beam-theory features (area, EI, GJ, slenderness, analytic mass), log-scaled targets, guardrails and 95% intervals, scored on identical folds.</dd>
+                <dd>
+                  <ol class="pipeline">
+                    <li><b>Request</b> The engineer asks in plain English, for example &ldquo;vertical bump 3g and braking 1.5g on frame v3; check fatigue life against the 100-lap target&rdquo;</li>
+                    <li><b>Retrieval</b> The agent finds the matching clause in a library of synthetic DVP sheets</li>
+                    <li><b>Typed tools</b> The LLM never writes the deck itself. It calls tested Python functions with validated inputs: load model, apply load case, set material, solve, extract results</li>
+                    <li><b>Deck checks</b> Deterministic checks on units, missing constraints, free nodes, model mass and load balance. Failures go back to the agent; missing inputs go back to the engineer as a question</li>
+                    <li><b>Solve and report</b> CalculiX solves the generic double-cradle frame from Project 2, and the report cites the DVP clause it followed</li>
+                  </ol>
+                </dd>
               </div>
               <div>
                 <dt>Result</dt>
                 <dd>
+                  <p>Work in progress: no results are claimed yet. The planned evaluation:</p>
                   <ul class="result-list">
-                    <li><b>11 of 11</b> checkable dataset claims reproduce; the published model ranking holds.</li>
-                    <li><b>R&sup2; 0.747</b> and <b>&minus;13% MAE</b> for the best physics model against the best reproduced paper model. The R&sup2; gain is not significant over 5 folds (p&nbsp;=&nbsp;0.15).</li>
-                    <li><b>&minus;23.8% mass</b> and <b>&minus;30.5% in-plane deflection</b> for re-sized titanium frame 3853 at mean SF&nbsp;&ge;&nbsp;1. Surrogate-predicted, not FE re-verified.</li>
+                    <li>A benchmark of <b>50&ndash;80 requests</b> with known correct setups, including vague and invalid ones.</li>
+                    <li>Scored on <b>task success</b> and <b>wrong load-case or boundary-condition rate</b>, with and without retrieval, and an API model against a small local model.</li>
                   </ul>
+                  <p class="fine">Open, synthetic geometry and DVP sheets only; no Royal Enfield data. Builds on the proprietary DVP pipeline in Project 3.</p>
                 </dd>
               </div>
             </dl>
 
-            <figure class="fig" id="fig-r2">
-              <table class="dotplot">
-                <caption class="visually-hidden">Mean R&sup2; by model, published versus this study</caption>
-                <thead>
-                  <tr>
-                    <th scope="col">Model</th>
-                    <th scope="col" class="dp-num dp-pub">Published</th>
-                    <th scope="col" class="dp-num">This study</th>
-                    <th scope="col" class="dp-track dp-axis" aria-hidden="true"><span class="dp-tick" style="--v:0.3">0.3</span><span class="dp-tick" style="--v:0.4">0.4</span><span class="dp-tick" style="--v:0.5">0.5</span><span class="dp-tick" style="--v:0.6">0.6</span><span class="dp-tick" style="--v:0.7">0.7</span></th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr class="dp-group"><th scope="rowgroup" colspan="4">Paper models: published, then reproduced on the released data</th></tr>
-                  <tr>
-                    <th scope="row">AutoML (AutoGluon)</th>
-                    <td class="dp-num dp-pub">0.605</td>
-                    <td class="dp-num">0.737</td>
-                    <td class="dp-track" aria-hidden="true"><span class="dp-seg" style="--a:0.605;--b:0.737"></span><span class="dp-dot dp-dot--pub" style="--v:0.605"></span><span class="dp-dot dp-dot--rep" style="--v:0.737;--from:0.605"></span></td>
-                  </tr>
-                  <tr>
-                    <th scope="row">XGBoost</th>
-                    <td class="dp-num dp-pub">0.595</td>
-                    <td class="dp-num">0.691</td>
-                    <td class="dp-track" aria-hidden="true"><span class="dp-seg" style="--a:0.595;--b:0.691"></span><span class="dp-dot dp-dot--pub" style="--v:0.595"></span><span class="dp-dot dp-dot--rep" style="--v:0.691;--from:0.595"></span></td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Neural network</th>
-                    <td class="dp-num dp-pub">0.545</td>
-                    <td class="dp-num">0.592</td>
-                    <td class="dp-track" aria-hidden="true"><span class="dp-seg" style="--a:0.545;--b:0.592"></span><span class="dp-dot dp-dot--pub" style="--v:0.545"></span><span class="dp-dot dp-dot--rep" style="--v:0.592;--from:0.545"></span></td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Decision tree</th>
-                    <td class="dp-num dp-pub">0.440</td>
-                    <td class="dp-num">0.514</td>
-                    <td class="dp-track" aria-hidden="true"><span class="dp-seg" style="--a:0.44;--b:0.514"></span><span class="dp-dot dp-dot--pub" style="--v:0.44"></span><span class="dp-dot dp-dot--rep" style="--v:0.514;--from:0.44"></span></td>
-                  </tr>
-                  <tr>
-                    <th scope="row">K-nearest neighbors</th>
-                    <td class="dp-num dp-pub">0.306</td>
-                    <td class="dp-num">0.378</td>
-                    <td class="dp-track" aria-hidden="true"><span class="dp-seg" style="--a:0.306;--b:0.378"></span><span class="dp-dot dp-dot--pub" style="--v:0.306"></span><span class="dp-dot dp-dot--rep" style="--v:0.378;--from:0.306"></span></td>
-                  </tr>
-                  <tr class="dp-group"><th scope="rowgroup" colspan="4">This study: physics features added, same folds</th></tr>
-                  <tr class="dp-phys">
-                    <th scope="row">AutoGluon + physics</th>
-                    <td class="dp-num dp-pub"><span class="visually-hidden">not published</span><span aria-hidden="true">&ndash;</span></td>
-                    <td class="dp-num">0.747</td>
-                    <td class="dp-track" aria-hidden="true"><span class="dp-dot dp-dot--phys dp-dot--best" style="--v:0.747;--i:0"></span></td>
-                  </tr>
-                  <tr class="dp-phys">
-                    <th scope="row">Deep ensemble + physics</th>
-                    <td class="dp-num dp-pub"><span class="visually-hidden">not published</span><span aria-hidden="true">&ndash;</span></td>
-                    <td class="dp-num">0.734</td>
-                    <td class="dp-track" aria-hidden="true"><span class="dp-dot dp-dot--phys" style="--v:0.734;--i:1"></span></td>
-                  </tr>
-                  <tr class="dp-phys">
-                    <th scope="row">Physics-guided MLP</th>
-                    <td class="dp-num dp-pub"><span class="visually-hidden">not published</span><span aria-hidden="true">&ndash;</span></td>
-                    <td class="dp-num">0.717</td>
-                    <td class="dp-track" aria-hidden="true"><span class="dp-dot dp-dot--phys" style="--v:0.717;--i:2"></span></td>
-                  </tr>
-                  <tr class="dp-phys">
-                    <th scope="row">XGBoost + physics</th>
-                    <td class="dp-num dp-pub"><span class="visually-hidden">not published</span><span aria-hidden="true">&ndash;</span></td>
-                    <td class="dp-num">0.705</td>
-                    <td class="dp-track" aria-hidden="true"><span class="dp-dot dp-dot--phys" style="--v:0.705;--i:3"></span></td>
-                  </tr>
-                  <tr class="dp-phys">
-                    <th scope="row">Gaussian process + physics</th>
-                    <td class="dp-num dp-pub"><span class="visually-hidden">not published</span><span aria-hidden="true">&ndash;</span></td>
-                    <td class="dp-num">0.651</td>
-                    <td class="dp-track" aria-hidden="true"><span class="dp-dot dp-dot--phys" style="--v:0.651;--i:4"></span></td>
-                  </tr>
-                </tbody>
-              </table>
-              <figcaption><span class="fig-no">Figure 1.</span> Mean R&sup2; over ten standardized outputs (higher is better). <span class="key key-pub">Open</span> published (paper Table 4); <span class="key key-rep">filled</span> reproduced on the released data; <span class="key key-phys">blue</span> physics-informed models on the same folds.</figcaption>
+            <figure class="fig" id="fig-copilot">
+              <svg class="card-svg" style="height:auto" viewBox="0 0 680 480" role="img" aria-labelledby="fig-copilot-t"><title id="fig-copilot-t">Planned DVP Copilot architecture: the engineer's request goes to an LLM agent, which retrieves the DVP clause and calls typed tools; deck checks send failures back to the agent and pass valid models to a CalculiX solve, whose report returns to the engineer</title>
+<defs><marker id="arr-copilot-fig" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="svg-arrowhead"/></marker></defs>
+<rect class="svg-box" x="20" y="40" width="180" height="80" rx="3"/>
+<text class="svg-step" x="34" y="73">1</text><text class="svg-box-t" x="56" y="73">Engineer</text><text class="svg-box-s" x="56" y="97">plain-English request</text>
+<rect class="svg-box svg-box--hub" x="250" y="40" width="180" height="80" rx="3"/>
+<text class="svg-step" x="264" y="73">2</text><text class="svg-box-t" x="286" y="73">LLM agent</text><text class="svg-box-s" x="286" y="97">plans, calls tools</text>
+<rect class="svg-box" x="480" y="40" width="180" height="80" rx="3"/>
+<text class="svg-step" x="494" y="73">3</text><text class="svg-box-t" x="516" y="73">DVP library</text><text class="svg-box-s" x="516" y="97">retrieval (RAG)</text>
+<rect class="svg-box" x="250" y="185" width="180" height="80" rx="3"/>
+<text class="svg-step" x="264" y="218">4</text><text class="svg-box-t" x="286" y="218">Typed tools</text><text class="svg-box-s" x="286" y="242">validated inputs</text>
+<rect class="svg-box" x="480" y="185" width="180" height="80" rx="3"/>
+<text class="svg-step" x="494" y="218">5</text><text class="svg-box-t" x="516" y="218">Deck checks</text><text class="svg-box-s" x="516" y="242">units, BCs, balance</text>
+<rect class="svg-box" x="480" y="330" width="180" height="80" rx="3"/>
+<text class="svg-step" x="494" y="363">6</text><text class="svg-box-t" x="516" y="363">CalculiX</text><text class="svg-box-s" x="516" y="387">FE solve, results</text>
+<rect class="svg-box" x="250" y="330" width="180" height="80" rx="3"/>
+<text class="svg-step" x="264" y="363">7</text><text class="svg-box-t" x="286" y="363">Report</text><text class="svg-box-s" x="286" y="387">cites the DVP clause</text>
+<line class="svg-flow" x1="204" y1="80" x2="246" y2="80" marker-start="url(#arr-copilot-fig)" marker-end="url(#arr-copilot-fig)"/>
+<line class="svg-flow" x1="434" y1="80" x2="476" y2="80" marker-start="url(#arr-copilot-fig)" marker-end="url(#arr-copilot-fig)"/>
+<line class="svg-flow" x1="340" y1="124" x2="340" y2="181" marker-end="url(#arr-copilot-fig)"/>
+<line class="svg-flow" x1="434" y1="225" x2="476" y2="225" marker-end="url(#arr-copilot-fig)"/>
+<line class="svg-flow svg-flow--loop" x1="522" y1="182" x2="436" y2="124" marker-end="url(#arr-copilot-fig)"/>
+<text class="svg-box-s" x="522" y="160">fail: back to agent</text>
+<line class="svg-flow" x1="570" y1="269" x2="570" y2="326" marker-end="url(#arr-copilot-fig)"/>
+<text class="svg-box-s" x="580" y="302">pass</text>
+<line class="svg-flow" x1="476" y1="370" x2="434" y2="370" marker-end="url(#arr-copilot-fig)"/>
+<polyline class="svg-flow" points="246,370 110,370 110,124" fill="none" marker-end="url(#arr-copilot-fig)"/>
+<text class="svg-box-s" x="120" y="300">report to engineer</text>
+<text class="svg-note" x="20" y="455">Planned evaluation replays a benchmark of requests through this loop.</text>
+</svg>
+              <figcaption><span class="fig-no">Figure 1.</span> Planned architecture. The LLM plans and retrieves; every engineering step after it runs in checked Python code. The dashed path returns failed deck checks to the agent.</figcaption>
             </figure>
           </div>
 
           <p class="entry-links">
-            <a href="projects/framed/">Read the benchmark report</a>
-            <a href="https://github.com/AlfredChettiar/structural-surrogate-optimizer" target="_blank" rel="noopener noreferrer">View the code on GitHub</a>
+            <a href="#dvp">See the DVP pipeline it builds on (Project 3)</a>
           </p>
           <div class="panel-foot">
-            <button type="button" class="panel-close" data-collapse="framed">Collapse project <span aria-hidden="true">&uarr;</span></button>
+            <button type="button" class="panel-close" data-collapse="copilot">Collapse project <span aria-hidden="true">&uarr;</span></button>
           </div>
         </section>
         <article class="card" style="--o-wide:2;--o-narrow:3">

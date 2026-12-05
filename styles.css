@@ -386,6 +386,7 @@ cite { font-style: italic; }
 .svg-box-t { font-size: 18px; font-weight: 650; fill: var(--ink) !important; }
 .svg-box-s { font-size: 13.5px; fill: var(--ink-3) !important; }
 .svg-flow { stroke: var(--ink-2); stroke-width: 1.6; }
+.svg-flow--loop { stroke-dasharray: 6 5; }
 .svg-arrowhead { fill: var(--ink-2); }
 .svg-note { font-size: 15px; fill: var(--ink-3) !important; }
 .svg-mesh polygon { fill: var(--tint); stroke: var(--ref); stroke-width: 1; }
