@@ -21,12 +21,12 @@ Visitors arrive from LinkedIn, email or a resume link (OpenGraph preview card ex
 ## Capabilities and Constraints
 - Static HTML5, CSS3 and vanilla JS; no build step; deploys from `main` via GitHub Pages.
 - Must stay fast and mobile responsive.
-- Copy rule (Nov 2026): wording may be shortened and restructured (e.g. Problem / Method / Result), but no new claims; every fact stays traceable to the previous site, SPEC.md or the FRAMED report.
+- Copy rule (Nov 2026): wording may be shortened and restructured (e.g. Problem / Method / Result), but no new claims; every fact stays traceable to the previous site, or SPEC.md.
 - Owner chose a light theme in a materials-test-datasheet direction (binding): executive summary and key results at the top, scannable in 15 seconds, numbered project sections with Problem / Method / Result, generous whitespace.
 
 ## Evidence on Hand
 - Impact metrics and publications from SPEC.md.
-- P-01 (FRAMED benchmark) numbers come from `projects/framed/index.html`, generated from the structural-surrogate-optimizer repo's `models/framed/*.json`.
+- P-01 (DVP Copilot, Dec 2026) is work in progress: the page shows the planned design and evaluation only. Add numbers only once the benchmark has been run and its results are in the project repo. (Replaced the FRAMED benchmark card, which overlapped with P-02.)
 - P-02 (PSD frame optimization) numbers and figures come from `projects/psd-frame/README.md` and `assets/psd-frame/`. The full report lives in the repo only and is not linked from the main page (owner's choice).
 - Resume PDF: `assets/Alfred_Resume.pdf`. OG image: `assets/og-image.png`.
 - No testimonials, logos or employer artwork; do not fabricate any. Enterprise work is proprietary and described at a high level only.
