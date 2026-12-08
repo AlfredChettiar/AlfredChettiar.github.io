@@ -436,7 +436,7 @@
                     <li><b>Leak-free split</b> Train, validation and blind test are grouped by geometry. D1, D2 and D4 share meshes; a first split that ignored this let test meshes into training and was discarded</li>
                     <li><b>Two model families</b> Transolver (a transformer with physics attention) and MeshGraphNet (message passing over mesh edges), trained jointly on all six datasets and chosen on the validation set only</li>
                     <li><b>Training</b> AdamW with warm-up and cosine decay, a loss weighted toward peak-stress nodes, early stopping, mixed precision on free Colab and Kaggle T4 GPUs</li>
-                    <li><b>Trust</b> A four-seed ensemble gives a spread on the predicted peak. A floor fitted on validation errors (never on the blind cases) turns it into a calibrated 95% band; the band width, plus checks against the training range, sets a trust grade of HIGH, MEDIUM or LOW</li>
+                    <li><b>Trust</b> A four-seed ensemble gives a spread on the predicted peak. A floor fitted on validation errors (never on the blind cases) turns it into a calibrated band with 90% target coverage; the band width, plus checks against the training range, sets a trust grade of HIGH, MEDIUM or LOW</li>
                     <li><b>Delivery</b> A standalone predictor writes an OptiStruct <code>.fem</code> mesh and Altair ASCII results for HyperView, with a per-case report</li>
                   </ol>
                 </dd>
@@ -460,7 +460,7 @@
             <figure class="fig" id="fig-strip">
               <div class="fig-svg-frame">
 <svg class="strip-svg" viewBox="0 0 720 380" role="img" aria-labelledby="strip-t">
-<title id="strip-t">Signed peak-stress error of the four-model Transolver ensemble on 30 blind test cases, grouped by dataset D1 to D6, each with its calibrated 95 percent band. 26 of 30 cases fall inside their band; the four outside are one 217 mm hole geometry, about 8 percent high. 28 cases are graded MEDIUM and 2 LOW.</title>
+<title id="strip-t">Signed peak-stress error of the four-model Transolver ensemble on 30 blind test cases, grouped by dataset D1 to D6, each with its calibrated band (90 percent target coverage). 26 of 30 cases fall inside their band; the four outside are one 217 mm hole geometry, about 8 percent high. 28 cases are graded MEDIUM and 2 LOW.</title>
 <g class="svg-grid"><line x1="64" x2="704" y1="293.0" y2="293.0"/><line x1="64" x2="704" y1="235.5" y2="235.5"/><line x1="64" x2="704" y1="178.0" y2="178.0"/><line x1="64" x2="704" y1="120.5" y2="120.5"/><line x1="64" x2="704" y1="63.0" y2="63.0"/></g>
 <g class="svg-tick"><text x="56" y="298.0" text-anchor="end">-10%</text><text x="56" y="240.5" text-anchor="end">-5%</text><text x="56" y="183.0" text-anchor="end">0%</text><text x="56" y="125.5" text-anchor="end">+5%</text><text x="56" y="68.0" text-anchor="end">+10%</text></g>
 <text class="svg-label" x="64" y="22">Peak-stress error vs FEA, blind cases</text>
@@ -535,10 +535,10 @@
 <text class="strip-pack" x="374.9" y="340" text-anchor="middle">D4</text>
 <text class="strip-pack" x="475.4" y="340" text-anchor="middle">D5</text>
 <text class="strip-pack" x="612.6" y="340" text-anchor="middle">D6</text>
-<g class="svg-legend"><rect class="strip-band" x="64" y="358" width="10" height="16"/><text x="80" y="371">calibrated 95% band</text><circle class="svg-data" cx="248" cy="366" r="5.5"/><text x="260" y="371">MEDIUM</text><circle class="strip-low" cx="340" cy="366" r="5.5"/><text x="352" y="371">LOW</text><circle class="strip-flag" cx="410" cy="366" r="9"/><text x="426" y="371">outside its band (217 mm hole)</text></g>
+<g class="svg-legend"><rect class="strip-band" x="64" y="358" width="10" height="16"/><text x="80" y="371">90% calibrated band</text><circle class="svg-data" cx="248" cy="366" r="5.5"/><text x="260" y="371">MEDIUM</text><circle class="strip-low" cx="340" cy="366" r="5.5"/><text x="352" y="371">LOW</text><circle class="strip-flag" cx="410" cy="366" r="9"/><text x="426" y="371">outside its band (217 mm hole)</text></g>
 </svg>
               </div>
-              <figcaption><span class="fig-no">Figure 7.</span> Signed peak-stress error of the tuned four-model Transolver ensemble on each blind case, grouped by dataset. Tinted bars show each prediction&rsquo;s calibrated 95% band (the two LOW cases have bands wider than the plot). Open markers are graded LOW; dashed rings mark the four cases outside their band, all one 217&nbsp;mm-hole geometry.</figcaption>
+              <figcaption><span class="fig-no">Figure 7.</span> Signed peak-stress error of the tuned four-model Transolver ensemble on each blind case, grouped by dataset. Tinted bars show each prediction&rsquo;s calibrated band, fitted on validation cases for 90% coverage (the two LOW cases have bands wider than the plot). Open markers are graded LOW; dashed rings mark the four cases outside their band, all one 217&nbsp;mm-hole geometry.</figcaption>
             </figure>
 
             <div class="table-scroll" role="region" aria-labelledby="blind-cap" tabindex="0">
