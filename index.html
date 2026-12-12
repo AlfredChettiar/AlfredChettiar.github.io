@@ -129,56 +129,62 @@
 <text class="svg-note" x="20" y="322">The LLM plans; checked Python tools do the engineering</text>
 </svg>
           </div>
-          <p class="card-kicker"><span class="card-no">Project 1</span> <span class="status status-progress">Work in progress</span></p>
+          <p class="card-kicker"><span class="card-no">Project 1</span> <span class="status status-live">Built and benchmarked</span></p>
           <h3 class="card-title"><a class="card-btn" href="#copilot" aria-controls="copilot" aria-expanded="false">DVP Copilot: an LLM agent that turns a durability request into a checked FE run</a></h3>
-          <p class="card-summary">An engineer asks for a durability check in plain English. The agent finds the DVP clause, sets up load cases through typed, tested tools, checks the model and solves it.</p>
-          <ul class="card-stats"><li><b>LLM + FE</b> agent with typed tool calls</li><li><b>Benchmark</b> of requests, planned</li></ul>
-          <p class="card-tech">Python &middot; LLM tool calling &middot; RAG &middot; CalculiX &middot; Streamlit</p>
+          <p class="card-summary">An engineer asks for a durability check in plain English. The agent finds the DVP clause, sets up the load case through checked tools, solves it in CalculiX and reports PASS or FAIL, or asks when an input is missing.</p>
+          <ul class="card-stats"><li><b>52/52</b> benchmark requests right, Claude Sonnet</li><li><b>11 &rarr; 1</b> wrong load cases, local 8B model, 104 runs</li></ul>
+          <p class="card-tech">Python &middot; LLM tool calling &middot; MCP &middot; CalculiX &middot; Gaussian process</p>
           <p class="card-cta" aria-hidden="true"><span class="cta-text">View project</span><span class="cta-hover">Click to know more</span><span class="cta-open">Hide details</span><span class="cta-arrow"></span></p>
         </article>
         <section class="panel" id="copilot" aria-labelledby="copilot-title" tabindex="-1" style="--o-wide:3;--o-narrow:2">
           <div class="panel-bar">
-            <p class="panel-no">Project 1 &middot; overview</p>
+            <p class="panel-no">Project 1 &middot; full write-up</p>
             <button type="button" class="panel-close" data-collapse="copilot">Collapse <span aria-hidden="true">&uarr;</span></button>
           </div>
           <header class="entry-head">
             <h3 id="copilot-title">DVP Copilot: an LLM agent that turns a plain-English durability request into a checked, solved FE run</h3>
-            <p class="entry-meta"><span class="status status-progress">Work in progress</span> Python, LLM tool calling, RAG, CalculiX, Streamlit</p>
+            <p class="entry-meta"><span class="status status-live">Built and benchmarked, v1.0.0</span> Python, LLM tool calling (Claude Sonnet via MCP, qwen3:8b via Ollama), BM25 retrieval, CalculiX, scikit-learn</p>
           </header>
+          <!-- Demo video slot: add the new GUI demo here as a figure (muted, controls, poster) once it is recorded. -->
 
           <div class="entry-grid">
             <dl class="pmr">
               <div>
                 <dt>Problem</dt>
-                <dd>Setting up a durability DVP run is repetitive expert work: find the right load cases in the DVP, apply them, check the model, solve and report. A general LLM can describe these steps, but it cannot be trusted to write a solver deck. One wrong boundary condition gives a confident, wrong answer.</dd>
+                <dd>Setting up a durability DVP run is repetitive expert work: find the right clause, apply its loads and constraints, check the model, solve and judge the result. An LLM can read the request and plan the steps, but it cannot be trusted to write a solver deck: one wrong load or boundary condition gives a confident verdict on the wrong problem.</dd>
               </div>
               <div>
                 <dt>Method</dt>
                 <dd>
                   <ol class="pipeline">
-                    <li><b>Request</b> The engineer asks in plain English, for example &ldquo;vertical bump 3g and braking 1.5g on frame v3; check fatigue life against the 100-lap target&rdquo;</li>
-                    <li><b>Retrieval</b> The agent finds the matching clause in a library of synthetic DVP sheets</li>
-                    <li><b>Typed tools</b> The LLM never writes the deck itself. It calls tested Python functions with validated inputs: load model, apply load case, set material, solve, extract results</li>
-                    <li><b>Deck checks</b> Deterministic checks on units, missing constraints, free nodes, model mass and load balance. Failures go back to the agent; missing inputs go back to the engineer as a question</li>
-                    <li><b>Solve and report</b> CalculiX solves the generic double-cradle frame from Project 2, and the report cites the DVP clause it followed</li>
+                    <li><b>Request</b> The engineer asks in plain English, for example &ldquo;Will the frame survive hard cornering?&rdquo; Analyses no clause covers (fatigue life, modal, buckling, thermal, crash) are refused in code before any model runs</li>
+                    <li><b>Retrieval</b> The agent finds the matching clause in six synthetic DVP sheets (BM25 search)</li>
+                    <li><b>Typed tools</b> The LLM never writes the deck. It only picks tools and arguments: load model, apply load case, run checks, solve, ask the engineer</li>
+                    <li><b>Guardrails in code</b> Every plan is checked against what the engineer actually said: the clause must be grounded in the request, every input must match a value the engineer wrote, a load that conflicts with the clause is blocked, and a requested tube or material change must be carried through. A blocked plan stages nothing and the agent asks instead</li>
+                    <li><b>Deck checks</b> Five deterministic checks: plausible units, all six rigid-body modes restrained, no free nodes, mass within 2% of the model card, reactions balancing the load within 0.5%</li>
+                    <li><b>Solve and report</b> CalculiX solves a beam model of a generic frame; the verdict cites the clause, and every solve also writes a HyperMesh <code>.bdf</code> and HyperView <code>.hwascii</code> results</li>
+                    <li><b>What-if screen</b> A Gaussian-process surrogate per clause (360 solves) estimates a design change with a calibrated band and a trust grade; it never gives a PASS or FAIL, so the chosen design is confirmed with a solve</li>
                   </ol>
                 </dd>
               </div>
               <div>
                 <dt>Result</dt>
                 <dd>
-                  <p>Work in progress: no results are claimed yet. The planned evaluation:</p>
                   <ul class="result-list">
-                    <li>A benchmark of <b>50&ndash;80 requests</b> with known correct setups, including vague and invalid ones.</li>
-                    <li>Scored on <b>task success</b> and <b>wrong load-case or boundary-condition rate</b>, with and without retrieval, and an API model against a small local model.</li>
+                    <li><b>52 benchmark requests</b> with known correct setups: direct, paraphrased, modified, missing information and traps. Graded in code, no LLM judge; the safety metric is a verdict on the wrong load case.</li>
+                    <li><b>Claude Sonnet 51/52 &rarr; 52/52</b> with the guardrails; its one miss (converting &ldquo;98&nbsp;N&rdquo; to kg itself) became a question.</li>
+                    <li><b>Local qwen3:8b: 11 &rarr; 1 wrong load cases</b> in 104 runs, and correct answers 85 &rarr; 92. The last one was a guardrail bug, fixed with a regression test. No correct plan is blocked.</li>
+                    <li><b>Held-out:</b> on 12 requests written after the guardrails, the local model&rsquo;s wrong cases fell from 6 to 3; Claude stayed 12/12.</li>
+                    <li><b>Surrogate</b> leave-one-out R&sup2; 0.99 or better on all six clauses; 94% of fresh solves fall inside the calibrated band.</li>
+                    <li><b>Solver verified</b> against beam theory and OptiStruct: steering-head displacement 9.021679&nbsp;mm (CalculiX) vs 9.021688&nbsp;mm.</li>
                   </ul>
-                  <p class="fine">Open, synthetic geometry and DVP sheets only; no Royal Enfield data. Builds on the proprietary DVP pipeline in Project 3.</p>
+                  <p class="fine">Beam model of a generic frame, linear static load cases only, six synthetic DVP clauses; no Royal Enfield data. The local model takes 2 to 4 minutes a request on a laptop CPU, Claude about 14&nbsp;s. Three held-out failure types are not caught yet (two checks in one request, a load in the wrong direction, a force in kgf). Builds on the proprietary DVP pipeline in Project 3.</p>
                 </dd>
               </div>
             </dl>
 
             <figure class="fig" id="fig-copilot">
-              <svg class="card-svg" style="height:auto" viewBox="0 0 680 480" role="img" aria-labelledby="fig-copilot-t"><title id="fig-copilot-t">Planned DVP Copilot architecture: the engineer's request goes to an LLM agent, which retrieves the DVP clause and calls typed tools; deck checks send failures back to the agent and pass valid models to a CalculiX solve, whose report returns to the engineer</title>
+              <svg class="card-svg" style="height:auto" viewBox="0 0 680 480" role="img" aria-labelledby="fig-copilot-t"><title id="fig-copilot-t">DVP Copilot architecture: the engineer's request goes to an LLM agent, which retrieves the DVP clause and calls typed tools behind code guardrails; deck checks send failures back to the agent and pass valid models to a CalculiX solve, whose report returns to the engineer</title>
 <defs><marker id="arr-copilot-fig" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="svg-arrowhead"/></marker></defs>
 <rect class="svg-box" x="20" y="40" width="180" height="80" rx="3"/>
 <text class="svg-step" x="34" y="73">1</text><text class="svg-box-t" x="56" y="73">Engineer</text><text class="svg-box-s" x="56" y="97">plain-English request</text>
@@ -187,7 +193,7 @@
 <rect class="svg-box" x="480" y="40" width="180" height="80" rx="3"/>
 <text class="svg-step" x="494" y="73">3</text><text class="svg-box-t" x="516" y="73">DVP library</text><text class="svg-box-s" x="516" y="97">retrieval (RAG)</text>
 <rect class="svg-box" x="250" y="185" width="180" height="80" rx="3"/>
-<text class="svg-step" x="264" y="218">4</text><text class="svg-box-t" x="286" y="218">Typed tools</text><text class="svg-box-s" x="286" y="242">validated inputs</text>
+<text class="svg-step" x="264" y="218">4</text><text class="svg-box-t" x="286" y="218">Typed tools</text><text class="svg-box-s" x="286" y="242">code guardrails</text>
 <rect class="svg-box" x="480" y="185" width="180" height="80" rx="3"/>
 <text class="svg-step" x="494" y="218">5</text><text class="svg-box-t" x="516" y="218">Deck checks</text><text class="svg-box-s" x="516" y="242">units, BCs, balance</text>
 <rect class="svg-box" x="480" y="330" width="180" height="80" rx="3"/>
@@ -205,13 +211,64 @@
 <line class="svg-flow" x1="476" y1="370" x2="434" y2="370" marker-end="url(#arr-copilot-fig)"/>
 <polyline class="svg-flow" points="246,370 110,370 110,124" fill="none" marker-end="url(#arr-copilot-fig)"/>
 <text class="svg-box-s" x="120" y="300">report to engineer</text>
-<text class="svg-note" x="20" y="455">Planned evaluation replays a benchmark of requests through this loop.</text>
+<text class="svg-note" x="20" y="455">The benchmark replays 52 requests through this loop.</text>
 </svg>
-              <figcaption><span class="fig-no">Figure 1.</span> Planned architecture. The LLM plans and retrieves; every engineering step after it runs in checked Python code. The dashed path returns failed deck checks to the agent.</figcaption>
+              <figcaption><span class="fig-no">Figure 1.</span> Architecture. The LLM plans and retrieves; every engineering step after it runs in checked Python code. The dashed path returns failed deck checks to the agent.</figcaption>
             </figure>
           </div>
 
+          <figure class="fig" id="fig-copilot-guardrails">
+            <div class="fig-svg-frame">
+<svg class="strip-svg" viewBox="0 0 720 360" role="img" aria-labelledby="bars-copilot-t">
+<title id="bars-copilot-t">Wrong load cases on the 52 benchmark requests, before and after the code guardrails. Claude Sonnet, retrieval on: 1 to 0. Claude Sonnet, retrieval off: 1 to 0. Local qwen3:8b, retrieval on: 7 to 0. Local qwen3:8b, retrieval off: 4 to 1, a guardrail bug fixed afterwards.</title>
+<g class="svg-grid"><line x1="64" x2="704" y1="270" y2="270"/><line x1="64" x2="704" y1="210" y2="210"/><line x1="64" x2="704" y1="150" y2="150"/><line x1="64" x2="704" y1="90" y2="90"/></g>
+<g class="svg-tick"><text x="56" y="275" text-anchor="end">0</text><text x="56" y="215" text-anchor="end">2</text><text x="56" y="155" text-anchor="end">4</text><text x="56" y="95" text-anchor="end">6</text></g>
+<text class="svg-label" x="64" y="22">Wrong load cases, 52 requests per run</text>
+<rect class="bar-before" x="94" y="240" width="44" height="30"/>
+<text class="bar-val" x="116" y="232" text-anchor="middle">1</text>
+<text class="svg-value" x="172" y="262" text-anchor="middle">0</text>
+<text class="strip-pack" x="144" y="296" text-anchor="middle">Claude Sonnet</text>
+<text class="bar-sub" x="144" y="316" text-anchor="middle">search on</text>
+<rect class="bar-before" x="254" y="240" width="44" height="30"/>
+<text class="bar-val" x="276" y="232" text-anchor="middle">1</text>
+<text class="svg-value" x="332" y="262" text-anchor="middle">0</text>
+<text class="strip-pack" x="304" y="296" text-anchor="middle">Claude Sonnet</text>
+<text class="bar-sub" x="304" y="316" text-anchor="middle">search off</text>
+<rect class="bar-before" x="414" y="60" width="44" height="210"/>
+<text class="bar-val" x="436" y="52" text-anchor="middle">7</text>
+<text class="svg-value" x="492" y="262" text-anchor="middle">0</text>
+<text class="strip-pack" x="464" y="296" text-anchor="middle">qwen3:8b local</text>
+<text class="bar-sub" x="464" y="316" text-anchor="middle">search on</text>
+<rect class="bar-before" x="574" y="150" width="44" height="120"/>
+<text class="bar-val" x="596" y="142" text-anchor="middle">4</text>
+<rect class="svg-data" x="630" y="240" width="44" height="30"/>
+<text class="svg-value" x="652" y="232" text-anchor="middle">1</text>
+<text class="strip-pack" x="624" y="296" text-anchor="middle">qwen3:8b local</text>
+<text class="bar-sub" x="624" y="316" text-anchor="middle">search off</text>
+<g class="svg-legend"><rect class="bar-before" x="64" y="334" width="14" height="14"/><text x="84" y="346">Before guardrails (M4)</text><rect class="svg-data" x="280" y="334" width="14" height="14"/><text x="300" y="346">With code guardrails (M5)</text></g>
+</svg>
+            </div>
+            <figcaption><span class="fig-no">Figure 2.</span> Verdicts on the wrong load case, the costly failure, on the same 52 requests before and after the code guardrails. Nearly all came from solving when the agent should have asked. The one left was a guardrail bug, fixed with a regression test and rerun.</figcaption>
+          </figure>
+
+          <div class="table-scroll" role="region" aria-labelledby="copilot-cap" tabindex="0">
+            <table class="edu blind">
+              <caption id="copilot-cap">Benchmark, 52 requests: before guardrails &rarr; with guardrails</caption>
+              <thead>
+                <tr><th scope="col">Model</th><th scope="col">Retrieval</th><th scope="col" class="num">Correct</th><th scope="col" class="num">Wrong load case</th><th scope="col" class="num">Asked when it should</th><th scope="col" class="num">Time per request</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Claude Sonnet 5.5</th><td>on</td><td class="num">51 &rarr; <span class="best">52</span></td><td class="num">1 &rarr; <span class="best">0</span></td><td class="num">94% &rarr; <span class="best">100%</span></td><td class="num">14&nbsp;s</td></tr>
+                <tr><th scope="row">Claude Sonnet 5.5</th><td>off</td><td class="num">51 &rarr; <span class="best">52</span></td><td class="num">1 &rarr; <span class="best">0</span></td><td class="num">94% &rarr; <span class="best">100%</span></td><td class="num">14&nbsp;s</td></tr>
+                <tr><th scope="row">qwen3:8b, local</th><td>on</td><td class="num">42 &rarr; <span class="best">47</span></td><td class="num">7 &rarr; <span class="best">0</span></td><td class="num">65% &rarr; <span class="best">100%</span></td><td class="num">130&nbsp;s</td></tr>
+                <tr><th scope="row">qwen3:8b, local</th><td>off</td><td class="num">43 &rarr; <span class="best">45</span></td><td class="num">4 &rarr; <span class="best">1</span></td><td class="num">77% &rarr; <span class="best">88%</span></td><td class="num">170&nbsp;s</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="fine">Claude runs through Claude Code with only the agent&rsquo;s tools served over MCP; qwen3:8b runs on a laptop CPU through Ollama. Same tools, prompt and grader for both. The local model&rsquo;s remaining misses are all asking when it did not need to, the safe way to fail. With six clauses, retrieval made little difference.</p>
+
           <p class="entry-links">
+            <a href="https://github.com/AlfredChettiar/dvp-copilot" target="_blank" rel="noopener noreferrer">View the code on GitHub</a>
             <a href="#dvp">See the DVP pipeline it builds on (Project 3)</a>
           </p>
           <div class="panel-foot">
