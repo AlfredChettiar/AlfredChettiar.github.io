@@ -728,5 +728,21 @@
   </dialog>
 
   <script src="script.js?v=20261201" defer></script>
+
+  <!-- Vercel Web Analytics and Speed Insights: load only when served by Vercel (skipped on GitHub Pages and local previews) -->
+  <script>
+    (function () {
+      var host = location.hostname;
+      if (!host || /\.github\.io$/.test(host) || host === "localhost" || host === "127.0.0.1") return;
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+      ["/_vercel/insights/script.js", "/_vercel/speed-insights/script.js"].forEach(function (src) {
+        var s = document.createElement("script");
+        s.src = src;
+        s.defer = true;
+        document.body.appendChild(s);
+      });
+    })();
+  </script>
 </body>
 </html>
