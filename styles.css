@@ -983,3 +983,8 @@ cite { font-style: italic; }
   .fig-svg-frame { overflow-x: auto; }
   .strip-svg { min-width: 600px; }
 }
+
+/* ---------- Project 1: guardrail bar chart ---------- */
+.bar-before { fill: var(--ref); }
+.bar-val { font-size: 17px; font-weight: 700; fill: var(--ink-3) !important; }
+.bar-sub { font-size: 14px; fill: var(--ink-3) !important; }
