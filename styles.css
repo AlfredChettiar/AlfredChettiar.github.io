@@ -790,6 +790,37 @@ cite { font-style: italic; }
 }
 .cite-link:hover { text-decoration-thickness: 2px; }
 
+/* Expandable paper details (native <details>, works without JS) */
+.cite-more { margin-top: 12px; max-width: 70ch; }
+.cite-more > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  font-size: var(--t-sm);
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+  background: var(--sheet);
+  border: 1.5px solid var(--ink);
+  border-radius: 3px;
+}
+.cite-more > summary::-webkit-details-marker { display: none; }
+.cite-more > summary:hover { color: #fff; background: var(--ink); }
+.cite-more-arrow::before { content: "\2193"; }
+.cite-more[open] .cite-more-arrow::before { content: "\2191"; }
+.cite-more .when-open, .cite-more[open] .when-closed { display: none; }
+.cite-more[open] .when-open { display: inline; }
+.cite-more-body {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 2px solid var(--ink);
+}
+.cite-more[open] .cite-more-body { animation: panel-in 0.35s var(--ease-out); }
+.cite-more-body .entry-meta { margin-top: 0; margin-bottom: 14px; }
+.cite-more-body .entry-links { margin-top: 12px; }
+
 .papers-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
@@ -919,6 +950,7 @@ cite { font-style: italic; }
   .card:hover { transform: none; }
   .card:hover .card-media img, .card:hover .card-svg { transform: none; }
   .panel.is-entering { animation: none; }
+  .cite-more[open] .cite-more-body { animation: none; }
 }
 
 @media print {

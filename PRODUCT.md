@@ -28,6 +28,7 @@ Visitors arrive from LinkedIn, email or a resume link (OpenGraph preview card ex
 - Impact metrics and publications from SPEC.md.
 - P-01 (DVP Copilot, Dec 2026) is work in progress: the page shows the planned design and evaluation only. Add numbers only once the benchmark has been run and its results are in the project repo. (Replaced the FRAMED benchmark card, which overlapped with P-02.)
 - P-02 (PSD frame optimization) numbers and figures come from `projects/psd-frame/README.md` and `assets/psd-frame/`. The full report lives in the repo only and is not linked from the main page (owner's choice).
+- The expandable SAE paper details in Publications (Dec 2026) come from the published paper SAE 2026-28-0207 only; it reports thicknesses and mass normalized, so none are shown.
 - Resume PDF: `assets/Alfred_Resume.pdf`. OG image: `assets/og-image.png`.
 - No testimonials, logos or employer artwork; do not fabricate any. Enterprise work is proprietary and described at a high level only.
 - Journal titles and co-authors come from the résumé PDF (fixed Nov 2026; previously both 2023 entries showed the same title).

@@ -630,7 +630,38 @@
           <li>
             <p class="cite-venue">SAE APAC 2026, New Delhi &middot; Chettiar, A. et al.</p>
             <p class="cite-title">A surrogate modeling approach for the weight optimization of a two wheeler chassis with PSD based durability validation</p>
-            <p class="cite-note">Conference paper presenting ML surrogate-driven chassis weight optimization validated against PSD-based durability testing. <a class="cite-link" href="https://doi.org/10.4271/2026-28-0207" target="_blank" rel="noopener noreferrer">doi:10.4271/2026-28-0207</a></p>
+            <p class="cite-note">Conference paper presenting surrogate-driven chassis weight optimization, verified with a second PSD-based durability simulation. <a class="cite-link" href="https://doi.org/10.4271/2026-28-0207" target="_blank" rel="noopener noreferrer">doi:10.4271/2026-28-0207</a></p>
+            <details class="cite-more">
+              <summary><span class="when-closed">Show paper details</span><span class="when-open">Hide paper details</span> <span class="cite-more-arrow" aria-hidden="true"></span></summary>
+              <div class="cite-more-body">
+                <p class="entry-meta">SAE Technical Paper 2026-28-0207 &middot; Published 5 Nov 2026 &middot; First author, with Vinothkumar V., Deepak S. and Praveen K. (Royal Enfield)</p>
+                <dl class="pmr">
+                  <div>
+                    <dt>Problem</dt>
+                    <dd>After the engine, the frame is the largest mass on the motorcycle. Each durability check takes about 10 minutes of FE and spectral fatigue, so searching tube thicknesses directly is too slow.</dd>
+                  </div>
+                  <div>
+                    <dt>Method</dt>
+                    <dd>Belgian pave road loads at both wheel spindles, turned into a multi-channel PSD matrix. Dirlik spectral fatigue with strain-life and Morrow mean-stress correction. Seven tube wall thicknesses sampled with a space-filling DOE, solved in a Python loop that chains OptiStruct and CAE Fatigue. A moving-least-squares surrogate, a global response-surface search for minimum mass at &ge;&nbsp;100 laps, then an FE check of the optimum.</dd>
+                  </div>
+                  <div>
+                    <dt>Result</dt>
+                    <dd>
+                      <ul class="result-list">
+                        <li><b>&minus;10% frame mass</b> on a production frame; FE-verified life <b>108 laps</b> against the 100-lap target (baseline 247).</li>
+                        <li><b>R&sup2; 0.91&ndash;0.99</b> cross-validated for all seven tubes.</li>
+                        <li><b>Under 0.1&nbsp;s</b> per design on the surrogate, against about 10 minutes in FE; more than 2,000 thickness combinations explored.</li>
+                      </ul>
+                      <p class="fine">Absolute tube thicknesses and frame mass are not published; the paper reports them normalized to the baseline.</p>
+                    </dd>
+                  </div>
+                </dl>
+                <p class="entry-links">
+                  <a href="https://doi.org/10.4271/2026-28-0207" target="_blank" rel="noopener noreferrer">Read the SAE paper</a>
+                  <a href="#psd-frame">See the open rebuild (Project 2)</a>
+                </p>
+              </div>
+            </details>
           </li>
           <li>
             <p class="cite-venue"><cite>International Journal of Non-Linear Mechanics</cite>, vol.&nbsp;148, 2023 &middot; Manickam, G., Chettiar, A.</p>
