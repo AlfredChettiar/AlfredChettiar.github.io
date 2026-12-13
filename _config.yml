@@ -1,0 +1,6 @@
+# GitHub Pages builds this site with Jekyll. These files are notes for working
+# on the site, not pages, so they are left out of the published site.
+exclude:
+  - CLAUDE.md
+  - PRODUCT.md
+  - SPEC.md
