@@ -107,27 +107,7 @@
       <div class="projects">
         <article class="card" style="--o-wide:1;--o-narrow:1">
           <div class="card-media">
-            <svg class="card-svg" viewBox="0 0 640 360" role="img" aria-labelledby="thumb-copilot-t"><title id="thumb-copilot-t">Agent loop: plain-English request, LLM agent, typed tools, deck checks, CalculiX solve and a report that cites the DVP clause</title>
-<defs><marker id="arr-copilot" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="svg-arrowhead"/></marker></defs>
-<rect class="svg-box" x="20" y="48" width="184" height="80" rx="3"/>
-<text class="svg-step" x="36" y="81">1</text><text class="svg-box-t" x="60" y="81">Request</text><text class="svg-box-s" x="60" y="105">plain English</text>
-<rect class="svg-box svg-box--hub" x="228" y="48" width="184" height="80" rx="3"/>
-<text class="svg-step" x="244" y="81">2</text><text class="svg-box-t" x="268" y="81">LLM agent</text><text class="svg-box-s" x="268" y="105">plans, retrieves</text>
-<rect class="svg-box" x="436" y="48" width="184" height="80" rx="3"/>
-<text class="svg-step" x="452" y="81">3</text><text class="svg-box-t" x="476" y="81">Typed tools</text><text class="svg-box-s" x="476" y="105">load cases, material</text>
-<rect class="svg-box" x="436" y="196" width="184" height="80" rx="3"/>
-<text class="svg-step" x="452" y="229">4</text><text class="svg-box-t" x="476" y="229">Deck checks</text><text class="svg-box-s" x="476" y="253">units, BCs, balance</text>
-<rect class="svg-box" x="228" y="196" width="184" height="80" rx="3"/>
-<text class="svg-step" x="244" y="229">5</text><text class="svg-box-t" x="268" y="229">CalculiX</text><text class="svg-box-s" x="268" y="253">FE solve</text>
-<rect class="svg-box" x="20" y="196" width="184" height="80" rx="3"/>
-<text class="svg-step" x="36" y="229">6</text><text class="svg-box-t" x="60" y="229">Report</text><text class="svg-box-s" x="60" y="253">cites the DVP clause</text>
-<line class="svg-flow" x1="207" y1="88" x2="225" y2="88" marker-end="url(#arr-copilot)"/>
-<line class="svg-flow" x1="415" y1="88" x2="433" y2="88" marker-end="url(#arr-copilot)"/>
-<line class="svg-flow" x1="528" y1="131" x2="528" y2="193" marker-end="url(#arr-copilot)"/>
-<line class="svg-flow" x1="433" y1="236" x2="415" y2="236" marker-end="url(#arr-copilot)"/>
-<line class="svg-flow" x1="225" y1="236" x2="207" y2="236" marker-end="url(#arr-copilot)"/>
-<text class="svg-note" x="20" y="322">The LLM plans; checked Python tools do the engineering</text>
-</svg>
+            <img src="assets/dvp-copilot/demo-poster.webp" width="1280" height="720" decoding="async" alt="DVP Copilot app: a 3D frame model colored by von Mises stress with labeled hotspots and a PASS verdict on the left, the agent&rsquo;s summary of the cornering check on the right.">
           </div>
           <p class="card-kicker"><span class="card-no">Project 1</span> <span class="status status-live">Built and benchmarked</span></p>
           <h3 class="card-title"><a class="card-btn" href="#copilot" aria-controls="copilot" aria-expanded="false">DVP Copilot: an LLM agent that turns a durability request into a checked FE run</a></h3>
@@ -145,7 +125,13 @@
             <h3 id="copilot-title">DVP Copilot: an LLM agent that turns a plain-English durability request into a checked, solved FE run</h3>
             <p class="entry-meta"><span class="status status-live">Built and benchmarked, v1.0.0</span> Python, LLM tool calling (Claude Sonnet via MCP, qwen3:8b via Ollama), BM25 retrieval, CalculiX, scikit-learn</p>
           </header>
-          <!-- Demo video slot: add the new GUI demo here as a figure (muted, controls, poster) once it is recorded. -->
+          <figure class="fig fig-img fig-lead" id="fig-copilot-video">
+            <video class="fig-video" controls muted playsinline preload="none" poster="assets/dvp-copilot/demo-poster.webp" width="1280" height="720" aria-describedby="copilot-video-cap">
+              <source src="assets/dvp-copilot/demo.mp4" type="video/mp4">
+              <a href="assets/dvp-copilot/demo.mp4">Download the demo video (MP4, 5&nbsp;MB)</a>
+            </video>
+            <figcaption id="copilot-video-cap"><span class="fig-no">Demo, 2&nbsp;min 49&nbsp;s.</span> Recorded live with the local qwen3:8b model planning every step; its waits are sped up and labeled with the real time. An engineer types a question (&ldquo;Will the frame survive hard cornering?&rdquo;), the agent finds the clause, sets up and checks the load case and solves it, and the result opens in the 3D viewer: stress contours, hotspots, probing and animation. Then a stiffness check fails and is rerun with the thicker top tube the engineer asks for, a missing luggage mass is asked for instead of guessed, and a fatigue question is refused without a verdict.</figcaption>
+          </figure>
 
           <div class="entry-grid">
             <dl class="pmr">
@@ -162,7 +148,7 @@
                     <li><b>Typed tools</b> The LLM never writes the deck. It only picks tools and arguments: load model, apply load case, run checks, solve, ask the engineer</li>
                     <li><b>Guardrails in code</b> Every plan is checked against what the engineer actually said: the clause must be grounded in the request, every input must match a value the engineer wrote, a load that conflicts with the clause is blocked, and a requested tube or material change must be carried through. A blocked plan stages nothing and the agent asks instead</li>
                     <li><b>Deck checks</b> Five deterministic checks: plausible units, all six rigid-body modes restrained, no free nodes, mass within 2% of the model card, reactions balancing the load within 0.5%</li>
-                    <li><b>Solve and report</b> CalculiX solves a beam model of a generic frame; the verdict cites the clause, and every solve also writes a HyperMesh <code>.bdf</code> and HyperView <code>.hwascii</code> results</li>
+                    <li><b>Solve and report</b> CalculiX solves a beam model of a generic frame; the verdict cites the clause, and every solve also writes <code>.bdf</code> and <code>.hwascii</code> files for post-processing</li>
                     <li><b>What-if screen</b> A Gaussian-process surrogate per clause (360 solves) estimates a design change with a calibrated band and a trust grade; it never gives a PASS or FAIL, so the chosen design is confirmed with a solve</li>
                   </ol>
                 </dd>
@@ -176,7 +162,7 @@
                     <li><b>Local qwen3:8b: 11 &rarr; 1 wrong load cases</b> in 104 runs, and correct answers 85 &rarr; 92. The last one was a guardrail bug, fixed with a regression test. No correct plan is blocked.</li>
                     <li><b>Held-out:</b> on 12 requests written after the guardrails, the local model&rsquo;s wrong cases fell from 6 to 3; Claude stayed 12/12.</li>
                     <li><b>Surrogate</b> leave-one-out R&sup2; 0.99 or better on all six clauses; 94% of fresh solves fall inside the calibrated band.</li>
-                    <li><b>Solver verified</b> against beam theory and OptiStruct: steering-head displacement 9.021679&nbsp;mm (CalculiX) vs 9.021688&nbsp;mm.</li>
+                    <li><b>Solver verified</b> against beam theory and a second, independent FE solver: steering-head displacement 9.021679&nbsp;mm (CalculiX) vs 9.021688&nbsp;mm.</li>
                   </ul>
                   <p class="fine">Beam model of a generic frame, linear static load cases only, six synthetic DVP clauses; no Royal Enfield data. The local model takes 2 to 4 minutes a request on a laptop CPU, Claude about 14&nbsp;s. Three held-out failure types are not caught yet (two checks in one request, a load in the wrong direction, a force in kgf). Builds on the proprietary DVP pipeline in Project 3.</p>
                 </dd>

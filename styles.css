@@ -988,3 +988,4 @@ cite { font-style: italic; }
 .bar-before { fill: var(--ref); }
 .bar-val { font-size: 17px; font-weight: 700; fill: var(--ink-3) !important; }
 .bar-sub { font-size: 14px; fill: var(--ink-3) !important; }
+.fig-video { display: block; width: 100%; height: auto; background: var(--tint); border: 1px solid var(--rule); border-radius: 3px; }
