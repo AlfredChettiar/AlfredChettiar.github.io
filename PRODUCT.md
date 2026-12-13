@@ -26,7 +26,7 @@ Visitors arrive from LinkedIn, email or a resume link (OpenGraph preview card ex
 
 ## Evidence on Hand
 - Impact metrics and publications from SPEC.md.
-- P-01 (DVP Copilot, v1.0.0, Dec 2026): numbers come from `docs/progress/M4.md` and `M5.md` in https://github.com/AlfredChettiar/dvp-copilot (52-request benchmark, guardrails before/after, 12 held-out requests, surrogate validation). A slot is left for the new GUI demo video. (Replaced the FRAMED benchmark card, which overlapped with P-02.)
+- P-01 (DVP Copilot, v1.0.0, Dec 2026): numbers come from `docs/progress/M4.md` and `M5.md` in https://github.com/AlfredChettiar/dvp-copilot (52-request benchmark, guardrails before/after, 12 held-out requests, surrogate validation). The demo video (`assets/dvp-copilot/demo.mp4`, a 720p re-encode of `docs/img/demo_web.mp4` from that repo) and its poster lead the panel; the DVP Copilot section and video name no paid CAE tools (say post-processing). (Replaced the FRAMED benchmark card, which overlapped with P-02.)
 - P-02 (PSD frame optimization) numbers and figures come from `projects/psd-frame/README.md` and `assets/psd-frame/`. The full report lives in the repo only and is not linked from the main page (owner's choice).
 - The expandable SAE paper details in Publications (Dec 2026) come from the published paper SAE 2026-28-0207 only; it reports thicknesses and mass normalized, so none are shown.
 - Resume PDF: `assets/Alfred_Resume.pdf`. OG image: `assets/og-image.png`.
