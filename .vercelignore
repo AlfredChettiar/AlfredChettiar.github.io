@@ -1,0 +1,4 @@
+# Notes for working on the site, not pages: keep them out of the Vercel deployment.
+CLAUDE.md
+PRODUCT.md
+SPEC.md
