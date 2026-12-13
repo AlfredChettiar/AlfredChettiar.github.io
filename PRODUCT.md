@@ -10,7 +10,7 @@ web
 Primary: recruiters and talent teams screening for hybrid CAE + ML / simulation-automation roles. They skim fast for impact, keywords and proof, often on a phone, before forwarding a profile to an engineering lead. Secondary: engineering leads who open the project detail to judge depth.
 
 ## Product Purpose
-Personal recruiter portfolio for Alfred Chettiar, Lead CAE Durability & Simulation Automation Engineer (3.5+ years R&D at Royal Enfield). Success: a visitor understands within 30 seconds who he is, what he has delivered, and how to contact him or download the resume.
+Personal recruiter portfolio for Alfred Chettiar, CAE Simulation & AI/ML Engineer (3.5+ years R&D at Royal Enfield). Success: a visitor understands within 30 seconds who he is, what he has delivered, and how to contact him or download the resume.
 
 ## Positioning
 A physics-literate ML engineer: his edge is understanding the structural mechanics (durability, fatigue, FE) behind the models he builds, backed by industry results and a public, benchmarked surrogate-optimization project.
@@ -32,7 +32,7 @@ Visitors arrive from LinkedIn, email or a resume link (OpenGraph preview card ex
 - Resume PDF: `assets/Alfred_Resume.pdf`. OG image: `assets/og-image.png`.
 - No testimonials, logos or employer artwork; do not fabricate any. Enterprise work is proprietary and described at a high level only.
 - Journal titles, co-authors, years and volumes come from the resume PDF (titles fixed Nov 2026; Dec 2026: full IJNLM author list, JRPC is vol. 43, 2024).
-- Resume PDF (13 Dec 2026) is the CAE Simulation & AI/ML Engineer version: it lists the Automated Durability Validation & Data Pipeline project, not DVP Copilot, and "Open to Pune / Mumbai" (no Bangalore).
+- Resume PDF (13 Dec 2026) is the CAE Simulation & AI/ML Engineer version. It lists DVP Copilot first among the projects, with an "LLM Agents" skill line and CalculiX, and "Open to Pune / Mumbai".
 - Spelling: American English (optimization, modeling, standardized), matching the resume and the SAE paper title. Published paper titles are quoted verbatim, including their own spelling ("fibres").
 
 ## Product Principles
