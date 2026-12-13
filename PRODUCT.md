@@ -31,9 +31,9 @@ Visitors arrive from LinkedIn, email or a resume link (OpenGraph preview card ex
 - The expandable SAE paper details in Publications (Dec 2026) come from the published paper SAE 2026-28-0207 only; it reports thicknesses and mass normalized, so none are shown.
 - Resume PDF: `assets/Alfred_Resume.pdf`. OG image: `assets/og-image.png`.
 - No testimonials, logos or employer artwork; do not fabricate any. Enterprise work is proprietary and described at a high level only.
-- Journal titles, co-authors, years and volumes come from the résumé PDF (titles fixed Nov 2026; Dec 2026: full IJNLM author list, JRPC is vol. 43, 2024).
-- Résumé PDF (Dec 2026) lists DVP Copilot in place of the "Automated Durability Validation & Data Pipeline" project entry (that pipeline is still in the Royal Enfield experience bullets), the 90% peak band and Bangalore.
-- Spelling: American English (optimization, modeling, standardized), matching the résumé and the SAE paper title. Published paper titles are quoted verbatim, including their own spelling ("fibres").
+- Journal titles, co-authors, years and volumes come from the resume PDF (titles fixed Nov 2026; Dec 2026: full IJNLM author list, JRPC is vol. 43, 2024).
+- Resume PDF (13 Dec 2026) is the CAE Simulation & AI/ML Engineer version: it lists the Automated Durability Validation & Data Pipeline project, not DVP Copilot, and "Open to Pune / Mumbai" (no Bangalore).
+- Spelling: American English (optimization, modeling, standardized), matching the resume and the SAE paper title. Published paper titles are quoted verbatim, including their own spelling ("fibres").
 
 ## Product Principles
 1. Every number shown must be traceable to a source; no inflated or unverified claims.
