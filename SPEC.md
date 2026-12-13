@@ -2,8 +2,8 @@
 
 ## Sections to Build
 1. **Hero & Navigation:**
-   - Name: Alfred Chettiar | Title: Lead CAE Durability & Simulation Automation Engineer
-   - Subtitle: 3+ Years R&D at Royal Enfield | M.Tech CAD/CAM (VIT Vellore) | Open to Pune, Mumbai & Bangalore
+   - Name: Alfred Chettiar | Title: CAE Simulation & AI/ML Engineer
+   - Subtitle: 3+ Years R&D at Royal Enfield | M.Tech CAD/CAM (VIT Vellore) | Open to Pune & Mumbai
    - CTA Buttons: View Live ML Projects, Download Resume (`assets/Alfred_Resume.pdf`), GitHub (`https://github.com/AlfredChettiar`), LinkedIn (`https://linkedin.com/in/alfred-chettiar-0b3b53189`), Email (`alfred.chettiar@gmail.com`).
 2. **Engineering Impact Metrics Strip:**
    - `12+` Standardized Durability DVPs (~60% Turnaround Time Reduction)
