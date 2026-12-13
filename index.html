@@ -32,8 +32,28 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261205">
+  <link rel="stylesheet" href="styles.css?v=20261213">
   <script>document.documentElement.classList.add("js")</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alfred Chettiar",
+    "jobTitle": "Lead CAE Durability & Simulation Automation Engineer",
+    "url": "https://alfredchettiar.github.io/",
+    "image": "https://alfredchettiar.github.io/assets/og-image.png",
+    "worksFor": { "@type": "Organization", "name": "Royal Enfield" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Vellore Institute of Technology" },
+      { "@type": "CollegeOrUniversity", "name": "Don Bosco Institute of Technology, Mumbai" }
+    ],
+    "knowsAbout": ["CAE durability", "Finite element analysis", "PSD random vibration fatigue", "Surrogate modeling", "Machine learning", "Simulation automation"],
+    "sameAs": [
+      "https://linkedin.com/in/alfred-chettiar-0b3b53189",
+      "https://github.com/AlfredChettiar"
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -322,9 +342,9 @@
                 <img src="assets/psd-frame/frame-model-life.webp" width="1800" height="969" loading="lazy" decoding="async"
                      alt="Left: shell model of a double-cradle motorcycle frame with seven color-coded tube groups P1 to P7 and their wall thickness before and after optimization. Right: fatigue-life contours before (minimum 380 laps) and after optimization (minimum 221 laps, 5.21 kg) with the hot spot circled on the right cradle tube at the support-stay joint.">
                 <span class="fig-zoom" aria-hidden="true">Enlarge</span>
-                <span class="visually-hidden">Open Figure 2 full size</span>
+                <span class="visually-hidden">Open Figure 3 full size</span>
               </a>
-              <figcaption><span class="fig-no">Figure 2.</span> The frame model and its seven design variables (left), and the fatigue-life contour before (top) and after optimization (bottom). The hot spot stays at the right cradle tube where the support stay joins it; life drops from 380 to 221 laps, still above the 100-lap target.</figcaption>
+              <figcaption><span class="fig-no">Figure 3.</span> The frame model and its seven design variables (left), and the fatigue-life contour before (top) and after optimization (bottom). The hot spot stays at the right cradle tube where the support stay joins it; life drops from 380 to 221 laps, still above the 100-lap target.</figcaption>
             </figure>
 
             <div class="fig-gallery">
@@ -333,41 +353,42 @@
                   <img src="assets/psd-frame/surrogate-accuracy.webp" width="1800" height="920" loading="lazy" decoding="async"
                        alt="Left: table of leave-one-out R-squared and error factors for four surrogate models and four life outputs; the Gaussian process is best with R-squared 0.997 to 1.000. Middle: parity plot of Gaussian-process predicted versus FE fatigue life for 101 runs. Right: four optimized designs, surrogate prediction versus FE re-analysis, errors minus 9 to plus 13 percent.">
                   <span class="fig-zoom" aria-hidden="true">Enlarge</span>
-                  <span class="visually-hidden">Open Figure 3 full size</span>
+                  <span class="visually-hidden">Open Figure 4 full size</span>
                 </a>
-                <figcaption><span class="fig-no">Figure 3.</span> Surrogate accuracy: leave-one-out scores for four model types (a), Gaussian-process predictions against FE life for all 101 runs (b), and the optimized designs re-solved in FE (c).</figcaption>
+                <figcaption><span class="fig-no">Figure 4.</span> Surrogate accuracy: leave-one-out scores for four model types (a), Gaussian-process predictions against FE life for all 101 runs (b), and the optimized designs re-solved in FE (c).</figcaption>
               </figure>
               <figure class="fig fig-img" id="fig-design-insight" data-gallery="psd">
                 <a class="fig-link" href="assets/psd-frame/design-insight.webp" target="_blank" rel="noopener">
                   <img src="assets/psd-frame/design-insight.webp" width="1800" height="708" loading="lazy" decoding="async"
                        alt="Left: Sobol indices showing the cradle tubes account for 97 percent of fatigue-life variance. Middle: one-at-a-time effects; thickening the cradle multiplies life by 171, thickening the support tubes divides it by about three. Right: mass versus life for 101 DOE designs, the surrogate optimum front and the FE-verified optimized designs, with the optimum at 5.21 kg and 221 laps.">
                   <span class="fig-zoom" aria-hidden="true">Enlarge</span>
-                  <span class="visually-hidden">Open Figure 4 full size</span>
+                  <span class="visually-hidden">Open Figure 5 full size</span>
                 </a>
-                <figcaption><span class="fig-no">Figure 4.</span> What drives life and what it costs in mass: Sobol sensitivity (a), one tube changed at a time (b), and mass against life for the 101 FE designs with the surrogate optimum front (c).</figcaption>
+                <figcaption><span class="fig-no">Figure 5.</span> What drives life and what it costs in mass: Sobol sensitivity (a), one tube changed at a time (b), and mass against life for the 101 FE designs with the surrogate optimum front (c).</figcaption>
               </figure>
               <figure class="fig fig-img" id="fig-road-signal-psd" data-gallery="psd">
                 <a class="fig-link" href="assets/psd-frame/road-signal-psd.webp" target="_blank" rel="noopener">
                   <img src="assets/psd-frame/road-signal-psd.webp" width="1800" height="1003" loading="lazy" decoding="async"
                        alt="Top: front-axle vertical acceleration over four laps of rough pave with quiet turn sections, 3.00 g RMS, and a one-second zoom showing front and rear channels. Bottom: power spectral density of the four axle channels with peaks marked at 16 Hz (wheel hop) and 51 Hz (cobble joints).">
                   <span class="fig-zoom" aria-hidden="true">Enlarge</span>
-                  <span class="visually-hidden">Open Figure 5 full size</span>
+                  <span class="visually-hidden">Open Figure 6 full size</span>
                 </a>
-                <figcaption><span class="fig-no">Figure 5.</span> Road load: the raw axle acceleration over four laps (a, with a 1&nbsp;s zoom) and its power spectral density (b). The dominant peaks are wheel hop near 16&nbsp;Hz and the cobble-joint frequency near 51&nbsp;Hz (c).</figcaption>
+                <figcaption><span class="fig-no">Figure 6.</span> Road load: the raw axle acceleration over four laps (a, with a 1&nbsp;s zoom) and its power spectral density (b). The dominant peaks are wheel hop near 16&nbsp;Hz and the cobble-joint frequency near 51&nbsp;Hz (c).</figcaption>
               </figure>
               <figure class="fig fig-img" id="fig-strain-rainflow" data-gallery="psd">
                 <a class="fig-link" href="assets/psd-frame/strain-rainflow.webp" target="_blank" rel="noopener">
                   <img src="assets/psd-frame/strain-rainflow.webp" width="1800" height="1078" loading="lazy" decoding="async"
                        alt="Strain history at the hot spot of the optimized frame over four laps, a rainflow matrix of 2,778 cycles, a damage histogram showing that 82 cycles above the endurance range cause all damage, and cumulative damage over the repeat giving a strain-life of 10,648 laps.">
                   <span class="fig-zoom" aria-hidden="true">Enlarge</span>
-                  <span class="visually-hidden">Open Figure 6 full size</span>
+                  <span class="visually-hidden">Open Figure 7 full size</span>
                 </a>
-                <figcaption><span class="fig-no">Figure 6.</span> Time-domain durability at the hot spot of the optimized frame: the strain history (a), its rainflow matrix (b), damage by strain range (c) and damage accumulation (d). The strain is the simulated response at that location (a virtual strain gauge). The strain-life basis uses the cyclic elastic-plastic curve, so it is less conservative than the elastic S-N line used for the lives in Figure 2.</figcaption>
+                <figcaption><span class="fig-no">Figure 7.</span> Time-domain durability at the hot spot of the optimized frame: the strain history (a), its rainflow matrix (b), damage by strain range (c) and damage accumulation (d). The strain is the simulated response at that location (a virtual strain gauge). The strain-life basis uses the cyclic elastic-plastic curve, so it is less conservative than the elastic S-N line used for the lives in Figure 3.</figcaption>
               </figure>
             </div>
           </div>
 
           <p class="entry-links">
+            <a href="https://github.com/AlfredChettiar/psd-chassis-surrogate" target="_blank" rel="noopener noreferrer">View the code on GitHub</a>
             <a href="https://doi.org/10.4271/2026-28-0207" target="_blank" rel="noopener noreferrer">Read the SAE paper (2026-28-0207)</a>
           </p>
           <div class="panel-foot">
@@ -581,7 +602,7 @@
 <g class="svg-legend"><rect class="strip-band" x="64" y="358" width="10" height="16"/><text x="80" y="371">90% calibrated band</text><circle class="svg-data" cx="248" cy="366" r="5.5"/><text x="260" y="371">MEDIUM</text><circle class="strip-low" cx="340" cy="366" r="5.5"/><text x="352" y="371">LOW</text><circle class="strip-flag" cx="410" cy="366" r="9"/><text x="426" y="371">outside its band (217 mm hole)</text></g>
 </svg>
               </div>
-              <figcaption><span class="fig-no">Figure 7.</span> Signed peak-stress error of the tuned four-model Transolver ensemble on each blind case, grouped by dataset. Tinted bars show each prediction&rsquo;s calibrated band, fitted on validation cases for 90% coverage (the two LOW cases have bands wider than the plot). Open markers are graded LOW; dashed rings mark the four cases outside their band, all one 217&nbsp;mm-hole geometry.</figcaption>
+              <figcaption><span class="fig-no">Figure 8.</span> Signed peak-stress error of the tuned four-model Transolver ensemble on each blind case, grouped by dataset. Tinted bars show each prediction&rsquo;s calibrated band, fitted on validation cases for 90% coverage (the two LOW cases have bands wider than the plot). Open markers are graded LOW; dashed rings mark the four cases outside their band, all one 217&nbsp;mm-hole geometry.</figcaption>
             </figure>
 
             <div class="table-scroll" role="region" aria-labelledby="blind-cap" tabindex="0">
@@ -609,9 +630,9 @@
                 <img src="assets/stress-field/contour-d6.webp" width="1100" height="682" loading="lazy" decoding="async"
                      alt="Blind case case31_Train638 from dataset D6: maximum principal stress from FEA and from the Transolver ensemble prediction, with nearly identical contours around the hole, and the absolute error map. Field R-squared 0.996, peak 147 versus 146 MPa.">
                 <span class="fig-zoom" aria-hidden="true">Enlarge</span>
-                <span class="visually-hidden">Open Figure 8 full size</span>
+                <span class="visually-hidden">Open Figure 9 full size</span>
               </a>
-              <figcaption><span class="fig-no">Figure 8.</span> A blind D6 case (all seven plate parameters varied): FEA (left), the tuned ensemble&rsquo;s prediction (middle) and absolute error (right): field R&sup2; 0.996, peak +0.6%, graded MEDIUM with a &plusmn;7.0% band. The first single run had R&sup2; 0.952 and +3.1% here.</figcaption>
+              <figcaption><span class="fig-no">Figure 9.</span> A blind D6 case (all seven plate parameters varied): FEA (left), the tuned ensemble&rsquo;s prediction (middle) and absolute error (right): field R&sup2; 0.996, peak +0.6%, graded MEDIUM with a &plusmn;7.0% band. The first single run had R&sup2; 0.952 and +3.1% here.</figcaption>
             </figure>
 
             <div class="fig-gallery">
@@ -620,36 +641,36 @@
                   <img src="assets/stress-field/contour-d1.webp" width="1100" height="682" loading="lazy" decoding="async"
                        alt="Blind case case17_Train18 from dataset D1: FEA and Transolver ensemble stress contours and the absolute error. Field R-squared 0.9985, peak 393 versus 381 MPa.">
                   <span class="fig-zoom" aria-hidden="true">Enlarge</span>
-                  <span class="visually-hidden">Open Figure 9 full size</span>
+                  <span class="visually-hidden">Open Figure 10 full size</span>
                 </a>
-                <figcaption><span class="fig-no">Figure 9.</span> A blind D1 case, tuned ensemble: field R&sup2; 0.9985, peak +3.2% (first single run: R&sup2; 0.985, peak &minus;3.7%).</figcaption>
+                <figcaption><span class="fig-no">Figure 10.</span> A blind D1 case, tuned ensemble: field R&sup2; 0.9985, peak +3.2% (first single run: R&sup2; 0.985, peak &minus;3.7%).</figcaption>
               </figure>
               <figure class="fig fig-img" id="fig-contour-d3" data-gallery="gnn">
                 <a class="fig-link" href="assets/stress-field/contour-d3.webp" target="_blank" rel="noopener">
                   <img src="assets/stress-field/contour-d3.webp" width="1100" height="682" loading="lazy" decoding="async"
                        alt="Blind case case14_Train35 from dataset D3, a plate with unusual proportions: FEA and Transolver ensemble stress contours and the absolute error. Field R-squared 0.970, peak 53 versus 58 MPa.">
                   <span class="fig-zoom" aria-hidden="true">Enlarge</span>
-                  <span class="visually-hidden">Open Figure 10 full size</span>
+                  <span class="visually-hidden">Open Figure 11 full size</span>
                 </a>
-                <figcaption><span class="fig-no">Figure 10.</span> A blind D3 case with unusual plate proportions, tuned ensemble: field R&sup2; 0.970, but the peak is 8.4% low, the worst case in the test set. The four members disagree (14% spread), so the predictor grades it LOW (first single run: R&sup2; 0.938, peak &minus;2.6%).</figcaption>
+                <figcaption><span class="fig-no">Figure 11.</span> A blind D3 case with unusual plate proportions, tuned ensemble: field R&sup2; 0.970, but the peak is 8.4% low, the worst case in the test set. The four members disagree (14% spread), so the predictor grades it LOW (first single run: R&sup2; 0.938, peak &minus;2.6%).</figcaption>
               </figure>
               <figure class="fig fig-img" id="fig-contour-217mm" data-gallery="gnn">
                 <a class="fig-link" href="assets/stress-field/contour-217mm.webp" target="_blank" rel="noopener">
                   <img src="assets/stress-field/contour-217mm.webp" width="1100" height="682" loading="lazy" decoding="async"
                        alt="Blind case case18_Train19 from dataset D1, the 217 mm hole geometry: FEA and Transolver ensemble stress contours and the absolute error, largest at the two hole edges. Field R-squared 0.993, peak 523 versus 484 MPa.">
                   <span class="fig-zoom" aria-hidden="true">Enlarge</span>
-                  <span class="visually-hidden">Open Figure 11 full size</span>
+                  <span class="visually-hidden">Open Figure 12 full size</span>
                 </a>
-                <figcaption><span class="fig-no">Figure 11.</span> The known limitation: a blind D1 case with a 217&nbsp;mm hole. The field matches (R&sup2; 0.993), but the peak is 8.1% high and all four members agree, so it lies outside its &plusmn;6.4% band. The same mesh appears in D2 and D4 with the same bias.</figcaption>
+                <figcaption><span class="fig-no">Figure 12.</span> The known limitation: a blind D1 case with a 217&nbsp;mm hole. The field matches (R&sup2; 0.993), but the peak is 8.1% high and all four members agree, so it lies outside its &plusmn;6.4% band. The same mesh appears in D2 and D4 with the same bias.</figcaption>
               </figure>
               <figure class="fig fig-img" id="fig-transolver-vs-mgn" data-gallery="gnn">
                 <a class="fig-link" href="assets/stress-field/transolver-vs-mgn.webp" target="_blank" rel="noopener">
                   <img src="assets/stress-field/transolver-vs-mgn.webp" width="1100" height="1364" loading="lazy" decoding="async"
                        alt="The same blind D3 case predicted by two models. Top, Transolver: field R-squared 0.959, peak 662 versus 699 MPa. Bottom, MeshGraphNet: field R-squared 0.650, peak 334 versus 699 MPa, missing the stress concentration at the hole.">
                   <span class="fig-zoom" aria-hidden="true">Enlarge</span>
-                  <span class="visually-hidden">Open Figure 12 full size</span>
+                  <span class="visually-hidden">Open Figure 13 full size</span>
                 </a>
-                <figcaption><span class="fig-no">Figure 12.</span> Why Transolver: on a coarse D3 mesh, smaller than any training mesh, Transolver (top) finds the peak within &minus;5.4% while MeshGraphNet (bottom) misses it by &minus;52%. The tuned ensemble gets +4.6% and still grades it LOW for being outside the training range.</figcaption>
+                <figcaption><span class="fig-no">Figure 13.</span> Why Transolver: on a coarse D3 mesh, smaller than any training mesh, Transolver (top) finds the peak within &minus;5.4% while MeshGraphNet (bottom) misses it by &minus;52%. The tuned ensemble gets +4.6% and still grades it LOW for being outside the training range.</figcaption>
               </figure>
             </div>
           </div>
@@ -707,11 +728,11 @@
             </details>
           </li>
           <li>
-            <p class="cite-venue"><cite>International Journal of Non-Linear Mechanics</cite>, vol.&nbsp;148, 2023 &middot; Manickam, G., Chettiar, A.</p>
+            <p class="cite-venue"><cite>International Journal of Non-Linear Mechanics</cite>, vol.&nbsp;148, 2023 &middot; Manickam, G., Haboussi, M., D&rsquo;Ottavio, M., Kulkarni, V., Chettiar, A., Gunasekaran, V.</p>
             <p class="cite-title">Nonlinear thermo-elastic stability of variable stiffness curvilinear fibres based layered composite beams by shear deformable trigonometric beam model coupled with modified constitutive equations</p>
           </li>
           <li>
-            <p class="cite-venue"><cite>Journal of Reinforced Plastics and Composites</cite>, 2023 &middot; Manickam, G., Chettiar, A.</p>
+            <p class="cite-venue"><cite>Journal of Reinforced Plastics and Composites</cite>, vol.&nbsp;43, 2024 &middot; Manickam, G., Chettiar, A.</p>
             <p class="cite-title">Post-buckling of variable stiffness curvilinear fibre-reinforced general lay-up composite beams by sinusoidal shear flexible theory</p>
           </li>
         </ol>
