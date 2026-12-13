@@ -16,11 +16,11 @@ endobj
 << /Type /Pages /Kids [7 0 R 9 0 R] /Count 2 >>
 endobj
 6 0 obj
-<< /Length 8550 >>
+<< /Length 8595 >>
 stream
 BT /F2 15.30 Tf 0.059 0.090 0.165 rg 30.24 750.62 Td (Alfred Chettiar) Tj ET
 BT /F2 9.90 Tf 0.118 0.251 0.686 rg 142.00 750.62 Td (| Lead CAE Durability & Simulation Automation Engineer) Tj ET
-BT /F1 8.10 Tf 0.278 0.333 0.412 rg 30.24 735.86 Td (Chennai \(Open to Pune / Mumbai\) | +91 9867245462 | alfred.chettiar@gmail.com | linkedin.com/in/alfred-chettiar-0b3b53189 | alfredchettiar.github.io) Tj ET
+BT /F1 7.70 Tf 0.278 0.333 0.412 rg 30.24 735.86 Td (Chennai \(Open to Pune / Mumbai / Bangalore\) | +91 9867245462 | alfred.chettiar@gmail.com | linkedin.com/in/alfred-chettiar-0b3b53189 | alfredchettiar.github.io) Tj ET
 BT /F2 9.90 Tf 0.059 0.090 0.165 rg 30.24 710.89 Td (PROFESSIONAL SUMMARY) Tj ET
 BT /F1 9.00 Tf 0.118 0.161 0.231 rg 30.24 692.51 Td (Lead CAE durability and structural simulation engineer covering Finite Element Analysis \(FEA\), with 3+ years of R&D experience, taking) Tj ET
 BT /F1 9.00 Tf 0.118 0.161 0.231 rg 30.24 679.94 Td (global vehicle platforms from concept to mass production through virtual validation and multi-disciplinary optimization. Core strengths:) Tj ET
@@ -71,8 +71,8 @@ BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 209.88 Td (• Trained mesh-agnostic neu
 BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 197.30 Td (plate-with-hole benchmark \(178 FE cases, 140 meshes\) with a geometry-grouped, leak-free train/validation/blind split.) Tj ET
 BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 183.73 Td (• Selected Transolver over MeshGraphNet; a tuned 4-seed ensemble reached field R² 0.9965 and 2.7% mean peak-stress error on 30) Tj ET
 BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 171.16 Td (blind cases \(all peaks within 10% of FEA\), at about 2.3 s per case on a CPU.) Tj ET
-BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 157.58 Td (• Added a calibrated 95% band and a HIGH/MEDIUM/LOW trust grade per prediction; results export to HyperView. Code and write-up at) Tj ET
-BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 145.01 Td (alfredchettiar.github.io; OptiStruct meshes next.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 157.58 Td (• Added a calibrated peak band \(90% target coverage\) and a HIGH/MEDIUM/LOW trust grade per prediction; results export to) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 44.64 145.01 Td (HyperView. Code: github.com/AlfredChettiar/mesh-stress-surrogate; OptiStruct meshes next.) Tj ET
 BT /F2 9.00 Tf 0.059 0.090 0.165 rg 30.24 128.94 Td (Dynamic Crashworthiness & Subsystem Safety Validation) Tj ET
 BT /F3 8.55 Tf 0.118 0.251 0.686 rg 30.24 116.34 Td (Tech Stack:) Tj ET
 BT /F3 8.55 Tf 0.200 0.255 0.333 rg 77.76 116.34 Td (Radioss, HyperMesh, HyperView, HyperGraph) Tj ET
@@ -91,14 +91,14 @@ endobj
 << /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 6 0 R >>
 endobj
 8 0 obj
-<< /Length 9137 >>
+<< /Length 9217 >>
 stream
-BT /F2 9.00 Tf 0.059 0.090 0.165 rg 30.24 757.28 Td (Automated Durability Validation & Data Pipeline) Tj ET
+BT /F2 9.00 Tf 0.059 0.090 0.165 rg 30.24 757.28 Td (DVP Copilot: LLM Agent for Checked FE Durability Runs \(Open Source, v1.0.0\)) Tj ET
 BT /F3 8.55 Tf 0.118 0.251 0.686 rg 30.24 744.68 Td (Tech Stack:) Tj ET
-BT /F3 8.55 Tf 0.200 0.255 0.333 rg 77.76 744.68 Td (Python \(Pandas, NumPy, Tkinter\), Google Apps Script, HyperMesh) Tj ET
-BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 730.76 Td (• Brought the durability DVPs of several R&D teams into one automated pipeline that runs across their different CAE tools.) Tj ET
-BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 717.19 Td (• Automated extraction of raw simulation results and wrote multi-run outputs into standard formats ready for statistical analysis.) Tj ET
-BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 703.62 Td (• Took manual file setup out of pre-processing, so engineers spend their time on the structural results instead.) Tj ET
+BT /F3 8.55 Tf 0.200 0.255 0.333 rg 77.76 744.68 Td (Python, LLM tool calling \(Claude via MCP, qwen3:8b via Ollama\), BM25 retrieval, CalculiX, scikit-learn) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 730.76 Td (• Built an LLM agent that turns a plain-English durability request into a checked, solved CalculiX run through typed tools.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 717.19 Td (• Code guardrails cut wrong load cases from 11 to 1 \(local 8B model, 104 runs\) and took Claude Sonnet to 52/52 requests.) Tj ET
+BT /F1 9.00 Tf 0.118 0.161 0.231 rg 34.56 703.62 Td (• Gaussian-process what-if screen per clause \(360 solves\) with calibrated bands; code at github.com/AlfredChettiar/dvp-copilot.) Tj ET
 BT /F2 9.00 Tf 0.059 0.090 0.165 rg 30.24 687.54 Td (Full-Vehicle Durability & Structural Fatigue Validation) Tj ET
 BT /F3 8.55 Tf 0.118 0.251 0.686 rg 30.24 674.95 Td (Tech Stack:) Tj ET
 BT /F3 8.55 Tf 0.200 0.255 0.333 rg 77.76 674.95 Td (OptiStruct, fe-safe, Nastran \(SOL 101/111\), CAEfatigue, HyperMesh, HyperView, HyperGraph) Tj ET
@@ -186,13 +186,13 @@ xref
 0000000319 00000 n 
 0000000428 00000 n 
 0000000491 00000 n 
-0000009093 00000 n 
-0000009249 00000 n 
-0000018438 00000 n 
-0000018594 00000 n 
-0000018644 00000 n 
+0000009138 00000 n 
+0000009294 00000 n 
+0000018563 00000 n 
+0000018719 00000 n 
+0000018769 00000 n 
 trailer
 << /Size 12 /Root 10 0 R /Info 11 0 R >>
 startxref
-18765
+18890
 %%EOF
