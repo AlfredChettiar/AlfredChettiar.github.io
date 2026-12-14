@@ -8,7 +8,7 @@
 2. **Engineering Impact Metrics Strip:**
    - `12+` Standardized Durability DVPs (~60% Turnaround Time Reduction)
    - `1,000+` Virtual Geometries Evaluated via Physics-Guided ML Surrogates
-   - `>90%` Virtual-to-Physical PSD Fatigue Test-Bench Correlation
+   - `>90%` Fatigue Damage Correlation, FE vs Physical Rig Test (PSD)
    - `3x` Royal Enfield Trailblazer Award Winner (2024–2026)
 3. **Featured AI & Simulation Projects Grid (Filterable by Domain):**
    - **Project 1 (Built and benchmarked, v1.0.0):** DVP Copilot: an LLM agent that turns a plain-English durability request into a checked, solved CalculiX run through typed tool calls, DVP retrieval, code guardrails and deterministic deck checks, plus a Gaussian-process what-if screen (`Python`, LLM tool calling, MCP, `CalculiX`, scikit-learn). Headline numbers: Claude Sonnet 52/52 with guardrails; local qwen3:8b wrong load cases 11 → 1 over 104 runs. Source: `docs/progress/M4.md`, `M5.md` in the project repo. (Replaces the FRAMED benchmark card.)
