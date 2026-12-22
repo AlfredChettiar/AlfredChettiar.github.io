@@ -990,3 +990,4 @@ cite { font-style: italic; }
 .bar-val { font-size: 17px; font-weight: 700; fill: var(--ink-3) !important; }
 .bar-sub { font-size: 14px; fill: var(--ink-3) !important; }
 .fig-video { display: block; width: 100%; height: auto; background: var(--tint); border: 1px solid var(--rule); border-radius: 3px; }
+.try-demo { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 20px; font-size: var(--t-sm); color: var(--ink-2); }
