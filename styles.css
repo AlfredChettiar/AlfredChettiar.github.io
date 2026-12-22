@@ -398,6 +398,7 @@ cite { font-style: italic; }
 /* ---------- Work: expanded project panel ---------- */
 .panel {
   grid-column: 1 / -1;
+  min-width: 0; /* let wide tables scroll inside the panel instead of stretching the page */
   position: relative;
   padding-block: 8px clamp(32px, 4vw, 48px);
   scroll-margin-top: calc(var(--mast-h) + 12px);
